@@ -109,7 +109,7 @@ def analyze(stim, pins, edges):
 
 def challenge(stim, pins, events):
     """Reject a 10 ps enable gap and a spurious response to the old address."""
-    key = b'320111 1746 ed0000\n'
+    key = b'320111 1882 ed0000\n'
     assert events.count(key)==1
     gap = events.replace(key,key+b'320111 3501 e50000\n320111 3511 ed0000\n')
     # Make UO3 active for one tick when the old address must be silent.

@@ -15,8 +15,8 @@ def instrument(bench,ports):
             $fdisplay(latefile,"%06x",{uo_out,uio_oe,uio_out});
         end
         always @(outside or uio_oe) if(cycle>10 && (uio_oe & ~outside)!=0) $fatal(1,"dual drive at %0t",$time);
-        always @(chip.wire7761.X) if(cycle<6) $display("clock cell output %0t %b",$time,chip.wire7761.X);
-        always @(chip.wire7761.del_A) if(cycle<6) $display("clock cell input %0t %b",$time,chip.wire7761.del_A);
+        always @(chip.wire7844.X) if(cycle<6) $display("clock cell output %0t %b",$time,chip.wire7844.X);
+        always @(chip.wire7844.del_A) if(cycle<6) $display("clock cell input %0t %b",$time,chip.wire7844.del_A);
         always @(clk) if(cycle<6) $display("clock source %0t %b",$time,clk);
         always @(uo_out or uio_oe or uio_out) if(cycle>10)
             $fdisplay(edgefile,"%0d %0d %06x",cycle,$time-lastclk,{uo_out,uio_oe,uio_out});

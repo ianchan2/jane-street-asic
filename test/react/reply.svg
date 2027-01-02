@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 282" role="img" aria-labelledby="title desc">
+<title id="title">One new zero every six clocks</title>
+<desc id="desc">The branch program changes UO1 at tick four, one tick after the deadline. The table changes it at tick two.</desc>
+<rect width="804" height="282" rx="12" fill="#f3f6f5"/>
+<g font-family="system-ui,sans-serif" fill="#122e43">
+<text x="23" y="34" font-size="21" font-weight="600">A new zero every six clocks</text>
+<text x="776" y="33" text-anchor="end" font-size="15">UO1 read at +3</text>
+<path d="M125 48v181" stroke="#adc0ca"/>
+<text x="135" y="247" font-size="13" text-anchor="middle">0</text>
+<path d="M146 48v181" stroke="#dce4e8"/>
+<text x="156" y="247" font-size="13" text-anchor="middle">1</text>
+<path d="M167 48v181" stroke="#dce4e8"/>
+<text x="177" y="247" font-size="13" text-anchor="middle">2</text>
+<rect x="188" y="48" width="21" height="181" fill="#e7dcba"/>
+<path d="M188 48v181" stroke="#dce4e8"/>
+<text x="198" y="247" font-size="13" text-anchor="middle">3</text>
+<path d="M209 48v181" stroke="#dce4e8"/>
+<text x="219" y="247" font-size="13" text-anchor="middle">4</text>
+<path d="M230 48v181" stroke="#dce4e8"/>
+<text x="240" y="247" font-size="13" text-anchor="middle">5</text>
+<path d="M251 48v181" stroke="#adc0ca"/>
+<path d="M272 48v181" stroke="#dce4e8"/>
+<path d="M293 48v181" stroke="#dce4e8"/>
+<rect x="314" y="48" width="21" height="181" fill="#e7dcba"/>
+<path d="M314 48v181" stroke="#dce4e8"/>
+<path d="M335 48v181" stroke="#dce4e8"/>
+<path d="M356 48v181" stroke="#dce4e8"/>
+<path d="M377 48v181" stroke="#adc0ca"/>
+<path d="M398 48v181" stroke="#dce4e8"/>
+<path d="M419 48v181" stroke="#dce4e8"/>
+<rect x="440" y="48" width="21" height="181" fill="#e7dcba"/>
+<path d="M440 48v181" stroke="#dce4e8"/>
+<path d="M461 48v181" stroke="#dce4e8"/>
+<path d="M482 48v181" stroke="#dce4e8"/>
+<path d="M503 48v181" stroke="#adc0ca"/>
+<path d="M524 48v181" stroke="#dce4e8"/>
+<path d="M545 48v181" stroke="#dce4e8"/>
+<rect x="566" y="48" width="21" height="181" fill="#e7dcba"/>
+<path d="M566 48v181" stroke="#dce4e8"/>
+<path d="M587 48v181" stroke="#dce4e8"/>
+<path d="M608 48v181" stroke="#dce4e8"/>
+<path d="M629 48v181" stroke="#adc0ca"/>
+<path d="M650 48v181" stroke="#dce4e8"/>
+<path d="M671 48v181" stroke="#dce4e8"/>
+<rect x="692" y="48" width="21" height="181" fill="#e7dcba"/>
+<path d="M692 48v181" stroke="#dce4e8"/>
+<path d="M713 48v181" stroke="#dce4e8"/>
+<path d="M734 48v181" stroke="#dce4e8"/>
+<text x="23" y="82" font-size="18" fill="#63788a" font-weight="600">UI3</text>
+<path d="M125 61H146V88H167V88H188V88H209V88H230V88H251V61H272V88H293V88H314V88H335V88H356V88H377V61H398V88H419V88H440V88H461V88H482V88H503V61H524V88H545V88H566V88H587V88H608V88H629V61H650V88H671V88H692V88H713V88H734V88H755" fill="none" stroke="#63788a" stroke-width="3.4"/>
+<text x="23" y="145" font-size="18" fill="#ad4a24" font-weight="600">Branch</text>
+<path d="M125 124H146V124H167V124H188V124H209V151H230V151H251V151H272V151H293V151H314V151H335V124H356V124H377V124H398V124H419V124H440V124H461V151H482V151H503V151H524V151H545V151H566V151H587V124H608V124H629V124H650V124H671V124H692V124H713V151H734V151H755" fill="none" stroke="#ad4a24" stroke-width="3.4"/>
+<circle cx="198" cy="124" fill="#ad4a24" r="5"/>
+<circle cx="324" cy="151" fill="#ad4a24" r="5"/>
+<circle cx="450" cy="124" fill="#ad4a24" r="5"/>
+<circle cx="576" cy="151" fill="#ad4a24" r="5"/>
+<circle cx="702" cy="124" fill="#ad4a24" r="5"/>
+<text x="23" y="208" font-size="18" fill="#00695e" font-weight="600">Table</text>
+<path d="M125 187H146V187H167V214H188V214H209V214H230V214H251V214H272V214H293V187H314V187H335V187H356V187H377V187H398V187H419V214H440V214H461V214H482V214H503V214H524V214H545V187H566V187H587V187H608V187H629V187H650V187H671V214H692V214H713V214H734V214H755" fill="none" stroke="#00695e" stroke-width="3.4"/>
+<circle cx="198" cy="214" fill="#00695e" r="5"/>
+<circle cx="324" cy="187" fill="#00695e" r="5"/>
+<circle cx="450" cy="214" fill="#00695e" r="5"/>
+<circle cx="576" cy="187" fill="#00695e" r="5"/>
+<circle cx="702" cy="214" fill="#00695e" r="5"/>
+<text x="23" y="268" font-size="14">Clock after rising UI3</text>
+<text x="776" y="264" text-anchor="end" font-size="15">Five reads  ·  Branch misses 5  ·  Table misses 0</text>
+</g></svg>

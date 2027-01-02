@@ -45,6 +45,7 @@ jobs:
           test "$(command -v yosys)" = "$IVL_BIN/yosys"
           yosys -V | tee "$RUNNER_TEMP/yosys.txt"
           grep -Eq '^Yosys 0[.]72[+]120 .*792a22c39' "$RUNNER_TEMP/yosys.txt"
+          python3 -IB test/react_engine/prove.py
           python3 -IB test/formal/run.py
           python3 -IB test/formal/progress.py
           python3 -IB test/isolation/run.py --all-lanes

@@ -1,0 +1,42 @@
+.lane A
+state1:
+CAP UI3 HIGH UI4 EDGE 16
+J1 enter3
+PIN UO1 LOW 1
+JMP state0
+state0:
+CAP UI3 HIGH UI4 EDGE 16
+J1 enter2
+PIN UO1 HIGH 1
+JMP state1
+enter2:
+PIN UO1 LOW 1
+state2:
+CAP UI3 HIGH UI4 EDGE 16
+J1 enter5
+PIN UO1 LOW 1
+JMP state0
+enter3:
+PIN UO1 HIGH 1
+state3:
+CAP UI3 HIGH UI4 EDGE 16
+J1 enter4
+PIN UO1 HIGH 1
+JMP state1
+enter4:
+PIN UO1 LOW 1
+state4:
+CAP UI3 HIGH UI4 EDGE 16
+J1 finish
+PIN UO1 HIGH 1
+JMP state1
+enter5:
+PIN UO1 HIGH 1
+state5:
+CAP UI3 HIGH UI4 EDGE 16
+J1 finish
+PIN UO1 LOW 1
+JMP state0
+finish:
+PIN UO1 HIGH 1
+HALT

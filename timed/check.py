@@ -22,12 +22,12 @@ from observe import instrument
 def coverage(run):
     sdf = gzip.decompress((HERE/'routed.sdf.gz').read_bytes())
     source = sha256(sdf).hexdigest()
-    assert source == 'f11aa94a949769b052926c050058761f3d06d2841011b731724ff705f9a61d54'
+    assert source == 'b754117d8cc20d049a02c2cf245fb5ca230be8375c668df8dbb6381cce08d4e8'
     cells, loads, paths, cond = parse(sdf.decode())
-    assert len(cells) == 30687 and len(set(cells.values())) == 48
-    assert sum(map(len, loads.values())) == 67486 and len(loads['']) == 24
-    assert sum(map(len, paths.values())) == 97174 and cond == 33599
-    assert sdf.count(b'(INTERCONNECT ') == 67506 and sdf.count(b'(TIMINGCHECK') == 3427
+    assert len(cells) == 31243 and len(set(cells.values())) == 48
+    assert sum(map(len, loads.values())) == 68517 and len(loads['']) == 24
+    assert sum(map(len, paths.values())) == 97571 and cond == 32965
+    assert sdf.count(b'(INTERCONNECT ') == 68534 and sdf.count(b'(TIMINGCHECK') == 3427
     assert sum(len(paths[k]) for k,c in cells.items() if c.startswith('RM_IHPSG13')) == 112
     bench = instrument((ROOT/'test/pins.sv').read_text(), loads['']).encode()
     if run:
@@ -40,10 +40,10 @@ def coverage(run):
 
 
 def probes(sample, mhz):
-    # wire7761 is the first routed clock load monitored by this bench.
+    # wire7844 is the first routed clock load monitored by this bench.
     first = (500000 + mhz//2)//mhz
     fall = (1000000 + mhz//2)//mhz
-    for tick, plus, value in ((first, (0,12,120),1),(fall, (0,10,100),0)):
+    for tick, plus, value in ((first, (0,14,121),1),(fall, (0,12,102),0)):
         for site, offset in zip(('source','cell input','cell output'),plus):
             assert f'clock {site} {tick+offset} {value}' in sample
     memories = {}

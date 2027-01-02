@@ -48,7 +48,11 @@ module proto_engine #(
     wire terminal = private_store || (port_live && (issue_word[15:2] == 14'h3144 ||
                     issue_word[15:2] == 14'h3148 || issue_word == 16'hc531));
     wire core_legal;
-    wire legal = core_legal || load_slot || terminal;
+    // A alone has two dedicated inputs and three outputs. REACT uses an
+    // otherwise illegal HALT encoding and never drives a bidirectional pin.
+    localparam CAN_REACT = IN_MASK == 3'b011 && OUT_MASK == 3'b111 && U_MASK[0];
+    wire react = CAN_REACT && issue_word[15:11] == 5'b00001;
+    wire legal = core_legal || load_slot || terminal || react;
     word_legal check_word (.word(issue_word), .legal(core_legal));
 
     reg [7:0] payload, tx, rx, x;
@@ -71,7 +75,11 @@ module proto_engine #(
     wire [7:0] history = {1'b0,prev_pins};
     wire matched = levels[pin] == flag;
     wire stale_edge = op == CAP && issue_word[4] && history[pin] == levels[pin];
-    wire wait_more = (op == WAIT_PIN || op == CAP) && (!matched || stale_edge);
+    // REACT consumes imm+1 ticks including its first and last. A run of
+    // adjacent words needs no fetch bubbles. Timer never polls at zero.
+    wire repeat_react = react && (polling ? timer != 1 : |imm);
+    wire wait_more = repeat_react ||
+                     ((op == WAIT_PIN || op == CAP) && (!matched || stale_edge));
     reg [13:0] hold_ticks;
     always @* begin
         case (op)
@@ -121,7 +129,7 @@ module proto_engine #(
     reg invalid;
     always @* begin
         case (op)
-            HALT: invalid = !last;
+            HALT: invalid = !last && !react;
             PIN, SEND, MASK: invalid = |(write_mask & ~WRITABLE) ||
                                       |(u_write & ~safe_u);
             TAKE, TEST, WAIT_PIN: invalid = !READABLE[pin];
@@ -160,7 +168,7 @@ module proto_engine #(
     end
     wire execute = busy && !clear && issue && fault == 0 && !wait_more;
     assign stage = execute && next_byte;
-    assign done = execute && (op == HALT || terminal);
+    assign done = execute && ((op == HALT && !react) || terminal);
     wire stop = done || fault != 0;
     wire launch = !busy && start;
 
@@ -174,6 +182,22 @@ module proto_engine #(
                 private_bytes[slot] <= 0;
         end else if (done && private_store) private_bytes[imm[2:0]] <= x;
     end
+
+    // One state transition per eligible clock, using the existing private
+    // bytes as sixteen nibbles. An action selects all three next outputs
+    // and can append either the sampled bit or its reply to the result.
+    reg [3:0] index;
+    always @* begin
+        case (issue_word[10:9])
+            0: index = {dout[2:1],pins[0],pins[1]};
+            3: index = {dout[1],pins[3],pins[0],pins[1]};
+            default: index = {dout,pins[1]};
+        endcase
+    end
+    wire [7:0] row = private_bytes[index[3:1]];
+    wire [3:0] action = index[0] ? row[7:4] : row[3:0];
+    wire react_step = react && issue && busy &&
+                      (issue_word[10:9] != 1 || (pins[0] && !prev_pins[0]));
 
     // At issue tick t, age is t-1. STAMP immediately after a successful
     // CAP or WAIT records the tick of the sample that ended the poll.
@@ -244,11 +268,14 @@ module proto_engine #(
             busy <= 0;
         end else if (busy) begin
             age <= age + 1'b1;
+            if (react_step && action[3])
+                rx <= {rx[6:0],flag ? action[0] : pins[1]};
             if (!issue) begin
                 if (valid) timer <= timer - 1'b1;
             end else if (wait_more) begin
                 polling <= 1;
                 timer <= polling ? timer - 1'b1 :
+                         react ? {6'b0,imm} :
                          op == CAP ? {4'b0,imm[3:0],6'h3f} : {imm,6'h3f};
             end else begin
                 polling <= 0;
@@ -333,6 +360,8 @@ module proto_engine #(
             od <= !clear && launch ? U_MASK : 4'b0;
             pp <= 0;
             if (clear || launch) u_data <= 0;
+        end else if (react_step) begin
+            dout <= action[2:0];
         end else if (execute) begin
             case (op)
                 MODE: begin

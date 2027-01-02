@@ -3,40 +3,40 @@
   "clocks": 568544,
   "memory_probes_ps": {
     "0": [
-      3733,
-      3734,
-      3737,
-      3745
+      3711,
+      3715,
+      3716,
+      3721
     ],
     "1": [
-      3723,
-      3727,
+      3722,
+      3739,
       3741,
-      3743
+      3757
     ],
     "2": [
-      3712,
-      3736,
-      3763,
-      3765
+      3727,
+      3756,
+      3774,
+      3778
     ],
     "3": [
-      3758,
-      3763,
-      3769,
-      3772
+      3739,
+      3751,
+      3753,
+      3763
     ],
     "4": [
-      3759,
-      3768,
-      3803,
-      3804
+      3755,
+      3767,
+      3804,
+      3808
     ],
     "5": [
-      3727,
-      3731,
-      3777,
-      3781
+      3710,
+      3743,
+      3775,
+      3784
     ]
   },
   "reports": [
@@ -46,16 +46,16 @@
       "checked_ticks": 568533,
       "clear_event": {
         "tick": 568531,
-        "rise_ps": 7988,
-        "after_fall_ps": 2433
+        "rise_ps": 7077,
+        "after_fall_ps": 1522
       },
       "changed_ticks": 4946,
       "multi_bit_ticks": 538,
       "skewed_ticks": 538,
-      "max_vector_skew_ps": 1197,
-      "min_hold_ps": 1842,
-      "latest_delta_ps": 3172,
-      "min_before_fall_ps": 2383,
+      "max_vector_skew_ps": 1409,
+      "min_hold_ps": 1903,
+      "latest_delta_ps": 3312,
+      "min_before_fall_ps": 2243,
       "vector_updates": 5576,
       "duplicate_records": 0,
       "distinct_instants": 5576,
@@ -91,45 +91,45 @@
   ],
   "verdict_sha256": "d8f5e7ca8ecdda3431755c8b870b8b02213857ed6c0ab1bed0959dba01369ff2",
   "comparison": {
-    "extend.py": "48578514fd08c2d9b91a5c8a5b297e348cd089dba3bf313cef68d48946dda2ad",
-    "terminal.py": "f96ff0aaf8f65b487cc62be65cec3df5509673be1f2b5d32ce6a4d72c788cb1d",
+    "extend.py": "657c5839760f0e3b7095bef39224d6c40a5d9b81f15c87180698081e7f515761",
+    "terminal.py": "fe07835c4fed1edd73b3d87aeeda06502debf8c08fc7d110994ae7b1b6785283",
     "pairs.py": "def32ee4c112ea206e8efebedc783d98e8407a1dba007df29b8239efe2522696"
   },
   "files": {
     "stim.txt": "8f11900064f723e2dc4965c39a35ff10b891c15462a0a5a143881e295d6e0b7f",
     "out.hex": "aafb41095dca77a2041478b822b13644c72115beb4b47c11188ddd512c9f2a7c",
     "late.hex": "e67a5b9945b4077656d47819084b94e2026ebe58a561ce1c3ba9a798f147c981",
-    "edges.txt": "9810ac9f61b2a0b98989181f3a6f189ba089edb4b87f4adfc414fc571d659396"
+    "edges.txt": "838665c9710a8e2472e1c9d175492efe11f2a34d9405085ef80f4ce4a407c94f"
   },
-  "sdf_sha256": "f11aa94a949769b052926c050058761f3d06d2841011b731724ff705f9a61d54",
-  "instrumented_bench_sha256": "b79567a3714688d635d8c2402b077e01bb0a3f0be357b81c719b72379023fe99",
-  "gate_sha256": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-  "profile_sha256": "c1347fef2b2a35d79dfddc55289ac7d518a4f667750df79ca8cff4afdc9f5f7f",
+  "sdf_sha256": "b754117d8cc20d049a02c2cf245fb5ca230be8375c668df8dbb6381cce08d4e8",
+  "instrumented_bench_sha256": "2e72ad2eba4ff46e9966573af60aafa5d11639e2809fc969a754e8c74c7f7b93",
+  "gate_sha256": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+  "profile_sha256": "5f4a46911b9968b7d470660dd05a9221b0a5900acc1a7d977946d2581262c11e",
   "generator": {
-    "delays.py": "f0cf5b8d5e2e8b0ccd151e54431aba57c225e5b368509035dc2a6d03ff655262",
-    "observe.py": "9bf95767d021dbaaf81a8092512a60cbfe9b54a709a068a55a8b5c81ea041fe7",
+    "delays.py": "7c659b65c96c7e9fbe5ae22d4b1593aa8db5c0ef0ae10d1d3cbeebb8d2118206",
+    "observe.py": "488d68ce775f97705ca1a1a5267df4746191e688170501007594a773ede895a6",
     "run.py": "4808263b1f15fcb91de393989b08c701ce807dcaeaa98f4b07e7b4c4547b9932",
     "edges.py": "1e1dad570a306dd20840ccc390664afb02c8c8b3d60528d07707ffd0e1e62c8f",
-    "check.py": "7e3b2ed57e8917557fc25efdd37aafd31a779cb1f994666c0bae08bf92685ed3"
+    "check.py": "d23dd96034c03be30c20d0c0f64aba13517f323afa07920ac327d8e613bec570"
   },
   "pairs": {
     "reject": {
       "transitions": 218,
       "different": 0,
       "max_delta_ps": 0,
-      "latest_ps": 3172
+      "latest_ps": 3312
     },
     "install": {
       "transitions": 218,
       "different": 0,
       "max_delta_ps": 0,
-      "latest_ps": 3172
+      "latest_ps": 3312
     },
     "rollback": {
       "transitions": 218,
       "different": 0,
       "max_delta_ps": 0,
-      "latest_ps": 3172
+      "latest_ps": 3312
     }
   }
 }

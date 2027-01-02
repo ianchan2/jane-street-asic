@@ -81,7 +81,7 @@ def analyze(stim, pins, edges):
         if drive[t]!=drive[t-1]:
             oe[t] = ps
     # The host reply drops asynchronously upon the terminal reset.
-    assert next(events,None)==b"262825 10766 f20000" and next(events,None) is None
+    assert next(events,None)==b"262825 9855 f20000" and next(events,None) is None
     overlaps = {t:oe[t]-fall(t) for t in oe if peer[t] and drive[t-1]}
     assert set(overlaps)=={204464,212886}
     for row in trials.values():
@@ -325,7 +325,7 @@ def attack(check, stim, pins, edges, bus):
         peer.extend(bytes([int(word, 16) & 1]) * int(count))
     assert len(peer) == 262838 and len(pins) == 7*len(peer)
     # Copy the good ID10-loss ACK's measured sink and release delays.
-    assert b'209864 2028 f30100\n209984 1940 f30000\n' in edges
+    assert b'209864 2166 f30100\n209984 2063 f30000\n' in edges
     failures = {}
     # ID10 lost at 204464. Winner drives bits 12..16 low. Bit 14
     # lies well inside, even with port delays. CRC-fault ACK is bit 45.
@@ -339,15 +339,15 @@ def attack(check, stim, pins, edges, bus):
         altered = pins[:7*start] + b'f30100\n'*width + pins[7*end:]
         outputs, wire = edges.splitlines(), bus.splitlines()
         assert not any(start <= int(row.split()[0]) <= end for row in outputs)
-        lo = (start*1000000 + 500030)//60 + 2028
-        hi = (end*1000000 + 500030)//60 + (1940 if width else 3028)
+        lo = (start*1000000 + 500030)//60 + 2166
+        hi = (end*1000000 + 500030)//60 + (2063 if width else 3166)
         # No other wire transitions during the injection. With the peer
         # sinking, either Atlas state resolves low for the entire interval.
         before = [row for row in wire if int(row.split()[0]) < lo]
         assert int(before[-1].split()[1]) == outside
         assert not any(lo <= int(row.split()[0]) <= hi for row in wire)
-        outputs += [f'{start} 2028 f30100'.encode(),
-                    f'{end} {1940 if width else 3028} f30000'.encode()]
+        outputs += [f'{start} 2166 f30100'.encode(),
+                    f'{end} {2063 if width else 3166} f30000'.encode()]
         if outside:
             wire += [f'{lo} 0'.encode(), f'{hi} 1'.encode()]
 

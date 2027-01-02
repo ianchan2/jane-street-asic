@@ -6,6 +6,12 @@ Atlas gives each port its own instruction stream. All six can issue instructions
 
 ![One lane, from its two sources of work to the pins and the next consumer](lane.svg)
 
+## A second use for the private bytes
+
+On A, [REACT](isa.md#transition-table) uses the same eight bytes as a 16-entry table. Read the old state from the output registers. Join it with the synchronized input bits to address the table. One nibble selects all three next outputs and whether to record a bit. The input synchronizers still cost two clocks. The branch and refill delay disappears. The timer and deadline circuitry bound the listening window.
+
+You give up ordinary use of those eight bytes while the table is resident. State bits appear on the dedicated output wires. [Follow a reply](../test/react/README.md) or [teach the chip eight behaviors](../test/observed/README.md).
+
 ## Follow one byte
 
 Here is the [sender on F](F-old.asm), taken from the [six-lane image](../examples/before.asm). Its job takes one byte. The host pauses F and queues `96` hex. F needs one input and room for one result. Each queue holds eight entries. Here the host steps F explicitly, both before and after the swap. That lets it check the new code before F drives a pin.

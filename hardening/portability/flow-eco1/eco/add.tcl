@@ -1,127 +1,136 @@
-# checkpoint.json 6bfc3cf758840f9fdadad1a04793507b4b0a25718fe2a6abb95a99c5bbceca40
-# input_id 2deca530bf5796c5a4af49fa8b5c8b985f2bac311daa5190cda9d4b6f22d837a
-# flow d81e8b7f7a34e17826afa567c722f05fdaf6293e6ef70ee7382e49e9b8d87f06
-# stage47.def b9ac08a734700fb79c0e3fc4d376a3b2dfb59cb02852e32d7e09ed73bcb0ef09
-# stage47.odb 3f1ea5bac65712caeb8acaca356e44ecb1af4d4130051cd6f5289a28b2ef54ce
-set total 34476
+# input_id 96b39af30247bf48743ec6098a22c1f52c983bc0dcb69ddac5d0d5a2c891f36f
+# state46 1acfe4946d9cd968073613b68be7eb2e9404967aa27e082bb71fb54070063c68
+# state47 233f594a6e99ff7758f04524b01d368bb108fd7bdad1c036c03db3102406bec5
+# stage47.def 3bd9d4e18ed27fb97523acc58f9d9f900aaa0a8d5fcdb223dc041eaa5940d333
+# stage47.odb c56aeeb0e5bd7de703a5e020fc1e96dd84e31f32b66653c59e789edc7b4e7828
+set total 35028
 set expected {
-    {fix_uio7 sg13cmos5l_dlygate4sd2_1 122880 699300 R0}
-    {fix_ui3 sg13cmos5l_dlygate4sd2_1 169440 691740 R0}
-    {fix_uio0 sg13cmos5l_dlygate4sd2_1 141120 699300 R0}
-    {fix_ui4 sg13cmos5l_dlygate4sd2_1 158880 687960 MX}
-    {fix_uio6 sg13cmos5l_dlygate4sd2_1 126720 691740 R0}
-    {fix_ui2 sg13cmos5l_dlygate4sd2_1 180000 684180 R0}
-    {fix_uio5 sg13cmos5l_dlygate4sd2_1 134400 699300 R0}
-    {fix_ui5 sg13cmos5l_dlygate4sd2_1 152640 691740 R0}
-    {fix_uio4 sg13cmos5l_dlygate4sd2_1 131040 680400 MX}
-    {fix_ui1 sg13cmos5l_dlygate4sd2_1 173280 684180 R0}
-    {fix_uio2 sg13cmos5l_dlygate4sd2_1 144000 680400 MX}
-    {fix_uio3 sg13cmos5l_dlygate4sd2_1 134880 657720 MX}
-    {fix_ui6 sg13cmos5l_dlygate4sd2_1 155040 687960 MX}
-    {fix_slew_f3 sg13cmos5l_buf_8 1328640 498960 MX}
-    {fix_slew_f0 sg13cmos5l_buf_2 1303680 483840 MX}
-    {fix_slew_c5 sg13cmos5l_buf_2 778560 207900 R0}
-    {fix_slew_f5 sg13cmos5l_buf_2 1307520 483840 MX}
-    {fix_slew_cwen sg13cmos5l_buf_2 795840 215460 R0}
-    {fix_dout sg13cmos5l_buf_2 603840 532980 R0}
+    {fix_uio7 sg13cmos5l_dlygate4sd2_1 118080 703080 MX}
+    {fix_ui7 sg13cmos5l_dlygate4sd2_1 152160 691740 R0}
+    {fix_uio6 sg13cmos5l_dlygate4sd2_1 124320 699300 R0}
+    {fix_ui1 sg13cmos5l_dlygate4sd2_1 170880 695520 MX}
+    {fix_uio4 sg13cmos5l_dlygate4sd2_1 136800 695520 MX}
+    {fix_ui2 sg13cmos5l_dlygate4sd2_1 168000 691740 R0}
+    {fix_ui5 sg13cmos5l_dlygate4sd2_1 157440 687960 MX}
+    {fix_ui6 sg13cmos5l_dlygate4sd2_1 153600 687960 MX}
+    {fix_ui4 sg13cmos5l_dlygate4sd2_1 161280 680400 MX}
+    {fix_uio2 sg13cmos5l_dlygate4sd2_1 140640 695520 MX}
+    {fix_uio3 sg13cmos5l_dlygate4sd2_1 163680 669060 R0}
+    {fix_uio0 sg13cmos5l_dlygate4sd2_1 153600 680400 MX}
+    {fix_ui3 sg13cmos5l_dlygate4sd2_1 166560 635040 MX}
+    {fix_uio1 sg13cmos5l_dlygate4sd2_1 145440 687960 MX}
+    {fix_uio5 sg13cmos5l_dlygate4sd2_1 128640 691740 R0}
+    {fix_ui0 sg13cmos5l_dlygate4sd2_1 465120 703080 MX}
+    {fix_span sg13cmos5l_buf_8 822240 427140 R0}
+    {fix_split_a sg13cmos5l_buf_4 491040 476280 MX}
+    {fix_split_b sg13cmos5l_buf_4 487200 464940 R0}
+    {fix_table sg13cmos5l_buf_8 552480 446040 MX}
+    {fix_margin sg13cmos5l_buf_8 818880 313740 R0}
 }
-set groups 19
+set groups 20
 set original(0) {net18}
 set driver(0) [list {input18} {sg13cmos5l_buf_2} {X}]
-set pins(0) [list [list {input18} {sg13cmos5l_buf_2} {X}] [list {_31277_} {sg13cmos5l_and2_1} {A}]]
+set pins(0) [list [list {input18} {sg13cmos5l_buf_2} {X}] [list {_31678_} {sg13cmos5l_and2_1} {A}]]
 set branch(fix_uio7) 0
-set load(fix_uio7) [list {_31277_} {sg13cmos5l_and2_1} {A}]
-set original(1) {net6}
-set driver(1) [list {input6} {sg13cmos5l_buf_2} {X}]
-set pins(1) [list [list {input6} {sg13cmos5l_buf_2} {X}] [list {_31314_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_ui3) 1
-set load(fix_ui3) [list {_31314_} {sg13cmos5l_and2_1} {A}]
-set original(2) {net11}
-set driver(2) [list {input11} {sg13cmos5l_buf_2} {X}]
-set pins(2) [list [list {input11} {sg13cmos5l_buf_2} {X}] [list {_31270_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_uio0) 2
-set load(fix_uio0) [list {_31270_} {sg13cmos5l_and2_1} {A}]
-set original(3) {net7}
-set driver(3) [list {input7} {sg13cmos5l_buf_2} {X}]
-set pins(3) [list [list {input7} {sg13cmos5l_buf_2} {X}] [list {_31310_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_ui4) 3
-set load(fix_ui4) [list {_31310_} {sg13cmos5l_and2_1} {A}]
-set original(4) {net17}
-set driver(4) [list {input17} {sg13cmos5l_buf_2} {X}]
-set pins(4) [list [list {input17} {sg13cmos5l_buf_2} {X}] [list {_31276_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_uio6) 4
-set load(fix_uio6) [list {_31276_} {sg13cmos5l_and2_1} {A}]
+set load(fix_uio7) [list {_31678_} {sg13cmos5l_and2_1} {A}]
+set original(1) {net10}
+set driver(1) [list {input10} {sg13cmos5l_buf_2} {X}]
+set pins(1) [list [list {input10} {sg13cmos5l_buf_2} {X}] [list {_31708_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_ui7) 1
+set load(fix_ui7) [list {_31708_} {sg13cmos5l_and2_1} {A}]
+set original(2) {net17}
+set driver(2) [list {input17} {sg13cmos5l_buf_2} {X}]
+set pins(2) [list [list {input17} {sg13cmos5l_buf_2} {X}] [list {_31676_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_uio6) 2
+set load(fix_uio6) [list {_31676_} {sg13cmos5l_and2_1} {A}]
+set original(3) {net4}
+set driver(3) [list {input4} {sg13cmos5l_buf_2} {X}]
+set pins(3) [list [list {input4} {sg13cmos5l_buf_2} {X}] [list {_31698_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_ui1) 3
+set load(fix_ui1) [list {_31698_} {sg13cmos5l_and2_1} {A}]
+set original(4) {net15}
+set driver(4) [list {input15} {sg13cmos5l_buf_2} {X}]
+set pins(4) [list [list {input15} {sg13cmos5l_buf_2} {X}] [list {_31679_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_uio4) 4
+set load(fix_uio4) [list {_31679_} {sg13cmos5l_and2_1} {A}]
 set original(5) {net5}
 set driver(5) [list {input5} {sg13cmos5l_buf_2} {X}]
-set pins(5) [list [list {input5} {sg13cmos5l_buf_2} {X}] [list {_31313_} {sg13cmos5l_and2_1} {A}]]
+set pins(5) [list [list {input5} {sg13cmos5l_buf_2} {X}] [list {_31695_} {sg13cmos5l_and2_1} {A}]]
 set branch(fix_ui2) 5
-set load(fix_ui2) [list {_31313_} {sg13cmos5l_and2_1} {A}]
-set original(6) {net16}
-set driver(6) [list {input16} {sg13cmos5l_buf_2} {X}]
-set pins(6) [list [list {input16} {sg13cmos5l_buf_2} {X}] [list {_31273_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_uio5) 6
-set load(fix_uio5) [list {_31273_} {sg13cmos5l_and2_1} {A}]
-set original(7) {net8}
-set driver(7) [list {input8} {sg13cmos5l_buf_2} {X}]
-set pins(7) [list [list {input8} {sg13cmos5l_buf_2} {X}] [list {_31312_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_ui5) 7
-set load(fix_ui5) [list {_31312_} {sg13cmos5l_and2_1} {A}]
-set original(8) {net15}
-set driver(8) [list {input15} {sg13cmos5l_buf_2} {X}]
-set pins(8) [list [list {input15} {sg13cmos5l_buf_2} {X}] [list {_31272_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_uio4) 8
-set load(fix_uio4) [list {_31272_} {sg13cmos5l_and2_1} {A}]
-set original(9) {net4}
-set driver(9) [list {input4} {sg13cmos5l_buf_2} {X}]
-set pins(9) [list [list {input4} {sg13cmos5l_buf_2} {X}] [list {_31309_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_ui1) 9
-set load(fix_ui1) [list {_31309_} {sg13cmos5l_and2_1} {A}]
-set original(10) {net13}
-set driver(10) [list {input13} {sg13cmos5l_buf_2} {X}]
-set pins(10) [list [list {input13} {sg13cmos5l_buf_2} {X}] [list {_31268_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_uio2) 10
-set load(fix_uio2) [list {_31268_} {sg13cmos5l_and2_1} {A}]
-set original(11) {net14}
-set driver(11) [list {input14} {sg13cmos5l_buf_2} {X}]
-set pins(11) [list [list {input14} {sg13cmos5l_buf_2} {X}] [list {_31269_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_uio3) 11
-set load(fix_uio3) [list {_31269_} {sg13cmos5l_and2_1} {A}]
-set original(12) {net9}
-set driver(12) [list {input9} {sg13cmos5l_buf_2} {X}]
-set pins(12) [list [list {input9} {sg13cmos5l_buf_2} {X}] [list {_34975_} {sg13cmos5l_and2_1} {A}]]
-set branch(fix_ui6) 12
-set load(fix_ui6) [list {_34975_} {sg13cmos5l_and2_1} {A}]
-set original(13) {bank\[5\].row\[3\]}
-set driver(13) [list {_33961_} {sg13cmos5l_o21ai_1} {Y}]
-set pins(13) [list [list {bank\[5\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[3]}] [list {_33961_} {sg13cmos5l_o21ai_1} {Y}]]
-set branch(fix_slew_f3) 13
-set load(fix_slew_f3) [list {bank\[5\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[3]}]
-set original(14) {bank\[5\].row\[0\]}
-set driver(14) [list {_32907_} {sg13cmos5l_o21ai_1} {Y}]
-set pins(14) [list [list {bank\[5\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[0]}] [list {_32907_} {sg13cmos5l_o21ai_1} {Y}]]
-set branch(fix_slew_f0) 14
-set load(fix_slew_f0) [list {bank\[5\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[0]}]
-set original(15) {bank\[2\].row\[5\]}
-set driver(15) [list {_31704_} {sg13cmos5l_o21ai_1} {Y}]
-set pins(15) [list [list {bank\[2\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[5]}] [list {_31704_} {sg13cmos5l_o21ai_1} {Y}]]
-set branch(fix_slew_c5) 15
-set load(fix_slew_c5) [list {bank\[2\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[5]}]
-set original(16) {bank\[5\].row\[5\]}
-set driver(16) [list {_36873_} {sg13cmos5l_o21ai_1} {Y}]
-set pins(16) [list [list {bank\[5\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[5]}] [list {_36873_} {sg13cmos5l_o21ai_1} {Y}]]
-set branch(fix_slew_f5) 16
-set load(fix_slew_f5) [list {bank\[5\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_ADDR[5]}]
-set original(17) {bank\[2\].wr}
-set driver(17) [list {_26498_} {sg13cmos5l_nor2_1} {Y}]
-set pins(17) [list [list {bank\[2\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_WEN}] [list {_37883_} {sg13cmos5l_nor3_1} {B}] [list {_26498_} {sg13cmos5l_nor2_1} {Y}]]
-set branch(fix_slew_cwen) 17
-set load(fix_slew_cwen) [list {bank\[2\].program_store} {RM_IHPSG13_1P_512x16_c2_bm_bist} {A_WEN}]
-set original(18) {_08163_}
-set driver(18) [list {_36568_} {sg13cmos5l_nor4_1} {Y}]
-set pins(18) [list [list {_36570_} {sg13cmos5l_o21ai_1} {A1}] [list {_36568_} {sg13cmos5l_nor4_1} {Y}]]
-set branch(fix_dout) 18
-set load(fix_dout) [list {_36570_} {sg13cmos5l_o21ai_1} {A1}]
-set match {^(fix_uio7|fix_ui3|fix_uio0|fix_ui4|fix_uio6|fix_ui2|fix_uio5|fix_ui5|fix_uio4|fix_ui1|fix_uio2|fix_uio3|fix_ui6|fix_slew_f3|fix_slew_f0|fix_slew_c5|fix_slew_f5|fix_slew_cwen|fix_dout)$}
+set load(fix_ui2) [list {_31695_} {sg13cmos5l_and2_1} {A}]
+set original(6) {net8}
+set driver(6) [list {input8} {sg13cmos5l_buf_2} {X}]
+set pins(6) [list [list {input8} {sg13cmos5l_buf_2} {X}] [list {_31704_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_ui5) 6
+set load(fix_ui5) [list {_31704_} {sg13cmos5l_and2_1} {A}]
+set original(7) {net9}
+set driver(7) [list {input9} {sg13cmos5l_buf_2} {X}]
+set pins(7) [list [list {input9} {sg13cmos5l_buf_2} {X}] [list {_31707_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_ui6) 7
+set load(fix_ui6) [list {_31707_} {sg13cmos5l_and2_1} {A}]
+set original(8) {net7}
+set driver(8) [list {input7} {sg13cmos5l_buf_2} {X}]
+set pins(8) [list [list {input7} {sg13cmos5l_buf_2} {X}] [list {_31703_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_ui4) 8
+set load(fix_ui4) [list {_31703_} {sg13cmos5l_and2_1} {A}]
+set original(9) {net13}
+set driver(9) [list {input13} {sg13cmos5l_buf_2} {X}]
+set pins(9) [list [list {input13} {sg13cmos5l_buf_2} {X}] [list {_31674_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_uio2) 9
+set load(fix_uio2) [list {_31674_} {sg13cmos5l_and2_1} {A}]
+set original(10) {net14}
+set driver(10) [list {input14} {sg13cmos5l_buf_2} {X}]
+set pins(10) [list [list {input14} {sg13cmos5l_buf_2} {X}] [list {_31675_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_uio3) 10
+set load(fix_uio3) [list {_31675_} {sg13cmos5l_and2_1} {A}]
+set original(11) {net11}
+set driver(11) [list {input11} {sg13cmos5l_buf_2} {X}]
+set pins(11) [list [list {input11} {sg13cmos5l_buf_2} {X}] [list {_31670_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_uio0) 11
+set load(fix_uio0) [list {_31670_} {sg13cmos5l_and2_1} {A}]
+set original(12) {net6}
+set driver(12) [list {input6} {sg13cmos5l_buf_2} {X}]
+set pins(12) [list [list {input6} {sg13cmos5l_buf_2} {X}] [list {_31696_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_ui3) 12
+set load(fix_ui3) [list {_31696_} {sg13cmos5l_and2_1} {A}]
+set original(13) {net12}
+set driver(13) [list {input12} {sg13cmos5l_buf_2} {X}]
+set pins(13) [list [list {input12} {sg13cmos5l_buf_2} {X}] [list {_31671_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_uio1) 13
+set load(fix_uio1) [list {_31671_} {sg13cmos5l_and2_1} {A}]
+set original(14) {net16}
+set driver(14) [list {input16} {sg13cmos5l_buf_2} {X}]
+set pins(14) [list [list {input16} {sg13cmos5l_buf_2} {X}] [list {_31680_} {sg13cmos5l_and2_1} {A}]]
+set branch(fix_uio5) 14
+set load(fix_uio5) [list {_31680_} {sg13cmos5l_and2_1} {A}]
+set original(15) {net2098}
+set driver(15) [list {wire2098} {sg13cmos5l_buf_2} {X}]
+set pins(15) [list [list {_38915_} {sg13cmos5l_dfrbpq_1} {D}] [list {wire2098} {sg13cmos5l_buf_2} {X}]]
+set branch(fix_ui0) 15
+set load(fix_ui0) [list {_38915_} {sg13cmos5l_dfrbpq_1} {D}]
+set original(16) {_16336_}
+set driver(16) [list {_29695_} {sg13cmos5l_o21ai_1} {Y}]
+set pins(16) [list [list {_29701_} {sg13cmos5l_a22oi_1} {A1}] [list {_29695_} {sg13cmos5l_o21ai_1} {Y}]]
+set branch(fix_span) 16
+set load(fix_span) [list {_29701_} {sg13cmos5l_a22oi_1} {A1}]
+set original(17) {_16627_}
+set driver(17) [list {_30019_} {sg13cmos5l_nor4_2} {Y}]
+set pins(17) [list [list {_30326_} {sg13cmos5l_a21oi_1} {A1}] [list {_30325_} {sg13cmos5l_nand2_1} {A}] [list {_30020_} {sg13cmos5l_nand4_1} {D}] [list {_30019_} {sg13cmos5l_nor4_2} {Y}]]
+set branch(fix_split_a) 17
+set load(fix_split_a) [list {_30325_} {sg13cmos5l_nand2_1} {A}]
+set branch(fix_split_b) 17
+set load(fix_split_b) [list {_30326_} {sg13cmos5l_a21oi_1} {A1}]
+set original(18) {_16382_}
+set driver(18) [list {_29746_} {sg13cmos5l_o21ai_1} {Y}]
+set pins(18) [list [list {_29747_} {sg13cmos5l_and2_1} {B}] [list {_29746_} {sg13cmos5l_o21ai_1} {Y}]]
+set branch(fix_table) 18
+set load(fix_table) [list {_29747_} {sg13cmos5l_and2_1} {B}]
+set original(19) {_06595_}
+set driver(19) [list {_35249_} {sg13cmos5l_a221oi_1} {Y}]
+set pins(19) [list [list {wire768} {sg13cmos5l_buf_2} {A}] [list {_35249_} {sg13cmos5l_a221oi_1} {Y}]]
+set branch(fix_margin) 19
+set load(fix_margin) [list {wire768} {sg13cmos5l_buf_2} {A}]
+set match {^(fix_uio7|fix_ui7|fix_uio6|fix_ui1|fix_uio4|fix_ui2|fix_ui5|fix_ui6|fix_ui4|fix_uio2|fix_uio3|fix_uio0|fix_ui3|fix_uio1|fix_uio5|fix_ui0|fix_span|fix_split_a|fix_split_b|fix_table|fix_margin)$}
 # Require a separately pinned source ODB, read.tcl, libraries and SDC.
 if {![file isdirectory changed] || [llength [glob -nocomplain changed/*]]} {error "need empty changed/"}
 set f [open sites.txt r]

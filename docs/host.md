@@ -2,7 +2,7 @@
 
 [Clocking](#clocking-one-window) · [Boot](#cold-boot) · [Frames](#reading-a-frame) · [Controls](#controls-and-ownership) · [Deadline](#setting-a-deadline) · [Replacement](#replacing-one-program) · [Recovery](#services-and-faults) · [Trace](#fetching-a-trace)
 
-Atlas uses profile `6AD8`. Give one host exclusive access. All six lanes share a [serial link](../src/link.v), a reply cache and one phase bit. [atlas_host.py](../tools/atlas_host.py) packs commands and checks receipts. Your transport clocks the pins.
+Atlas uses profile `6AD8`. That identifies the link format. Earlier chips share this profile but lack [REACT](react.md). Check the hardware revision before loading a table program. Give one host exclusive access. All six lanes share a [serial link](../src/link.v), a reply cache and one phase bit. [atlas_host.py](../tools/atlas_host.py) packs commands and checks receipts. Your transport clocks the pins.
 
 ## First exchange
 

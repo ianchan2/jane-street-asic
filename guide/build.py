@@ -10,8 +10,8 @@ from record import capture
 from figure import render as timing_figure
 here=Path(__file__).resolve().parent
 tree=[
-    ('Overview', [('intro','Atlas')]),
-    ('Capabilities', [('bench','Program a lane'),('shadow','Sensor replay'),('shadow-notes','Learning on chip'),('round','Eight programs'),('ring','Two chips'),('two-chips','How they connect'),('workbench','Browser circuit'),('pace','Rate viewer'),('rates','Measuring bit time'),('experiment','Six at once'),('challenge','A new protocol')]),
+    ('Overview', [('intro','Atlas'),('trials','Experiment tour')]),
+    ('Capabilities', [('table','Turn a wheel'),('react','Transition tables'),('bench','Program a lane'),('shadow','Sensor replay'),('shadow-notes','Learning on chip'),('round','Eight programs'),('ring','Two chips'),('two-chips','How they connect'),('workbench','Browser circuit'),('pace','Rate viewer'),('rates','Measuring bit time'),('experiment','Six at once'),('challenge','A new protocol')]),
     ('Architecture', [('guide','How a lane works')]),
     ('Design process', [('history','Design history'),('method','Design decisions'),('physical','Physical design')]),
     ('Verification', [('verification','Checking the pins'),('inspection','View the traces')]),
@@ -21,6 +21,7 @@ tree=[
                    ('hardening','Layout inputs'),('credits','Credits')]),
 ]
 def file(i):
+    if i=='table':return root/'guide/workbench/table.html.in'
     if i=='shadow':return root/'guide/shadow.html.in'
     if i=='shadow-notes':return root/'test/shadow/README.md'
     if i=='round':return root/'test/round/README.md'
@@ -140,6 +141,8 @@ records=json.loads(recordings)
 arts=[]
 for page,i in ids.items():
     if i in ('signals','interactive'):
+        body=page.read_text()
+    elif i=='table':
         body=page.read_text()
     elif i=='shadow':
         table=subprocess.check_output([sys.executable,'-IB',here/'shadow.py'],text=True)

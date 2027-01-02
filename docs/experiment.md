@@ -4,16 +4,16 @@ The host starts six jobs in sequence. A waits for the SPI controller to select i
 
 ![Pin transitions in three trials](simultaneous.svg)
 
-The [routed delay replay](../timed/README.md) shows what happens within that clock period. The first and last transitions are 1,161 ps apart. The table gives the delay from the rising edge at tick 214342 to each wrapper event, using nominal interconnect, typical cells at 1.2 V and 25 °C, and ideal external drives.
+The [routed delay replay](../timed/README.md) shows what happens within that clock period. The first and last transitions are 1,369 ps apart. The table gives the delay from the rising edge at tick 214342 to each wrapper event, using nominal interconnect, typical cells at 1.2 V and 25 °C, and ideal external drives.
 
 | Delay | Change |
 |---:|---|
-| 1,878 ps | A lowers SPI MISO on UO1. |
-| 1,929 ps | B enables the UIO4 pull-down for UART. |
-| 2,362 ps | E lowers Manchester data on UO5. |
-| 2,553 ps | F raises MDC on UIO3. |
-| 2,906 ps | C releases SCL on UIO6. |
-| 3,039 ps | D lowers direction on UO7. |
+| 1,943 ps | A lowers SPI MISO on UO1. |
+| 1,999 ps | B enables the UIO4 pull-down for UART. |
+| 2,547 ps | E lowers Manchester data on UO5. |
+| 2,983 ps | C releases SCL on UIO6. |
+| 3,018 ps | D lowers direction on UO7. |
+| 3,312 ps | F raises MDC on UIO3. |
 
 The plot shows sampled digital levels. The delays above come from a separate propagation model at the wrapper boundary. Neither includes package or board effects.
 

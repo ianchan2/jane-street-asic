@@ -44,9 +44,17 @@ PY
     ;;
   trials)
     mkdir "$dest"
+    python3 -IB test/test_react.py
+    python3 -IB test/react_engine/run.py --control
+    python3 -IB test/react/case.py --kit "$kit" --out "$dest/react"
+    python3 -IB test/observed/case.py --kit "$kit" --out "$dest/observed"
+    python3 -IB test/hidden/case.py --kit "$kit" --out "$dest/hidden"
+    python3 -IB test/fresh/case.py --kit "$kit" --out "$dest/fresh"
     python3 -IB test/lockstep/run.py --control
     python3 -IB guide/workbench/compare.py
     mkdir "$dest/editor"
+    node test/react/browser.js
+    python3 -IB test/react/figure.py --check
     node guide/workbench/examples.js "$dest/editor"
     for file in "$dest"/editor/*.asm; do
       python3 -IB guide/workbench/load.py "$file" --out "${file%.asm}"

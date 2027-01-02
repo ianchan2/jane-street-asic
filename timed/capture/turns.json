@@ -1,123 +1,23 @@
 {
-  "model": {
-    "gate_sha256": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-    "generator": {
-      "check.py": "7e3b2ed57e8917557fc25efdd37aafd31a779cb1f994666c0bae08bf92685ed3",
-      "delays.py": "f0cf5b8d5e2e8b0ccd151e54431aba57c225e5b368509035dc2a6d03ff655262",
-      "edges.py": "1e1dad570a306dd20840ccc390664afb02c8c8b3d60528d07707ffd0e1e62c8f",
-      "observe.py": "9bf95767d021dbaaf81a8092512a60cbfe9b54a709a068a55a8b5c81ea041fe7",
-      "run.py": "4808263b1f15fcb91de393989b08c701ce807dcaeaa98f4b07e7b4c4547b9932"
-    },
-    "instrumented_bench_sha256": "b79567a3714688d635d8c2402b077e01bb0a3f0be357b81c719b72379023fe99",
-    "profile_sha256": "c1347fef2b2a35d79dfddc55289ac7d518a4f667750df79ca8cff4afdc9f5f7f",
-    "sdf_sha256": "f11aa94a949769b052926c050058761f3d06d2841011b731724ff705f9a61d54"
-  },
-  "usb_ep0": {
-    "decision_sha256": "4d2206a0c996c18a8650ca870d24b14329e78d1d3aaa3745fdf5a90c2f4bc767",
-    "edge_sha256": "676c12ce90e73dd8e053dda1cf291cca8d57cf4f3e16a2cfee7bf3bd6eb591b6",
-    "edges": {
-      "bit_transitions": 56630,
-      "changed_ticks": 55263,
-      "checked_ticks": 512749,
-      "clear_event": {
-        "after_fall_ps": 2433,
-        "rise_ps": 10766,
-        "tick": 512747
-      },
-      "distinct_instants": 56158,
-      "duplicate_records": 0,
-      "latest_delta_ps": 2836,
-      "max_vector_skew_ps": 1097,
-      "mhz": 60,
-      "min_before_fall_ps": 5497,
-      "min_hold_ps": 1739,
-      "multi_bit_ticks": 1183,
-      "skewed_ticks": 813,
-      "ticks": 512760,
-      "transitions_by_pin": {
-        "uio_oe[0]": 0,
-        "uio_oe[1]": 0,
-        "uio_oe[2]": 0,
-        "uio_oe[3]": 0,
-        "uio_oe[4]": 0,
-        "uio_oe[5]": 0,
-        "uio_oe[6]": 0,
-        "uio_oe[7]": 0,
-        "uio_out[0]": 0,
-        "uio_out[1]": 0,
-        "uio_out[2]": 0,
-        "uio_out[3]": 0,
-        "uio_out[4]": 0,
-        "uio_out[5]": 0,
-        "uio_out[6]": 0,
-        "uio_out[7]": 0,
-        "uo_out[0]": 3158,
-        "uo_out[1]": 958,
-        "uo_out[2]": 944,
-        "uo_out[3]": 50,
-        "uo_out[4]": 51520,
-        "uo_out[5]": 0,
-        "uo_out[6]": 0,
-        "uo_out[7]": 0
-      },
-      "vector_updates": 56158
-    },
-    "falling_sha256": "8cf20be7958131eb17409017796065bb5a61bf20cab13e865bac13fbd06295c3",
-    "late_sha256": "784fa3a6f200e498f45e4308b847d3776f05f139f84244e6264de199e14dda71",
-    "name": "usb_ep0",
-    "ownership": "pass",
-    "probe_sha256": "d651693a6b643003872d2657d9cd0d1156ec09f99e912619ceeca892ab1db4b4",
-    "stimulus_sha256": "5298f68e8087710d426c2c7aa69dc6060660b84aeb79e3e64867a7875c15d378",
-    "strict_prefix": null,
-    "timing": {
-      "max_enable_lead_ps": 12,
-      "max_pair_skew_ps": 62,
-      "nominal_bps": 1500000,
-      "post_ack_address": 5,
-      "release_to_next_K_min_ps": 1356516,
-      "replies": 25,
-      "rx_J_to_enable_ps": [
-        2010199,
-        2010200
-      ],
-      "status_ack": [
-        "absent",
-        "D3",
-        "D2"
-      ],
-      "sync_DM_bit_ps": [
-        666653,
-        666680
-      ],
-      "transient_SE0_count_max_ps": [
-        454,
-        62
-      ],
-      "transient_SE1_count_max_ps": [
-        0,
-        0
-      ]
-    }
-  },
   "arbitration": {
     "decision_sha256": "5c3406da5a64609b3cc503b57ca133f0965580345e86e04cce99cd2c8bfea149",
-    "edge_sha256": "1e01b526b417714b0fb7c93e52cafca4f62ac0ef2607d211678a5f66c6dfce62",
+    "edge_sha256": "ed22793d92b5e98939648d430d1853d35ca557a097cb9d32750be72574b65609",
     "edges": {
       "bit_transitions": 1712,
       "changed_ticks": 1711,
       "checked_ticks": 262827,
       "clear_event": {
-        "after_fall_ps": 2433,
-        "rise_ps": 10766,
+        "after_fall_ps": 1522,
+        "rise_ps": 9855,
         "tick": 262825
       },
       "distinct_instants": 1712,
       "duplicate_records": 0,
-      "latest_delta_ps": 2836,
+      "latest_delta_ps": 2587,
       "max_vector_skew_ps": 0,
       "mhz": 60,
-      "min_before_fall_ps": 5497,
-      "min_hold_ps": 1940,
+      "min_before_fall_ps": 5746,
+      "min_hold_ps": 2063,
       "multi_bit_ticks": 0,
       "skewed_ticks": 0,
       "ticks": 262838,
@@ -153,10 +53,10 @@
     "late_sha256": "7e70692ff6228c54f3251dfe1825c3a825a9b15888a8f1ee9a3062beded2dd98",
     "name": "arbitration",
     "ownership": "FAIL",
-    "probe_sha256": "a1804ea8be043a5c1124423d59554737e0dc52f77de9c8dd55bc3162ce5beee9",
+    "probe_sha256": "0ad7520a49e9cd26937f3edcb5be394569b20d84a0f0cac66b6d6b5b729b0105",
     "stimulus_sha256": "d56f5949a47d3c999f20e3fcdbc9766e3f01bb77548ecfb95fc9327ea434c00b",
     "strict_prefix": {
-      "edges.txt": "ec7186904db4adb532b03ce511be1f1c674a8d1f1ab816dbdaa73928ff7227dd",
+      "edges.txt": "e8abd972e115ff3974c0b06d966c7b97e712845ee2466c97c35651c1e78fa232",
       "late.hex": "2398dc0dbbe5addac4042d7ad2f967872955fef3db4ac54222c0c54b755c3d89",
       "out.hex": "080893fd39e879c33eb52ca16f524ef99a271b6b616bb8f689e4a8c10eb0154b"
     },
@@ -169,12 +69,12 @@
         "crc": {
           "ack_tick": 231650,
           "loss_tick": 227690,
-          "release_margin_ps": 1989726
+          "release_margin_ps": 1989603
         },
         "delimiter": {
           "ack_tick": 246094,
           "loss_tick": 242014,
-          "release_margin_ps": 1989727
+          "release_margin_ps": 1989604
         },
         "fresh": {
           "ack_tick": 261258,
@@ -183,26 +83,26 @@
         "lost0": {
           "ack_tick": 224548,
           "loss_tick": 220468,
-          "release_margin_ps": 1989727,
-          "release_ps": 3744476940,
-          "sink_ps": 3742477028,
-          "width_ps": 1999912
+          "release_margin_ps": 1989604,
+          "release_ps": 3744477063,
+          "sink_ps": 3742477166,
+          "width_ps": 1999897
         },
         "lost1": {
           "ack_tick": 217326,
           "loss_tick": 212886,
-          "release_margin_ps": -10273,
-          "release_ps": 3624110273,
-          "sink_ps": 3622110361,
-          "width_ps": 1999912
+          "release_margin_ps": -10396,
+          "release_ps": 3624110396,
+          "sink_ps": 3622110499,
+          "width_ps": 1999897
         },
         "lost10": {
           "ack_tick": 209864,
           "loss_tick": 204464,
-          "release_margin_ps": -10274,
-          "release_ps": 3499743607,
-          "sink_ps": 3497743695,
-          "width_ps": 1999912
+          "release_margin_ps": -10397,
+          "release_ps": 3499743730,
+          "sink_ps": 3497743833,
+          "width_ps": 1999897
         },
         "no-ack": {
           "ack_tick": 253196,
@@ -211,65 +111,165 @@
         "stuff": {
           "ack_tick": 238872,
           "loss_tick": 234792,
-          "release_margin_ps": 1989727
+          "release_margin_ps": 1989604
         }
       },
       "kbit_s": 500,
-      "min_oe_to_75pct_ps": 1497972,
+      "min_oe_to_75pct_ps": 1497834,
       "oe_edges": 114,
       "same_low_overlap_ps": {
-        "204464": 10274,
-        "212886": 10273
+        "204464": 10397,
+        "212886": 10396
       },
       "strict_exclusion": false
     }
   },
+  "benches": {
+    "diagnostic": "549ee0361594f6ec1f0396e078b3875a9b2a987a881ae55f2638cb2dba985e22",
+    "exclusive": "2e72ad2eba4ff46e9966573af60aafa5d11639e2809fc969a754e8c74c7f7b93",
+    "shared": "9f580078567310b7cf546a3a97cf2de9d9476634bb1ad4ad28a6e904be22101d",
+    "usb_ep0": "2e72ad2eba4ff46e9966573af60aafa5d11639e2809fc969a754e8c74c7f7b93"
+  },
+  "endings": {
+    "diagnostic": [
+      "ownership violation tick 204463 time 3407733333 en=01 data=00 outside=fe",
+      "ownership violation tick 212885 time 3548100000 en=01 data=00 outside=fe",
+      "Samples 262838",
+      "FATAL: test.sv:148: deferred ownership failures 2",
+      "       Time: 4380641633  Scope: cold"
+    ],
+    "exclusive": [
+      "FATAL: test.sv:22: dual drive at 3407733333",
+      "       Time: 3407733333  Scope: cold"
+    ],
+    "shared": [
+      "Samples 262838",
+      "test.sv:151: $finish called at 4380641633 (1ps)"
+    ],
+    "usb_ep0": [
+      "Samples 512760",
+      "test.sv:144: $finish called at 8546008300 (1ps)"
+    ]
+  },
+  "logs": {
+    "diagnostic": "2995dca28c3778fc868ef35f866608fe8d210095106251b140516565b9fb0769",
+    "exclusive": "804444e0f1641700e57a120459bababacc6c8a6fbfbf4c09ea5c5649b72ee935",
+    "shared": "f7ab73ee723aa0c2282398371ec0b3ef5fcd92feb5b6eb1d2a55de7ddb2bf8c6",
+    "usb_ep0": "a0aef72bfb345aeb96c02fa33d62b57ca75b1dd52dfd52533a8a6996653c41f2"
+  },
+  "memory": {
+    "exclusive": [
+      "memory 0 tick 98531 delta 3711",
+      "memory 0 tick 98531 delta 3712",
+      "memory 0 tick 98531 delta 3713",
+      "memory 0 tick 98531 delta 3714",
+      "memory 1 tick 115107 delta 3710",
+      "memory 1 tick 115107 delta 3711",
+      "memory 1 tick 115107 delta 3716",
+      "memory 1 tick 115107 delta 3721",
+      "memory 2 tick 131491 delta 3710",
+      "memory 2 tick 131491 delta 3713",
+      "memory 2 tick 131491 delta 3718",
+      "memory 2 tick 131491 delta 3720",
+      "memory 3 tick 147875 delta 3739",
+      "memory 3 tick 147875 delta 3744",
+      "memory 3 tick 147875 delta 3749",
+      "memory 3 tick 147875 delta 3750",
+      "memory 4 tick 164259 delta 3739",
+      "memory 4 tick 164259 delta 3742",
+      "memory 4 tick 164259 delta 3746",
+      "memory 4 tick 164259 delta 3747",
+      "memory 5 tick 180643 delta 3710",
+      "memory 5 tick 180643 delta 3711",
+      "memory 5 tick 180643 delta 3718",
+      "memory 5 tick 180643 delta 3721"
+    ],
+    "usb_ep0": [
+      "memory 0 tick 98531 delta 3711",
+      "memory 0 tick 98531 delta 3714",
+      "memory 0 tick 98531 delta 3715",
+      "memory 0 tick 98531 delta 3716",
+      "memory 1 tick 115107 delta 3710",
+      "memory 1 tick 115107 delta 3711",
+      "memory 1 tick 115107 delta 3726",
+      "memory 1 tick 115107 delta 3728",
+      "memory 2 tick 131491 delta 3710",
+      "memory 2 tick 131491 delta 3713",
+      "memory 2 tick 131491 delta 3718",
+      "memory 2 tick 131491 delta 3720",
+      "memory 3 tick 147875 delta 3739",
+      "memory 3 tick 147875 delta 3744",
+      "memory 3 tick 147875 delta 3749",
+      "memory 3 tick 147875 delta 3750",
+      "memory 4 tick 164259 delta 3739",
+      "memory 4 tick 164259 delta 3742",
+      "memory 4 tick 164259 delta 3746",
+      "memory 4 tick 164259 delta 3747",
+      "memory 5 tick 180643 delta 3710",
+      "memory 5 tick 180643 delta 3711",
+      "memory 5 tick 180643 delta 3718",
+      "memory 5 tick 180643 delta 3721"
+    ]
+  },
+  "model": {
+    "gate_sha256": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+    "generator": {
+      "check.py": "d23dd96034c03be30c20d0c0f64aba13517f323afa07920ac327d8e613bec570",
+      "delays.py": "7c659b65c96c7e9fbe5ae22d4b1593aa8db5c0ef0ae10d1d3cbeebb8d2118206",
+      "edges.py": "1e1dad570a306dd20840ccc390664afb02c8c8b3d60528d07707ffd0e1e62c8f",
+      "observe.py": "488d68ce775f97705ca1a1a5267df4746191e688170501007594a773ede895a6",
+      "run.py": "4808263b1f15fcb91de393989b08c701ce807dcaeaa98f4b07e7b4c4547b9932"
+    },
+    "instrumented_bench_sha256": "2e72ad2eba4ff46e9966573af60aafa5d11639e2809fc969a754e8c74c7f7b93",
+    "profile_sha256": "5f4a46911b9968b7d470660dd05a9221b0a5900acc1a7d977946d2581262c11e",
+    "sdf_sha256": "b754117d8cc20d049a02c2cf245fb5ca230be8375c668df8dbb6381cce08d4e8"
+  },
   "shared": {
+    "after_chip_sample_ps": 491666,
+    "before_peer_sample_ps": 1489500,
     "bits": 528,
-    "shared_zeros": 46,
-    "wire_edges": 222,
-    "overlapping_low_intervals": 16,
+    "bus_sha256": "1ef8876bf5dc9c8870625753d61fc3f792c32f45dc9188233fd5a60a4df9943a",
+    "edges_sha256": "ed22793d92b5e98939648d430d1853d35ca557a097cb9d32750be72574b65609",
     "losses": {
-      "lost10": {
-        "loss_tick": 204464,
-        "released_before_sample_ps": 1498060,
-        "ack_tick": 209864,
-        "assertion_ps": 10362,
-        "width_ps": 1999912,
-        "release_in_delimiter_ps": 10274
-      },
-      "lost1": {
-        "loss_tick": 212886,
-        "released_before_sample_ps": 1498060,
-        "ack_tick": 217326,
-        "assertion_ps": 10361,
-        "width_ps": 1999912,
-        "release_in_delimiter_ps": 10273
-      },
-      "lost0": {
-        "loss_tick": 220468,
-        "released_before_sample_ps": 3498060,
-        "ack_tick": 224548,
-        "assertion_ps": 10361,
-        "width_ps": 1999912,
-        "release_in_delimiter_ps": 10273
-      },
       "crc": {
         "loss_tick": 227690,
-        "released_before_sample_ps": 3498060
-      },
-      "stuff": {
-        "loss_tick": 234792,
-        "released_before_sample_ps": 3498060
+        "released_before_sample_ps": 3497937
       },
       "delimiter": {
         "loss_tick": 242014,
-        "released_before_sample_ps": 3498060
+        "released_before_sample_ps": 3497937
+      },
+      "lost0": {
+        "ack_tick": 224548,
+        "assertion_ps": 10499,
+        "loss_tick": 220468,
+        "release_in_delimiter_ps": 10396,
+        "released_before_sample_ps": 3497937,
+        "width_ps": 1999897
+      },
+      "lost1": {
+        "ack_tick": 217326,
+        "assertion_ps": 10499,
+        "loss_tick": 212886,
+        "release_in_delimiter_ps": 10396,
+        "released_before_sample_ps": 1497937,
+        "width_ps": 1999897
+      },
+      "lost10": {
+        "ack_tick": 209864,
+        "assertion_ps": 10500,
+        "loss_tick": 204464,
+        "release_in_delimiter_ps": 10397,
+        "released_before_sample_ps": 1497937,
+        "width_ps": 1999897
+      },
+      "stuff": {
+        "loss_tick": 234792,
+        "released_before_sample_ps": 3497937
       }
     },
-    "before_peer_sample_ps": 1489638,
-    "after_chip_sample_ps": 491666,
     "output_transitions": 1712,
+    "overlapping_low_intervals": 16,
     "pops": [
       0,
       2,
@@ -282,100 +282,100 @@
       0
     ],
     "rejections": {
-      "hidden": "forbidden sink after arbitration loss",
       "edge-only": "forbidden sink after arbitration loss",
-      "false-ack": "false ACK"
+      "false-ack": "false ACK",
+      "hidden": "forbidden sink after arbitration loss"
     },
-    "stimulus_sha256": "14541897bcc7ab7f1df910dbdc8a33f24843f84ee65a3cc280b0a5027881bcbb",
-    "bus_sha256": "31ae3eeae5a63298108f4615348eeb66778c2560fca09f2642ab0c91ffad4a6b",
     "rising_sha256": "21944edaf85c9b7aaaa50c0114a24e06cd96691dc2aa3f52ccaea01a67d695af",
-    "edges_sha256": "1e01b526b417714b0fb7c93e52cafca4f62ac0ef2607d211678a5f66c6dfce62"
+    "shared_zeros": 46,
+    "stimulus_sha256": "14541897bcc7ab7f1df910dbdc8a33f24843f84ee65a3cc280b0a5027881bcbb",
+    "wire_edges": 222
   },
-  "benches": {
-    "exclusive": "b79567a3714688d635d8c2402b077e01bb0a3f0be357b81c719b72379023fe99",
-    "diagnostic": "311b735ba58adbf6c58f165622ce81149fd5920cfced87aa10be0e6ce45dfeae",
-    "usb_ep0": "b79567a3714688d635d8c2402b077e01bb0a3f0be357b81c719b72379023fe99",
-    "shared": "5effcfbe6c3b5dbe0301bdb1945ef8627c38935a22ed843e43d5b0503f50f1bc"
-  },
-  "logs": {
-    "exclusive": "902a592e675af181641f4988c504724389d44c946f34bf9134b97aab30c9a30e",
-    "diagnostic": "75cfa11aede035bb4cea91a1db96d24489697d6b13729c8c0c5ec92124740885",
-    "usb_ep0": "106d5679ebe299857050790daba75ecfd2ceda6ff41c095517ec0ef93fcc6e7d",
-    "shared": "4ebfacbb5249c044b3f94525cc5991798bb9487c398c940b35f21594b84a1d78"
-  },
-  "memory": {
-    "exclusive": [
-      "memory 0 tick 98531 delta 3717",
-      "memory 0 tick 98531 delta 3720",
-      "memory 0 tick 98531 delta 3731",
-      "memory 0 tick 98531 delta 3734",
-      "memory 1 tick 115107 delta 3715",
-      "memory 1 tick 115107 delta 3723",
-      "memory 1 tick 115107 delta 3727",
-      "memory 1 tick 115107 delta 3735",
-      "memory 2 tick 131491 delta 3701",
-      "memory 2 tick 131491 delta 3702",
-      "memory 2 tick 131491 delta 3712",
-      "memory 2 tick 131491 delta 3716",
-      "memory 3 tick 147875 delta 3732",
-      "memory 3 tick 147875 delta 3750",
-      "memory 3 tick 147875 delta 3752",
-      "memory 3 tick 147875 delta 3755",
-      "memory 4 tick 164259 delta 3738",
-      "memory 4 tick 164259 delta 3739",
-      "memory 4 tick 164259 delta 3740",
-      "memory 4 tick 164259 delta 3742",
-      "memory 5 tick 180643 delta 3712",
-      "memory 5 tick 180643 delta 3715",
-      "memory 5 tick 180643 delta 3716",
-      "memory 5 tick 180643 delta 3717"
-    ],
-    "usb_ep0": [
-      "memory 0 tick 98531 delta 3706",
-      "memory 0 tick 98531 delta 3717",
-      "memory 0 tick 98531 delta 3720",
-      "memory 0 tick 98531 delta 3731",
-      "memory 1 tick 115107 delta 3723",
-      "memory 1 tick 115107 delta 3727",
-      "memory 1 tick 115107 delta 3735",
-      "memory 1 tick 115107 delta 3736",
-      "memory 2 tick 131491 delta 3701",
-      "memory 2 tick 131491 delta 3702",
-      "memory 2 tick 131491 delta 3712",
-      "memory 2 tick 131491 delta 3716",
-      "memory 3 tick 147875 delta 3732",
-      "memory 3 tick 147875 delta 3750",
-      "memory 3 tick 147875 delta 3752",
-      "memory 3 tick 147875 delta 3755",
-      "memory 4 tick 164259 delta 3738",
-      "memory 4 tick 164259 delta 3739",
-      "memory 4 tick 164259 delta 3740",
-      "memory 4 tick 164259 delta 3742",
-      "memory 5 tick 180643 delta 3712",
-      "memory 5 tick 180643 delta 3715",
-      "memory 5 tick 180643 delta 3716",
-      "memory 5 tick 180643 delta 3717"
-    ]
-  },
-  "endings": {
-    "exclusive": [
-      "FATAL: test.sv:22: dual drive at 3407733333",
-      "       Time: 3407733333  Scope: cold"
-    ],
-    "diagnostic": [
-      "ownership violation tick 204463 time 3407733333 en=01 data=00 outside=fe",
-      "ownership violation tick 212885 time 3548100000 en=01 data=00 outside=fe",
-      "Samples 262838",
-      "FATAL: test.sv:148: deferred ownership failures 2",
-      "       Time: 4380641633  Scope: cold"
-    ],
-    "usb_ep0": [
-      "Samples 512760",
-      "test.sv:144: $finish called at 8546008300 (1ps)"
-    ],
-    "shared": [
-      "Samples 262838",
-      "test.sv:151: $finish called at 4380641633 (1ps)"
-    ]
+  "usb_ep0": {
+    "decision_sha256": "4d2206a0c996c18a8650ca870d24b14329e78d1d3aaa3745fdf5a90c2f4bc767",
+    "edge_sha256": "60528573fb4fba2bfda936e27eb586120c631b89bd7b7def0bda7dfb2eb03ebc",
+    "edges": {
+      "bit_transitions": 56630,
+      "changed_ticks": 55263,
+      "checked_ticks": 512749,
+      "clear_event": {
+        "after_fall_ps": 1522,
+        "rise_ps": 9855,
+        "tick": 512747
+      },
+      "distinct_instants": 56630,
+      "duplicate_records": 0,
+      "latest_delta_ps": 2587,
+      "max_vector_skew_ps": 705,
+      "mhz": 60,
+      "min_before_fall_ps": 5746,
+      "min_hold_ps": 1882,
+      "multi_bit_ticks": 1183,
+      "skewed_ticks": 1183,
+      "ticks": 512760,
+      "transitions_by_pin": {
+        "uio_oe[0]": 0,
+        "uio_oe[1]": 0,
+        "uio_oe[2]": 0,
+        "uio_oe[3]": 0,
+        "uio_oe[4]": 0,
+        "uio_oe[5]": 0,
+        "uio_oe[6]": 0,
+        "uio_oe[7]": 0,
+        "uio_out[0]": 0,
+        "uio_out[1]": 0,
+        "uio_out[2]": 0,
+        "uio_out[3]": 0,
+        "uio_out[4]": 0,
+        "uio_out[5]": 0,
+        "uio_out[6]": 0,
+        "uio_out[7]": 0,
+        "uo_out[0]": 3158,
+        "uo_out[1]": 958,
+        "uo_out[2]": 944,
+        "uo_out[3]": 50,
+        "uo_out[4]": 51520,
+        "uo_out[5]": 0,
+        "uo_out[6]": 0,
+        "uo_out[7]": 0
+      },
+      "vector_updates": 56630
+    },
+    "falling_sha256": "8cf20be7958131eb17409017796065bb5a61bf20cab13e865bac13fbd06295c3",
+    "late_sha256": "784fa3a6f200e498f45e4308b847d3776f05f139f84244e6264de199e14dda71",
+    "name": "usb_ep0",
+    "ownership": "pass",
+    "probe_sha256": "b08fa68ab3057ab6247c29a2501c7714bcbc28a15234263fc250cd2f830b7cf8",
+    "stimulus_sha256": "5298f68e8087710d426c2c7aa69dc6060660b84aeb79e3e64867a7875c15d378",
+    "strict_prefix": null,
+    "timing": {
+      "max_enable_lead_ps": 15,
+      "max_pair_skew_ps": 46,
+      "nominal_bps": 1500000,
+      "post_ack_address": 5,
+      "release_to_next_K_min_ps": 1356419,
+      "replies": 25,
+      "rx_J_to_enable_ps": [
+        2010307,
+        2010308
+      ],
+      "status_ack": [
+        "absent",
+        "D3",
+        "D2"
+      ],
+      "sync_DM_bit_ps": [
+        666666,
+        666667
+      ],
+      "transient_SE0_count_max_ps": [
+        926,
+        46
+      ],
+      "transient_SE1_count_max_ps": [
+        0,
+        0
+      ]
+    }
   }
 }

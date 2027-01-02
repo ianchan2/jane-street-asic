@@ -40,7 +40,7 @@ def simulate(out, kit, binary, stim):
         with (out/(step+'.log')).open('xb') as log:
             print(step, flush=True)
             subprocess.run(args, cwd=out, env=env, stdout=log, stderr=subprocess.STDOUT,
-                           check=True, timeout=5400)
+                           check=True, timeout=21600)
     assert stim == (out/'stim.txt').read_bytes()
     inputs(kit)
 

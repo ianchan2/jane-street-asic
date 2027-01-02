@@ -28,11 +28,11 @@ pristine lane pass 94 checks
 pristine fifo pass 50 checks
 pristine bridge pass 14 checks
 pristine coding pass 8 checks
-late_store engine.v:146 ==->> assertion_kill late_store expected 0x25 observed 0x28
-store_atomic engine.v:175 &&->|| assertion_kill store_atomic expected 0x5a observed 0xa7
-stale_high engine.v:73 ==->!= assertion_kill stale_high expected 0x20 observed 0x28
-poll_expired engine.v:251 -->+ assertion_kill poll_expired expected 0x21 observed 0x20
-wrong_preset engine.v:102 &->| assertion_kill wrong_preset expected 0x24 observed 0x20
+late_store engine.v:154 ==->> assertion_kill late_store expected 0x25 observed 0x28
+store_atomic engine.v:183 &&->|| assertion_kill store_atomic expected 0x5a observed 0xa7
+stale_high engine.v:77 ==->!= assertion_kill stale_high expected 0x20 observed 0x28
+poll_expired engine.v:277 -->+ assertion_kill poll_expired expected 0x21 observed 0x20
+wrong_preset engine.v:110 &->| assertion_kill wrong_preset expected 0x24 observed 0x20
 stray_data word_legal.v:41 ==-><= assertion_kill stray_data expected 0x24 observed 0x20
 publish_head queue.v:47 ==->!= assertion_kill publish_head expected 0x230 observed 0x231
 exact_room queue.v:36 >=->> assertion_kill exact_room expected 0x1 observed 0x0

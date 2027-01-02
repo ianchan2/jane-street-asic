@@ -1,13 +1,13 @@
 {
-  "raw_magic": 355400,
+  "raw_magic": 355406,
   "inside": {
-    "bank[0].program_store": 57929,
-    "bank[1].program_store": 57934,
-    "bank[2].program_store": 57927,
-    "bank[3].program_store": 57933,
-    "bank[4].program_store": 57929,
-    "bank[5].program_store": 57931,
-    "trace.events": 7817
+    "bank[0].program_store": 57925,
+    "bank[1].program_store": 57933,
+    "bank[2].program_store": 57929,
+    "bank[3].program_store": 57937,
+    "bank[4].program_store": 57930,
+    "bank[5].program_store": 57936,
+    "trace.events": 7816
   },
   "minimum_inset_nm": 40,
   "outside": 0,
@@ -33,7 +33,7 @@
         228800,
         685735
       ],
-      "ordered_sha256": "f2189830800342102f162591c9db5726d02d5deb38066a01cc0acdcab9244b75"
+      "ordered_sha256": "d03578ed06a1bc9246f51c8e231d0fa28d57060677004116114fd0039acdec54"
     },
     "Extension of tie diffusion beyond tie contact < 6.0um (LU.d, LU.d1)": {
       "count": 3696,
@@ -73,17 +73,17 @@
         230775,
         684785
       ],
-      "ordered_sha256": "983dd00275463a079fa7d6a77716e5cc4d141ce768a92298217be7e48b42563a"
+      "ordered_sha256": "755646a1c296010002ee803ab2b9dcc4d4e68f09032a49aae6da8574ec629613"
     },
     "N-Diffusion spacing to N-well in SRAM < 54 (NW.d exception)": {
-      "count": 1411,
+      "count": 1409,
       "inside": {
-        "bank[0].program_store": 228,
+        "bank[0].program_store": 226,
         "bank[1].program_store": 232,
         "bank[2].program_store": 228,
         "bank[3].program_store": 232,
-        "bank[4].program_store": 230,
-        "bank[5].program_store": 232,
+        "bank[4].program_store": 229,
+        "bank[5].program_store": 233,
         "trace.events": 29
       },
       "minimum_nm": 40,
@@ -93,7 +93,7 @@
         228670,
         686005
       ],
-      "ordered_sha256": "c3c1f06f817e0d0736146786efc67862ad24ef953bc3ec5959285a745ee18265"
+      "ordered_sha256": "480e9b4344da626df35cc122c8dbc07b2750f9672da70c0287af9b8926236f27"
     },
     "N-diffusion overlap of N-diffusion contact < 14 (Cnt.c)": {
       "count": 138,
@@ -116,24 +116,24 @@
       "ordered_sha256": "a8d2671fc2d83b1176e570ce90a5633df104646894742cfb254f9fdfcecf020a"
     },
     "N-diffusion overlap of contact in SRAM < 4 (Cnt.c SRAM exception)": {
-      "count": 281,
+      "count": 289,
       "inside": {
-        "bank[0].program_store": 46,
-        "bank[1].program_store": 47,
-        "bank[2].program_store": 44,
-        "bank[3].program_store": 46,
-        "bank[4].program_store": 44,
-        "bank[5].program_store": 44,
-        "trace.events": 10
+        "bank[0].program_store": 44,
+        "bank[1].program_store": 46,
+        "bank[2].program_store": 46,
+        "bank[3].program_store": 50,
+        "bank[4].program_store": 46,
+        "bank[5].program_store": 48,
+        "trace.events": 9
       },
       "minimum_nm": 310,
       "nearest_nm": [
         228480,
-        686180,
+        686050,
         228490,
         686210
       ],
-      "ordered_sha256": "39e98d0bbcdeeba9c4001c61314a0006eed3bacbe71ec76fa685aa94286e13d7"
+      "ordered_sha256": "1f686aa215cef951410ef4d6116fdf59cad6b6acf82fe0aa06c196a0a507a33e"
     },
     "This layer can't abut or partially overlap between subcells": {
       "count": 2608,
@@ -156,7 +156,7 @@
       "ordered_sha256": "99edc0f03c353c21318b13d52d2efe095d7760126bd76dfd54942d4079fda616"
     }
   },
-  "xml_entries": 355262,
+  "xml_entries": 355268,
   "sha256": {
     "COMMANDS": "fab6259ac428271bdc501e8f09a4ec39a3f4e72b79c6cc162fd09dadf9ee89da",
     "MAGICRC": "55c49b71d2bcd6e7d3dccbbbe1d6a246070bebf514b48df32d1a1394cab02b26",
@@ -164,23 +164,24 @@
     "MAGIC_TECH": "c7d8b4b716f5602e20905a1250a2d7d924fc8aff0a10a9b910535a6eb46c6404",
     "RM_IHPSG13_1P_512x16_c2_bm_bist.lef": "845c080938b5e9d1200774190430dad67eea7f1e209fb3094488614e70bb1c2c",
     "RM_IHPSG13_1P_64x16_c2.lef": "c4f569509aabce950785903cc835312539e504a94d3a03579405e5b84b984bc3",
-    "_env.tcl": "6a8c204fb30ce32dad2a855012e33b6b221c3bf7501626f3c2105e89d1f30baf",
-    "checker": "89c2be96d97c7dd44c4a48059c04f6e9d31f9af546c46bdee5f641ceaa1e0263",
-    "config.json": "6fa63821cebb82cc2e85866ba10307b7f7c8ab2f314c3d2c9a6da3dda404a569",
-    "def": "66970b53a4fef7d4c13dbb3c93ff7770914c84da172c615c5e3fe7ba826f8ae2",
-    "gds": "0c846c6c7e1c615cec48285608973c3c997f51e3b4757b63fed1e2375043c713",
-    "input_manifest": "2deca530bf5796c5a4af49fa8b5c8b985f2bac311daa5190cda9d4b6f22d837a",
-    "lef": "2cb36125936d32b6618c673a2f3fa878ed7ed2cc8aceb956a571395014bf2c6c",
-    "magic-drc.log": "5476083bb4990b4162dc3547f3e2ec0aa5e2da1e365a9374acf205f84334120d",
-    "nl": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-    "origin": "6f072b63051731e8f38683986f64f44ee7bbedaeaf7e3f1441d859c768d302f1",
-    "pnl": "45ebf5349c95158a1ee3ec9899195023f71327eaae53ee9164632e970df053f7",
-    "prior": "9e561d3d28f466b9e8b9318788514631edac2f7a1370c28c146a75b844344682",
-    "raw": "5489d161619d0beb5a2fbb5fd474a78aabcb83d4564296f78d18377cfbb97143",
-    "resolved": "d26e965d2275f8a14e6b41c02d879e8f53dddf664576baf4ea2ade37738a42a3",
+    "_env.tcl": "df88890c743f9bf450a0b5f40b91df6839b6fea19f03cc1a83c5d491d72b4078",
+    "args": "f033c008eeebf2f357da05aedfb207afbc64ab047925f2b4d94dda3ee2c7e328",
+    "checker": "8b5fe9cbcf270c93da2eb6d8c16fcfd954eab3e4f13ce5b94781381680b31a17",
+    "config.json": "1bf61e4e945cae38a57128622cb5900943bd82706738612c663d999e8f556307",
+    "def": "cff3b3aff01adc3e1a2f366218bb2c2fffd879a3e62ae448ba4a1ee3246f83af",
+    "export_state": "8ba333d7b67eb88919ec8379db377c7b087ac2d855f20b839c4513edfb743464",
+    "gds": "1d14a212a7f72822e3ad2e75a3eba9c9593054b9d0a23da03fa039513d043c45",
+    "input_manifest": "96b39af30247bf48743ec6098a22c1f52c983bc0dcb69ddac5d0d5a2c891f36f",
+    "lef": "dead1d6f35fc3d9689579fd147b3a8be64604342c0c3ec833665e6a2837b13bc",
+    "magic-drc.log": "2ba48e4f2a3f5837da4aac7a7559f23554e8fc7eeba6a74ed2e98a0fd944da67",
+    "nl": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+    "pnl": "faec69b911cf122104c178cd2253d72fffb2f769278020940f5ae74259a04005",
+    "prior": "4c7797a1045cd79f6b580d2dcd365e23f5b6a29bda97092025d9976d2edef8de",
+    "raw": "62fd6d6edabd71672d8f96bc9610411b7205a0b83e1709005e9f780c465c5a2a",
+    "resolved": "99b6e0a2e073982f788f7f7884660f871499a2a27e9c3b067e1478374d11a64f",
     "route_exit": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
-    "state_in.json": "5f6233473fe081b8571102b426cd981a3aaf0d826cbb8f34d18dc4300b434cfa",
-    "state_out.json": "bf69fbeb7560212ad040001ac15f6f472a5855a463f34c8cf3aec8a03da3a858",
-    "xml": "43457668a60c3c013dbaf94f49720c13d0ba2067af371dce0af9734d192a7c6a"
+    "state_in.json": "dfcda2508456b751b30c3cfa5433a8248ae792625e220c48a338a9a62cf89ed5",
+    "state_out.json": "f9ae8e80e8c2d94c4d3f49017d797cdde7ed4a7630ae5c592b69e87b743254f2",
+    "xml": "678ff467121725aa7a6fa6fee940449346e86848159e7ff688f64f2cdcfd0080"
   }
 }

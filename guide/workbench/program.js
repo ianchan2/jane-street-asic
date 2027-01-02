@@ -100,6 +100,8 @@ function assemble(text,fields){
       if(['PIN','SEND','TAKE','TEST','WAIT'].includes(op)){
         const pin=['PIN','SEND'].includes(op)?output(a):input(a);
         vs=[pin,['SEND','TAKE'].includes(op)?pick(b,['MSB','LSB']):level(b),number(c,1,256)-1];
+      }else if(op==='REACT'){
+        vs=[number(a,0,3),pick(b,['INPUT','REPLY']),number(c,1,256)-1];
       }else if(op==='CAP'){
         if((input(a)<3)!==(input(c)<3))throw Error('CAP needs one input group');
         vs=[input(a),level(b),input(c),pick(d,['LEVEL','EDGE']),number(e,1,16)-1];

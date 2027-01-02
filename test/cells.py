@@ -19,10 +19,10 @@ def pinned(path, digest):
     return data.decode()
 
 profile = json.loads(pinned(repo/'examples/extensions/profile.json',
-    'c1347fef2b2a35d79dfddc55289ac7d518a4f667750df79ca8cff4afdc9f5f7f'))
+    '5f4a46911b9968b7d470660dd05a9221b0a5900acc1a7d977946d2581262c11e'))
 net = pinned(repo/'physical/gates.v',profile['files']['physical/gates.v'])
 checker = repo/'test/equiv.py'
-pinned(checker,'d1b4260c25f2448ba892c4bbc9a5b68acf0929ccd30d79735c32da8648541309')
+pinned(checker,'ec64717fdb65651e114777b042c65ea4a2bdd435bd3b3051498fe988a170961d')
 formulas = runpy.run_path(str(checker))['GATES']  # definitions only
 def lib(suffix):
     key = f'sg13cmos5l_stdcell/verilog/sg13cmos5l_{suffix}.v'
@@ -132,7 +132,7 @@ for stmt in net.split(';'):
     elif kind in formulas: ops[y]=(kind,p)
     elif inputs: passthrough[y]=p['A']
     else: passthrough[y]={'tiehi':"1'b1",'tielo':"1'b0"}[kind]
-assert len(names)==81986 and len(ops)==17146 and len(ff)==3420 and len(clocks)==25
+assert len(names)==82439 and len(ops)==17523 and len(ff)==3420 and len(clocks)==23
 print(len(ports),'cell masters,',sum(n for _,_,n in ports.values()),'table cases including 16 flop edges')
 def root(y):
     seen=set()
@@ -199,10 +199,36 @@ assert len(wires)==131 and set(bits)==set(wires.values())|set(future)
 def signature(q):
     kind,p=ops[root(ff[q]['D'])]
     return kind,tuple(sorted((pin,root(v)) for pin,v in p.items()))
+# Recover the REACT alias from its physical D cone independently of the
+# RTL index decoder. Only one routed Q takes ui_meta[4] gated by ena & rst_n.
+def and_inputs(y):
+    kind,p=ops.get(root(y),(None,{}))
+    if kind=='and2':
+        return {root(p['A']),root(p['B'])}
+    return set()
+index_q,=[q for q,p in ff.items() if 'ui_meta[4]' in and_inputs(p['D'])
+          and any(and_inputs(y)=={'ena','rst_n'} for y in and_inputs(p['D']))]
+assert index_q=='bank[0].engine.index[0]'
+sync=rtlbits['ui_sync[4]']
+assert sync in future and sync==rtlbits['bank[0].engine.pins[1]']
+assert rtlbits[index_q] not in future and 'ui_sync[4]' not in ff
+# The corresponding RTL D must load the same bit and clear synchronously.
+def rtl_source(y,kind):
+    ports,=[c['connections'] for c in rtl['cells'].values()
+            if c['type']==kind and y in c['connections']['Y']]
+    return ports
+load=rtl_source(future[sync],'$mux')
+bit=load['Y'].index(future[sync])
+assert (load['A'][bit],load['B'][bit],load['S'])==(rtlbits['ui_meta[4]'],'0',[rtlbits['clear']])
+clear=rtl_source(rtlbits['clear'],'$logic_or')
+assert len(clear['A'])==len(clear['B'])==1
+assert sorted(rtl_source(clear[k][0],'$logic_not')['A'] for k in ('A','B'))==sorted(
+    [[rtlbits['ena']],[rtlbits['rst_n']]])
 for q in ff:
-    if q in rtlbits and q!='diag_hi[8]':
+    if q in rtlbits and q not in ('diag_hi[8]',index_q):
         assert rtlbits[q] in future
         wires[q]=rtlbits[q]
+wires[index_q]=sync
 wires['diag_hi[8]']=rtlbits['trace.valid']
 assert len(wires)==131+3384 and len(set(wires.values()))==len(wires)
 twins=set()
@@ -241,8 +267,17 @@ mux,=[c['connections'] for c in rtl['cells'].values()
       if c['type']=='$mux' and hi in c['connections']['Y']]
 i=mux['Y'].index(hi)
 assert (mux['A'][i],mux['B'][i],mux['S'])==('0','1',[rtlbits['trace.valid']])
-assert missing <= {b for n,b in pairs if re.fullmatch(
-    r'bank\[[0-5]\]\.(captured_status\[0\]|engine\.(u_oe|u_data|pp|dout|od)\[[1-3]\])',n)}
+# Require exactly the 78 removed state bits of this export.
+zero_bits={rtlbits[f'bank[{i}].captured_status[0]'] for i in range(6)}
+for i in range(6):
+    if i!=0:
+        zero_bits.update(rtlbits[f'bank[{i}].engine.dout[{j}]'] for j in (1,2))
+    for name in ('u_oe','u_data','pp','od'):
+        if i==2 and name=='u_oe':
+            continue
+        for j in range(2 if i in (2,5) else 1,4):
+            zero_bits.add(rtlbits[f'bank[{i}].engine.{name}[{j}]'])
+assert missing==zero_bits
 control=['trace_lane','link.state','link.bit_index']
 selectors=[list(reversed([f'{k}[{j}]' for j in range(n)])) for k,n in zip(control,[3,3,5])]
 assert len({rtlbits[x] for row in selectors for x in row}-missing)==11
@@ -262,4 +297,5 @@ assert assign['wrong']=='gold[107] ^ impl[79]'
 assert labels[21]=='uio_oe[5]' and [labels[i] for i in (79,107)]==[
     f'bank[{i}].program_store.A_WEN[0]' for i in [1,2]]
 allowed=sum((t<6 and (s!=4 or i<=17)) for t,s,i in product(range(8),range(8),range(32)))
+print('PASS REACT index alias to ui_sync[4], 78 exact omitted bits')
 print('PASS trace alias, clear/step domain,',allowed,'of 2048 selector combinations, B/C WEN and UIO5 labels')

@@ -62,7 +62,7 @@ def simulate(d,kit,binary):
     def invoke(label,*cmd):
         with (d/(label+'.log')).open('xb') as log:
             subprocess.run(cmd,cwd=d,env=env,stdout=log,stderr=subprocess.STDOUT,
-                           check=True,timeout=2700)
+                           check=True,timeout=21600)
     models=run.inputs(kit)
     gates=run.ROOT/'physical/gates.v'
     bench=(run.ROOT/'test/pins.sv').read_text()

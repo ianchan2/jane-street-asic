@@ -1,6 +1,8 @@
 # Atlas instruction set · 6AD8
 
-[Example and assembler](lanes.md) · [Pins](#pins-and-polling) · [Flow](#flow-and-timing) · [Bytes](#bytes) · [State](#private-bytes-and-time) · [Codec](#codec) · [Listener](#listener) · [Faults](#faults)
+[Example and assembler](lanes.md) · [Pins](#pins-and-polling) · [REACT](#transition-table) · [Flow](#flow-and-timing) · [Bytes](#bytes) · [State](#private-bytes-and-time) · [Codec](#codec) · [Listener](#listener) · [Faults](#faults)
+
+The link profile is unchanged. [Earlier 6AD8 engines](history.md#one-operation-that-needed-hardware) lack REACT.
 
 Each row gives assembly syntax and bits 15 through 0. Repeated letters form one unsigned field. **Only `n` encodes the operand minus one.** One issue tick per word unless specified. TX, RX and X are eight-bit registers. TX and RX are distinct from the queues. A terminal requires the last payload byte and finishes the job on its issue edge. See [job timing](lanes.md#job-timing).
 
@@ -22,6 +24,25 @@ Use the [pin map](lanes.md#pin-map) for selectors `p` and `s`. The flags `v`, `b
 - PIN through TEST take 1–256 ticks. WAIT accepts 1–256 blocks and CAP accepts 1–16, each block 64 ticks. A poll starting at *t* can match through `t + 64*n - 1`. The next tick faults even if the input matches then. Success advances on the next tick. CAP requires both selectors in one group, UI or UIO.
 - MODE values in binary order are `00 Z`, `01 OD`, `10 PP0`, `11 PP1`. Only Z can replace an actively driven mode. Z disables writes. Open drain (OD) drives low for 0 and releases for 1. PP0/PP1 preset data while released. The first driven bit must equal that preset. Use an explicit matching PIN or MASK before SEND.
 - MASK bit 0 selects the first local output in its group. Mask only present pins, select at least one and clear data outside the mask. An illegal selection or unsafe drive faults the whole write.
+
+## Transition table
+
+| Instruction on A | Binary | Action |
+|---|---|---|
+| `REACT m r n` | `0000 1mmr nnnn nnnn` | Run a 16-entry transition table for 1–256 ticks. Set `r` to INPUT (0) or REPLY (1). |
+
+The eight private bytes store two four-bit actions apiece. Even addresses use the low nibble. The low three action bits set UO3 through UO1 on that tick. If bit 3 is set, append UI4 (INPUT) or the new UO1 (REPLY) to RX, shifting left. An action cannot write a UIO or change its enable. Previously configured UIO drive persists.
+
+| Mode | Address bits 3 through 0 | When to act |
+|---|---|---|
+| 0 | UO3 UO2 UI3 UI4 | Every tick |
+| 1 | UO3 UO2 UO1 UI4 | Rising UI3 only |
+| 2 | UO3 UO2 UO1 UI4 | Every tick |
+| 3 | UO2 local UIO0 UI3 UI4 | Every tick |
+
+Addresses use pre-edge outputs and synchronized inputs. Local UIO0 follows the cold pin map and arrives one tick later than the dedicated inputs. In mode 1 a tick without a rising edge leaves outputs and RX unchanged but counts toward the duration. The timer advances on every tick. Consecutive REACT words have no gap. The usual watchdog, deadline and PC limits apply. Follow the last tick with a valid instruction. REACT can appear before NEXT and never consumes a payload itself.
+
+Use the [Python compiler](react.md) to populate the table and run it. Older Atlas layouts reject these words with fault 4. The boot profile cannot distinguish revisions. Use a known layout.
 
 ## Flow and timing
 

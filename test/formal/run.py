@@ -9,7 +9,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
-MANIFEST = '9faf555c4f645cfc74de72ffeb3eaf58dc43cf769765dda71fdb02451e2ee07a'
+MANIFEST = '8a8d40e8bccc4c30ce5ebae35f0f0a5caf016db4f45c68a515ad948ce0ae57a3'
 SUCCESS = 'SAT proof finished - no model found: SUCCESS!'
 WITNESS = 'SAT solving finished - model found:'
 FAILURE = 'SAT proof finished - model found: FAIL!'

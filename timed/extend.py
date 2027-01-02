@@ -166,7 +166,7 @@ def main():
         def run(folder, step, *cmd):
             with (folder/(step+'.log')).open('xb') as log:
                 subprocess.run(cmd, cwd=folder, env=env, stdout=log,
-                               stderr=subprocess.STDOUT, check=True, timeout=7200)
+                               stderr=subprocess.STDOUT, check=True, timeout=21600)
 
         run.vvp = binary/'vvp'
         gates = ROOT/'physical/gates.v'

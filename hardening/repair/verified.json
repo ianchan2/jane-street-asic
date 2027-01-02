@@ -1,48 +1,32 @@
 {
-  "scope": "Archived design views. No CAD invoked.",
+  "scope": "Offline replay of saved states and views. No CAD rerun or DRC waiver.",
   "command_stages": [
-    "prepare",
-    "resume",
-    "check"
+    "handoff.py finish",
+    "repair.py prepare",
+    "repair.py resume",
+    "repair.py check",
+    "repair.py check",
+    "screens.py decks",
+    "handoff.py export",
+    "handoff.py signoff",
+    "handoff.py conditional"
   ],
-  "input_manifest": "2deca530bf5796c5a4af49fa8b5c8b985f2bac311daa5190cda9d4b6f22d837a",
-  "stage47_odb": "3f1ea5bac65712caeb8acaca356e44ecb1af4d4130051cd6f5289a28b2ef54ce",
-  "retained": 34476,
-  "insertions": 19,
+  "input_manifest": "96b39af30247bf48743ec6098a22c1f52c983bc0dcb69ddac5d0d5a2c891f36f",
+  "stage47_odb": "c56aeeb0e5bd7de703a5e020fc1e96dd84e31f32b66653c59e789edc7b4e7828",
+  "retained": 35028,
+  "insertions": 21,
   "recovered_netlists": [
     "logical",
     "powered"
   ],
-  "normalized_resume": "fdc5787fdb72f87e95586beb473d2b1cb33478dd57a6ffb622661c6ee15fa4cf",
+  "normalized_resume": "6af7f41efe974e9e52df27d1be88238115f6a3810fa136b3c868009ee71964da",
   "step60_views": 14,
-  "extracted_netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-  "path_changes": [
-    "state roots",
-    "source prefix in Yosys metadata"
-  ],
-  "timestamp_change": "one pre-route SDF DATE",
-  "rejected": 21,
+  "extracted_netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+  "rejected": 4,
   "mutations": [
-    "original database",
-    "unapproved RTL",
-    "source metadata",
-    "delay content",
-    "original SDC",
-    "changed/tt_um_ianchan2_proto.nl.v",
-    "changed/tt_um_ianchan2_proto.pnl.v",
-    "changed/tt_um_ianchan2_proto.odb",
-    "changed/tt_um_ianchan2_proto.def",
-    "placement delta independent of byte check",
-    "wrong supply",
-    "wrong parent",
-    "read script",
-    "altered repair",
-    "existing output",
-    "unsafe Tcl path",
-    "incomplete edit log",
-    "state metric drift",
-    "mixed state roots",
-    "changed SPEF",
-    "stale resume path"
+    "need a fresh directory",
+    "branch log",
+    "byte mismatch src/codec.v",
+    "step 60 state drift"
   ]
 }

@@ -18,13 +18,17 @@ A program that always pulled the pin low at 16,462 would pass both runs. The mor
 
 I led the development of Atlas from architecture through layout and did much of the physical design by hand.
 
-After routing, one data path needed less delay and thirteen inputs needed more. The [timing repair](physical.md#a-route-that-missed-timing) added 19 cells and left all 34,476 existing placements unchanged.
+The first route for this revision missed setup and hold. The [timing repair](physical.md#a-route-that-missed-timing) added 16 delay cells and five buffers without moving any of the 35,028 existing placements.
 
 When comparing designs, I first worked out how to tell them apart at the pins. I used Codex to implement alternatives in RTL and firmware, then checked the simulation traces against what I expected to see. I also used it to develop the toolchain, write physical design scripts, tests and formal checks, and help analyze and document the results.
 
 I kept implementation and verification separate wherever possible. The checkers needed tests of their own. For example, [flipping a leading zero](verification.md#after-the-hardware-freeze) in a saved host reply exposed three bits the USB checker had been ignoring.
 
-For the last round I asked Codex to reopen the design, try alternatives and independently carry the chosen changes through simulation and documentation. It implemented and compared the [two loaders](../experiments/loader/README.md), wrote firmware and checkers, built the [browser circuit](../guide/workbench/README.md) and drafted these explanations. It also coordinated separate programming and review sessions. The layout uses the earlier link.
+In a previous round I asked Codex to reopen the design, try alternatives and independently carry the chosen changes through simulation and documentation. It implemented and compared the [two loaders](../experiments/loader/README.md), wrote firmware and checkers, built the [browser circuit](../guide/workbench/README.md) and drafted these explanations. It also coordinated separate programming and review sessions. I kept the earlier link.
+
+I then asked Codex to revisit the hardware itself. It implemented [REACT](react.md) on A, ran the layout tools, worked through the timing repairs and updated the guide. A separate session that had seen neither the implementation nor its compiler supplied [eight simulated devices](../test/observed/models.md). The compiler got recordings of the transitions. Its exam used different input sequences, with all transitions already present in the recordings. This tests a specific form of reprogramming, under a known clock and with all the state visible.
+
+Next I let the host [ask questions through one bit](../test/hidden/README.md) on the same devices. Then I froze that learner and the hardware. Another AI session supplied [four new devices](../test/fresh/README.md) without seeing either. It wrote both the state graphs and the behavioral answers, so they could share a mistake. I tested every transition, changed one part of each model at a time and compared all 8,192 answers on the simulated pins.
 
 A reviewer caught a gap in the [changing-format trial](../test/draw/README.md). A program could finish a clock late and still return the right byte when the host finally asked for it. The revised two-state test samples completion inside the engine on every clock. It also moves a recorded finish one clock early and one clock late to make sure that difference is detectable. The gate run checks only externally visible behavior.
 

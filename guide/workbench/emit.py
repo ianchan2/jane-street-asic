@@ -9,6 +9,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
 sys.path.insert(0,str(ROOT/'tools'))
 import atlas_asm
+from atlas_react import compile_react
 
 
 def body():
@@ -19,4 +20,6 @@ def body():
     fields={k:v for k,v in atlas_asm.FIELDS.items() if k not in atlas_asm.ARMED}
     code='const net='+network+';\nconst opcodes='+json.dumps(fields)+';\n'
     code+='\n'.join((HERE/n).read_text() for n in ['core.js','program.js','panel.js'])
+    bank=compile_react(lambda s,a,b:(0,False),1,capture_reply=True)
+    code+='\n'+(HERE/'table.js').read_text().replace('WHEEL_WORDS',json.dumps(bank.words))+'\nshowWheel();'
     return (HERE/'panel.html.in').read_text().replace('LANE_SCRIPT',code)

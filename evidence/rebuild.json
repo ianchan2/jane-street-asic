@@ -1,36 +1,29 @@
 {
-  "date_utc": "2026-12-31",
-  "staged_from": "78fc8e5a1cdf11a838fabda9be4dce51c30cf884",
-  "input_manifest": "2deca530bf5796c5a4af49fa8b5c8b985f2bac311daa5190cda9d4b6f22d837a",
+  "scope": "Saved candidate build and offline checkpoint replay. No second physical reconstruction is asserted.",
+  "input_manifest": "96b39af30247bf48743ec6098a22c1f52c983bc0dcb69ddac5d0d5a2c891f36f",
+  "source_manifest": "ca794ed5da586320feb845005c100c6405b2683e32ec06c5d66dc2bc5537612b",
   "through_step": 65,
   "original_failure_ns": {
-    "setup": -0.15087931331371718,
-    "hold": -0.03901323818869773,
-    "hold_count": 13
+    "setup": -0.7690115428780911,
+    "hold": -0.10203593814236812,
+    "hold_count": 14
   },
-  "placements_retained": 34476,
-  "repair_insertions": 19,
-  "independent_screens": "6 of 6 raw reports matched hardening/repair/reports.sha256",
-  "discrepancies": [
-    "Runtime metrics vary.",
-    "Initial strict output library comparison stopped. Unused default index differed in three files. All 864 explicit tables matched.",
-    "GDS dates changed."
-  ],
+  "placements_retained": 35028,
+  "repair_insertions": 21,
+  "independent_screens": "All six raw reports matched hardening/repair/reports.sha256.",
   "step65_sha256": {
-    "nl": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-    "pnl": "45ebf5349c95158a1ee3ec9899195023f71327eaae53ee9164632e970df053f7",
-    "def": "66970b53a4fef7d4c13dbb3c93ff7770914c84da172c615c5e3fe7ba826f8ae2",
-    "lef": "2cb36125936d32b6618c673a2f3fa878ed7ed2cc8aceb956a571395014bf2c6c"
+    "nl": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+    "pnl": "faec69b911cf122104c178cd2253d72fffb2f769278020940f5ae74259a04005",
+    "def": "cff3b3aff01adc3e1a2f366218bb2c2fffd879a3e62ae448ba4a1ee3246f83af",
+    "lef": "dead1d6f35fc3d9689579fd147b3a8be64604342c0c3ec833665e6a2837b13bc"
   },
   "stream": {
-    "bytes": 28612204,
-    "sha256": "97462f55098eef627f4d4eb4b4d374fa4b4d89abbee8d7ea5a42beacf74db40e",
-    "date_zeroed_sha256": "20336fc5d8a920685307fd06c5ba79166964ce35785e4a733844d1b5b9e0df22",
+    "bytes": 29092860,
+    "sha256": "1d14a212a7f72822e3ad2e75a3eba9c9593054b9d0a23da03fa039513d043c45",
+    "date_zeroed_sha256": "a770a44db1a77309ef5c065e9e0d5fdd31cbe2ca89729abb0c4917add38af4fc",
     "structures": 326,
-    "elements": 595617
+    "elements": 605895
   },
-  "released_gds_sha256": "0c846c6c7e1c615cec48285608973c3c997f51e3b4757b63fed1e2375043c713",
-  "comparison": "dates_only",
-  "changed_date_records": 327,
-  "fresh_magic_lvs_precheck": false
+  "released_gds_sha256": "1d14a212a7f72822e3ad2e75a3eba9c9593054b9d0a23da03fa039513d043c45",
+  "independent_rebuild_observed": false
 }

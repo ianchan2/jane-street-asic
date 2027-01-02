@@ -1,23 +1,23 @@
 {
-  "description": "LibreLane post-export checks. Stage numbers follow the run directories. Commands use a symbolic PDK root. Excerpts preserve line numbers and trim surrounding whitespace. SHA-256 values cover the original files before redaction.",
+  "description": "LibreLane post-export checks. Commands use a symbolic PDK root. Source hashes cover the original files. Excerpts use one-based line numbers.",
   "receipts_sha256": {
-    "raw": "7cc16b30ff01d6bdd3e2a681c4fedddcc4a86d88d7f078c0a3e490749b516a60",
-    "witness": "9f7880c3577c4f3dec25c6a95e9afc25056c488a02cc4e92f693994342750584",
-    "lvs": "76c041e3299158996bd00641bfa0a728f0c867450c7dad8f093489b8d437a0fa"
+    "raw": "b6b4c432979f23a2c45b20c51133f6e041ef125a77133ea628dbb92418eece22",
+    "witness": "bd515f84146303c952b455a0618cb7adfc2b70394b2b0d842faa220a13ecb91c",
+    "lvs": "7574887b3facb3637be0e3c30a96d5aef68c63ef68fa0b37cf657edc8b7624eb"
   },
   "common_sha256": {
-    "def": "66970b53a4fef7d4c13dbb3c93ff7770914c84da172c615c5e3fe7ba826f8ae2",
-    "gds": "0c846c6c7e1c615cec48285608973c3c997f51e3b4757b63fed1e2375043c713",
-    "nl": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-    "pnl": "45ebf5349c95158a1ee3ec9899195023f71327eaae53ee9164632e970df053f7",
-    "input_manifest": "2deca530bf5796c5a4af49fa8b5c8b985f2bac311daa5190cda9d4b6f22d837a",
-    "raw": "5489d161619d0beb5a2fbb5fd474a78aabcb83d4564296f78d18377cfbb97143",
-    "xml": "43457668a60c3c013dbaf94f49720c13d0ba2067af371dce0af9734d192a7c6a"
+    "def": "cff3b3aff01adc3e1a2f366218bb2c2fffd879a3e62ae448ba4a1ee3246f83af",
+    "gds": "1d14a212a7f72822e3ad2e75a3eba9c9593054b9d0a23da03fa039513d043c45",
+    "nl": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+    "pnl": "faec69b911cf122104c178cd2253d72fffb2f769278020940f5ae74259a04005",
+    "raw": "62fd6d6edabd71672d8f96bc9610411b7205a0b83e1709005e9f780c465c5a2a",
+    "xml": "678ff467121725aa7a6fa6fee940449346e86848159e7ff688f64f2cdcfd0080",
+    "input_manifest": "96b39af30247bf48743ec6098a22c1f52c983bc0dcb69ddac5d0d5a2c891f36f"
   },
   "post_fill": {
-    "checkpoint_sha256": "5e5e3647fa1297a98166b8e97509c206b9b6efe525fe18e2d3aaf2d853b1752f",
+    "checkpoint_sha256": "c3c6fbdf56395fad51cb86628b7cdd25f19e84e0fa8a6f4052ec06c48cad6d06",
     "stage": "60-openroad-irdropreport",
-    "log_sha256": "462a0667489d27544265e7773b1e3afad49a1c19f029d557ecd6d667f0d77e5e",
+    "log_sha256": "f90d321eb250c6ac6e26d0feab2320c06065709d950dfce54aee3460defbc927",
     "connectivity": [
       "[INFO PSM-0040] All shapes on net VPWR are connected.",
       "[INFO PSM-0040] All shapes on net VGND are connected."
@@ -30,30 +30,30 @@
     "exit_code": 2,
     "source_sha256": {
       "args": "f033c008eeebf2f357da05aedfb207afbc64ab047925f2b4d94dda3ee2c7e328",
-      "resolved.json": "d26e965d2275f8a14e6b41c02d879e8f53dddf664576baf4ea2ade37738a42a3",
-      "route.log": "9a72780a61306947f00be77bddcc9d363888fbe8587270672d684d61fef56e67",
+      "resolved.json": "99b6e0a2e073982f788f7f7884660f871499a2a27e9c3b067e1478374d11a64f",
+      "route.log": "80cecd3575f0ab47924951cc5cb35e2e2c6c8f488e789c981437da79e5ed3353",
       "route.exit": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3"
     },
     "route_log_lines": {
-      "635": "[04:54:15] ERROR    355400 Magic DRC errors found. - deferred     checker.py:123",
-      "639": "[04:54:15] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:358",
-      "1036": "[04:54:33] INFO     Check for Magic Illegal Overlap errors clear. checker.py:130",
-      "1535": "Circuits match uniquely.",
-      "1545": "[04:54:36] INFO     Check for LVS errors clear.                   checker.py:130",
-      "1572": "* Antenna",
-      "1573": "Passed ✅",
-      "1575": "* LVS",
-      "1576": "Passed ✅",
-      "1578": "* DRC",
-      "1579": "Failed 𐄂",
-      "1580": "KLayout DRC errors: N/A",
-      "1581": "Magic DRC errors: 355400",
-      "1594": "[04:54:36] ERROR    The following error was encountered while    __main__.py:189",
-      "1595": "running the flow:",
-      "1596": "One or more deferred errors were",
-      "1597": "encountered:",
-      "1598": "355400 Magic DRC errors found.",
-      "1599": "[04:54:36] ERROR    LibreLane will now quit.                     __main__.py:190"
+      "635": "[11:22:23] ERROR    355406 Magic DRC errors found. - deferred     checker.py:123",
+      "639": "[11:22:23] INFO     Skipping step 'KLayout DRC Checker'\u2026       sequential.py:358",
+      "1035": "[11:23:15] INFO     Check for Magic Illegal Overlap errors clear. checker.py:130",
+      "1529": "Circuits match uniquely.",
+      "1538": "[11:23:21] INFO     Check for LVS errors clear.                   checker.py:130",
+      "1565": "* Antenna",
+      "1566": "Passed \u2705",
+      "1568": "* LVS",
+      "1569": "Passed \u2705",
+      "1571": "* DRC",
+      "1572": "Failed \ud800\udd02",
+      "1573": "KLayout DRC errors: N/A",
+      "1574": "Magic DRC errors: 355406",
+      "1587": "[11:23:22] ERROR    The following error was encountered while    __main__.py:189",
+      "1588": "running the flow:",
+      "1589": "One or more deferred errors were",
+      "1590": "encountered:",
+      "1591": "355406 Magic DRC errors found.",
+      "1592": "[11:23:22] ERROR    LibreLane will now quit.                     __main__.py:190"
     }
   },
   "conditional_67_to_76": {
@@ -61,40 +61,40 @@
     "exit_code": 0,
     "source_sha256": {
       "args": "45a61e16b22d8542ee0d7866cc7a69ae4d89e6d10b3cee14c06827fb88dd9e3c",
-      "resolved.json": "4cf35569f410eafef7a11fac8bf66a2d87d827460f4fd91dc73951ac2639ce7e",
-      "route.log": "bba09eb5f9a6200dd94b4816b5510de2d7cb7531ca0d18b289cc7adbb04a3149",
+      "resolved.json": "5b1b96e14d608bc257701ebd1039c01cb41880f7a5f7a3dea3164c2f7d94513b",
+      "route.log": "b0ee9fe8eb43895bce502b411d6c56fe8dfd0f52c27d986aa1c3bcccd7d3faee",
       "route.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
     },
     "route_log_lines": {
-      "101": "[04:55:18] WARNING  355400 Magic DRC errors found.                checker.py:121",
-      "105": "[04:55:18] INFO     Skipping step 'KLayout DRC Checker'…       sequential.py:358",
-      "502": "[04:55:37] INFO     Check for Magic Illegal Overlap errors clear. checker.py:130",
-      "1001": "Circuits match uniquely.",
-      "1011": "[04:55:40] INFO     Check for LVS errors clear.                   checker.py:130",
-      "1038": "* Antenna",
-      "1039": "Passed ✅",
-      "1041": "* LVS",
-      "1042": "Passed ✅",
-      "1044": "* DRC",
-      "1045": "Failed 𐄂",
-      "1046": "KLayout DRC errors: N/A",
-      "1047": "Magic DRC errors: 355400"
+      "101": "[11:49:03] WARNING  355406 Magic DRC errors found.                checker.py:121",
+      "105": "[11:49:03] INFO     Skipping step 'KLayout DRC Checker'\u2026       sequential.py:358",
+      "501": "[11:49:55] INFO     Check for Magic Illegal Overlap errors clear. checker.py:130",
+      "996": "Circuits match uniquely.",
+      "1005": "[11:50:01] INFO     Check for LVS errors clear.                   checker.py:130",
+      "1032": "* Antenna",
+      "1033": "Passed \u2705",
+      "1035": "* LVS",
+      "1036": "Passed \u2705",
+      "1038": "* DRC",
+      "1039": "Failed \ud800\udd02",
+      "1040": "KLayout DRC errors: N/A",
+      "1041": "Magic DRC errors: 355406"
     }
   },
-  "transition": "Both containment checks agreed on every rule and site total, zero outside and 40 nm minimum inset. The continuation reused the stage 66 report and state with paths rebound. The only resolved configuration change after rebinding was ERROR_ON_MAGIC_DRC from true to false. Both reports retain DRC failure. KLayout DRC was unreported in both flows. Tiny Tapeout precheck is separate.",
+  "transition": "DEF and GDS containment checks agreed on the rule totals and a minimum inset of 40 nm. The continuation reused the step 66 state and reports, changing ERROR_ON_MAGIC_DRC to false. Both runs retain failed DRC. KLayout DRC was unreported in both runs. Tiny Tapeout precheck ran separately.",
   "continued_netgen": {
-    "report_sha256": "be1a46075b67301b14aa000b22cdd108225c28444291491aed3d6ad128468700",
+    "report_sha256": "f4bfd6044f2a3868a01f12b46dacc374fffd985c4133f53872cef57584971d07",
     "result": "Final result: Circuits match uniquely.",
     "scope": "Magic DEF/LEF extraction versus powered Verilog. SRAM empty SPICE stubs vs placeholders. No GDS extraction or SRAM transistor comparison.",
     "abstract_standard_cell_types": 51,
-    "nets": 34612,
-    "devices_after_reductions": 34510,
+    "nets": 35168,
+    "devices_after_reductions": 35063,
     "sram_placeholders": {
       "RM_IHPSG13_1P_512x16_c2_bm_bist": 6,
       "RM_IHPSG13_1P_64x16_c2": 1
     },
     "disconnected_stub_pin_lines": 165,
-    "implicit_pin_warnings": 25,
+    "implicit_pin_warnings": 23,
     "error_metrics": {
       "design__lvs_device_difference__count": 0,
       "design__lvs_error__count": 0,
@@ -106,5 +106,5 @@
     }
   },
   "separate_precheck_file": "precheck.json",
-  "precheck_xml_sha256": "ea9888bacd580cbb3ba17f9527eb21b9915603d6c1d08f68d0088d41165a6a3e"
+  "precheck_xml_sha256": "2798fff8a62fa8f35047803602b849dedc905efa7942030aa492a25adf209be1"
 }

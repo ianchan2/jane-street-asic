@@ -4,6 +4,10 @@ A pull-up can make a released pin and a pin driven high look identical. To check
 
 Each wrapper pin test supplies a reset, a serial program load, host commands and external inputs. The standard bench saves three bytes in order on every falling clock edge. They record the dedicated outputs, the bidirectional output enables and the bidirectional output data.
 
+## What changed on lane A
+
+[The engine sweep](../test/react_engine/README.md) exercises all 2,048 REACT encodings, including edges that do nothing, and rejects them on B through F. [The wrapper comparison](../test/react/README.md) checks reply timing, other lanes and code rollback. [Eight recorded devices](../test/observed/README.md) test what an independent source can teach the same circuit. [Removing two wires](../test/hidden/README.md) forces the host to probe for hidden state. A [second author](../test/fresh/README.md) then wrote new devices for the frozen learner. The [formal check](../test/react_engine/README.md#prove-one-transition) covers one eligible step with arbitrary contents in the eight bytes. The experiments are digital. They share the chip design but use different reference models.
+
 ## Choose a check
 
 Start at the repository root with Python 3.10 or later. Use a clean checkout or an extracted ZIP. Keep generated files outside it. The [manual workflows](https://github.com/ianchan2/atlas/actions) take the full commit SHA in `revision`. Select the matching main revision and check that each job actually ran.
@@ -13,7 +17,7 @@ Start at the repository root with Python 3.10 or later. Use a clean checkout or 
 | Do the saved observations still support the examples? | `python3 -IB ci/verify.py --replay` | [Verify Atlas](../.github/workflows/verify.yml) |
 | Can an edited program change the pins? | [Run the SPI exercise](peripherals.md#edit-an-spi-controller) or `python3 -IB test/max31855/read.py --rtl --out /tmp/atlas-sensor` with Icarus and a new path | [Fresh simulations](../.github/workflows/simulate.yml) include the sensor with IHP models |
 | Do the queue and engine agree with an instruction model at every edge? | `python3 -IB test/lockstep/run.py --control` with Icarus | [Fresh simulations](../.github/workflows/simulate.yml), trials job |
-| Can the stated properties be proved again? | [Run the four Yosys commands](#formal-checks-and-deliberate-faults) | [Solve Atlas properties](../.github/workflows/formal.yml) |
+| Can the stated properties be proved again? | [Run the five Yosys commands](#formal-checks-and-deliberate-faults) | [Solve Atlas properties](../.github/workflows/formal.yml) |
 | Does the layout pass Tiny Tapeout? | [Review the physical evidence](hardening.md#hosted-rebuild-result) | [Packaged layout](../.github/workflows/gds.yml) and [rebuild from RTL](../.github/workflows/atlas-rebuild.yml) |
 
 ## A comparison, then a counterexample
@@ -33,7 +37,7 @@ For the first two rows, run `python3 -IB replay.py --details` to check the repla
 
 [The first program](../examples/cold-0.asm) sends `96` and saves it in private byte 3. Deselect the chip. The host tries a command from the old session. After reset, it tries to load a complete image but stops one bit before the end of the tag. Both transactions close without acknowledgement. Neither starts a job.
 
-The host resets and loads [a different program](../examples/cold-1.asm). For this test we chose a mask after layout by taking the first byte of the netlist digest and setting its high bit. The job XORs the same input with private byte 3 and this mask, `F6`. If the old state leaked through, the result would equal the mask. We get `60`. We also change the bit width from 4 clocks to 6. The program runs only after an explicit step.
+The host resets and loads [a different program](../examples/cold-1.asm). For this test we chose a mask after layout by taking the first byte of the netlist digest and setting its high bit. The job XORs the same input with private byte 3 and this mask, `91`. If the old state leaked through, the result would equal the mask. We get `07`. We also change the bit width from 4 clocks to 6. The program runs only after an explicit step.
 
 Use `python3 -IB check_cold.py` to repeat the checks over 593,676 samples. The [test](../test/cold.py) observes the boot echoes and external pins on every clock. It models logical deselection and reset. No supply voltage is switched in the simulator.
 
@@ -55,6 +59,8 @@ The [capture index](../evidence/regression.json) records input and output digest
 These eight core tests account for 5,155,951 clock samples. The five [serial port tests](peripherals.md) bring the total to 6,243,803 samples across 13 tests.
 
 ## After the hardware freeze
+
+These trials began on [the earlier hardware](history.md#after-the-freeze). The programs keep their original test conditions. The current RTL and gate simulations test them again after the addition of REACT.
 
 The [22 additional experiments](protocols.md) use the same wrapper and routed netlist. The retry ledger, Ethernet clock recovery, USB endpoint zero, the FSI tag relay and the competing deadlines test account for 3,202,740 clocks per model. Each replay regenerates the host inputs, checks both capture hashes and decodes the pins.
 
@@ -80,9 +86,10 @@ Run `python3 -IB test/formal/run.py` with Yosys and `python3 -IB test/mutation/r
 - [RTL and routed gates](../test/equivalence.md) agree at 3,715 comparisons for one step with matched state and equal SRAM returns. This leaves independent power-up, memory behavior and timing outside the proof.
 - [Directed mutations](../test/mutation/README.md) change one RTL operator at a time. The four pristine benches passed 166 checks. Each of the 13 edits triggered the intended assertion. A compile error or simulator failure did not count as a detection. These targeted checks give no estimate of overall mutation coverage.
 
-To solve the four SAT suites locally, put Yosys on PATH and run these commands. The [manual workflow](../.github/workflows/formal.yml) pins a tool release and requires the full main commit ID. Offline replay uses `--check` to prepare the unit tasks only. It does not run a solver.
+To solve the five SAT suites locally, put Yosys on PATH and run these commands. The [manual workflow](../.github/workflows/formal.yml) pins a tool release and requires the full main commit ID. Offline replay uses `--check` to prepare the unit tasks only. It does not run a solver.
 
 ```sh
+python3 -IB test/react_engine/prove.py
 python3 -IB test/formal/run.py
 python3 -IB test/formal/progress.py
 python3 -IB test/isolation/run.py --all-lanes
@@ -95,7 +102,9 @@ The [cycle comparison](../test/lockstep/README.md) uses a different implementati
 
 ## Between samples
 
-We repeated the six-lane experiment, a live EEPROM read, a UART to Joybus change and a fault recovery test with [routed delays](../timed/README.md). All 1,661,294 falling samples matched the functional captures. Late sampling exposed five reply clears, one at each reset with deselection. Each occurred 2,433 ps after the falling edge. The first two exposed an incorrect assumption in our checker. We predicted the remaining three before starting the new simulations. Rejecting, installing and rolling back B each matched a quiet comparison over 32,928 clocks, including 218 transitions with no change in modeled delay.
+The new [three-wire experiment](../test/observed/settling.md) checks 514,386 clocks at 90 MHz with typical routed delays. The last bit of each changing reply had at least 3,566 ps to spare before the falling sample. A test pulse lasting 1 ps between samples must fail the event check even though the sampled values still agree.
+
+We repeated the six-lane experiment, a live EEPROM read, a UART to Joybus change and a fault recovery test with [routed delays](../timed/README.md). All 1,661,294 falling samples matched the functional captures. Late sampling exposed five reply clears, one at each reset with deselection. Each occurred 1,522 ps after the falling edge. On an earlier layout the first two clears exposed a bad assumption in the checker. For this layout we predicted the five delays from the new routes and compared them to the captured events. Rejecting, installing and rolling back B each matched a quiet comparison over 32,928 clocks, including 218 transitions with no change in modeled delay.
 
 Run `python3 -IB timed/extend.py both --saved` for the switch and recovery, and `python3 -IB timed/pairs.py` for the earlier mixed experiment. These checks inspect recorded transitions and regenerate expected samples. The model uses typical interconnect and cell delays. Inertial filtering can suppress narrow pulses. Use [static timing](physical.md) for setup and hold.
 
@@ -134,10 +143,14 @@ Start with the [eight-program trial](../test/round/README.md). Its [first set](.
 
 The [sensor experiment](../test/shadow/README.md) holds the program fixed, changes one real instrument recording and checks which output bits can tell the difference.
 
-Each row counts a matching RTL and functional gate observation once. The three preceding groups total 78,352,341 clocks, including Delta and MAX31855. These thirteen experiments add 13,271,872, bringing the combined count to **91,624,213**. The two-board test sums the clocks observed on each wrapper. Equal sample counts say nothing about protocol coverage.
+Each row counts a matching RTL and functional gate observation once. The three preceding groups total 78,352,341 clocks, including Delta and MAX31855. These seventeen experiments add 15,726,722, bringing the combined count to **94,079,063**. The two-board test sums the clocks observed on each wrapper. Equal sample counts say nothing about protocol coverage.
 
 | Fresh job | Experiment | Clocks per model |
 |---|---|---:|
+| trials | [Branch and table, active and idle](../test/react/README.md) | 1,079,312 |
+| trials | [Learn from three wires](../test/observed/README.md) | 514,374 |
+| trials | [Infer state from one wire](../test/hidden/README.md) | 508,230 |
+| trials | [Four devices after the learner freeze](../test/fresh/README.md) | 352,934 |
 | programming | [Hidden wire tests, two sets and idle control](../test/round/README.md) | 2,143,200 |
 | programming | [Learning a sensor reply, two recordings](../test/shadow/README.md) | 613,152 |
 | programming | [Six changing rates](../test/pace/README.md) | 372,984 |
@@ -152,7 +165,7 @@ Each row counts a matching RTL and functional gate observation once. The three p
 | links | [Compiled I²C target](../test/learn/README.md) | 1,062,360 |
 | links | [Two boards, two runs](../test/ring/README.md) | 1,980,002 |
 
-The [simulation workflow](../.github/workflows/simulate.yml) adds these three jobs to the original six. Its trials job also compares the [browser netlist](../guide/workbench/README.md) against Icarus and loads all five editor examples plus one edit through the RTL wrapper. Hosted client tests use Python. For the live C checks use the pinned upstream sources for [AD7124](../test/adc/driver.md) and [TMC2209](../test/interop/README.md). The instrument tests use archived excerpts. They can be regenerated from the cited original recordings.
+The [simulation workflow](../.github/workflows/simulate.yml) runs the four new table experiments in trials and the remaining thirteen in programming, devices and links. Its trials job also compares the [browser netlist](../guide/workbench/README.md) against Icarus and loads the five original editor examples plus one edit through the RTL wrapper. Hosted client tests use Python. For the live C checks use the pinned upstream sources for [AD7124](../test/adc/driver.md) and [TMC2209](../test/interop/README.md). The instrument tests use archived excerpts. They can be regenerated from the cited original recordings.
 
 The 192-group Draw sweep and the all-byte rate sweep use Verilator with a two-state lab memory. Only the smaller IHP runs count here. The [two-example learner](../test/infer/README.md) reuses Draw images and checks an independent prediction against existing digests. It adds no new hardware samples. The [alternative link](../experiments/loader/README.md) is a separate RTL experiment. Its observations are excluded.
 

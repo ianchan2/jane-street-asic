@@ -51,7 +51,7 @@ def parse(netlist):
     gates, flops, ram, eco, wires = {}, {}, {}, {}, {}
     missing = []
     rows = re.findall(r'^ ((?:sg13|RM_)\w+) (\S+) +\(([^;]*)\);', netlist, re.M)
-    assert len(rows)==81986
+    assert len(rows)==82439
     for master,inst,body in rows:
         inst = inst.lstrip('\\')
         p = {k:v.strip().lstrip('\\') for k,v in re.findall(r'\.(\w+)\(([^)]*)\)',body)}
@@ -84,18 +84,18 @@ def parse(netlist):
             assert set(re.findall(r'\w+',expr))==set(p),kind
             gates[y] = expr,p
     record = Path('hardening/repair/fingerprint.json').read_bytes()
-    assert sha256(record).hexdigest()=='3111cc303b71aa89d9ae943c0b8b0f9bbfb0093fd4bcf8275f46d8b106e5c131'
+    assert sha256(record).hexdigest()=='45472085c66ef2697b07b6fd1011f4ce3751bba149632d94eccf4f9baf06dcbf'
     jobs = json.loads(record)['jobs']
-    assert eco=={j['name']:(j['master'],j['parent']) for j in jobs} and len(eco)==19
+    assert eco=={j['name']:(j['master'],j['parent']) for j in jobs} and len(eco)==21
 
     def driver(n):
         while n in wires:
             n = wires[n]
         return n
-    assert len(missing)==25 and all(driver(n)=='clk' for n in missing)
+    assert len(missing)==23 and all(driver(n)=='clk' for n in missing)
     assert len(flops)==3420 and all(driver(p['CLK'])=='clk' and driver(p['RESET_B'])=='1'
                                     for p in flops.values())
-    print('3420 clocked flops, async resets tied high, 25 clock loads, 19 transparent repairs')
+    print('3420 clocked flops, async resets tied high, 23 clock loads, 21 transparent repairs')
     return gates, flops, ram, driver
 
 
@@ -103,7 +103,24 @@ def generate(work,rtl,netlist,boundary=False):
     names, future, rams = cut_rtl(rtl)
     gates, flops, macros, driver = parse(netlist)
     # Associate gate outputs with RTL state or macro output port bits.
-    alias = {'diag_hi[8]':'trace.valid'}
+    # Synthesis kept the combinational REACT index name on a synchronizer Q.
+    # Its low bit is pins[1] in the default arm and both selected arms. Prove
+    # that the parallel selects are disjoint before treating this as an alias.
+    index_q = 'bank[0].engine.index[0]'
+    sync = names['ui_sync[4]']
+    assert sync == names['bank[0].engine.pins[1]'] and sync in future
+    def logic(bit, kind):
+        p, = [c['connections'] for c in rtl['cells'].values()
+              if c['type']==kind and bit in c['connections']['Y']]
+        return p
+    mux = logic(names[index_q], '$pmux')
+    assert mux['Y'][0]==names[index_q] and len(mux['Y'])==len(mux['A'])==4
+    assert len(mux['B'])==8 and [mux['A'][0],*mux['B'][::4]]==[sync]*3
+    three, zero = mux['S']
+    mode = [names[f'bank[0].engine.issue_word[{i}]'] for i in (9,10)]
+    assert logic(three, '$eq')==dict(A=mode,B=['1','1'],Y=[three])
+    assert logic(zero, '$logic_not')==dict(A=mode,Y=[zero])
+    alias = {'diag_hi[8]':'trace.valid', index_q:'ui_sync[4]'}
     for i in range(6):
         for j in range(6):
             key = 'engine.issue_word' if j<3 else 'fifo.rx_rd'
@@ -204,7 +221,7 @@ def run():
     ap.add_argument('--logs', type=Path,help='retain solver files in new directory')
     args=ap.parse_args()
     profile=Path('examples/extensions/profile.json').read_bytes()
-    assert sha256(profile).hexdigest()=='c1347fef2b2a35d79dfddc55289ac7d518a4f667750df79ca8cff4afdc9f5f7f'
+    assert sha256(profile).hexdigest()=='5f4a46911b9968b7d470660dd05a9221b0a5900acc1a7d977946d2581262c11e'
     sram='test/isolation/sram.v'
     assert sha256(Path(sram).read_bytes()).hexdigest()=='c75c690778f4289c16b9d9eca44e0dcad417761f434fe678a204b6dad7af8938'
     for n,d in json.loads(profile)['files'].items():

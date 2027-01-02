@@ -1,7 +1,7 @@
 {
   "case": "usb_control",
-  "freeze": "2e2ed01b07036b7ecd09a5cddeb319ee74e146c7",
-  "netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
+  "freeze": "design-sha256:8a8d40e8bccc4c30ce5ebae35f0f0a5caf016db4f45c68a515ad948ce0ae57a3",
+  "netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
   "harness": "16499024578a69b96ee5fe6f0551b1fcd1aa081e3c222a29d715a7585432e57a",
   "clocks": 450798,
   "inputs": {

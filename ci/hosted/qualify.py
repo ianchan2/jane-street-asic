@@ -73,7 +73,7 @@ def configuration(base, dirs, continued):
             require(r.digest(normalize(checked(dirs[i],'_env.tcl').read_text()).encode())==pin,
                     'tool environment '+str(i))
     ng = normalize(checked(dirs[70],'netgen-lvs.log').read_text())
-    require(r.digest(ng.encode()) == '2a0a62c3ddaa32217894b0208a21d4e22cfc1ba12a104221ec051453958c8e83',
+    require(r.digest(ng.encode()) == '19aa48ded235937e70f601d29ae379fef95f6772188112265538c25b66859b4e',
             'Netgen log including implicit pins, placeholders and unique match')
     return cfg, stage_id
 
@@ -85,7 +85,7 @@ def chain(base, dirs, continued):
     prior['metrics'] = prior['metrics'].copy()
     require(prior == read(initial), 'foreign state path')
     # Same 14 elapsed durations excluded from the comparison copy as in repair.py.
-    state65 = '56570bc84e525873d83020580efa5d1e7746f6005aedfead5d0ed0dabac19c3e'
+    state65 = '5b74ba3694a6ce2bb32c85d961cb412406d0124382ed57f5b0b14fa71e0e8322'
     metrics = relative['metrics'].copy()
     for k in r.SECONDS:
         require(type(metrics[k]) in (int, float) and 0 <= metrics[k] < float('inf'), 'timer '+k)
@@ -99,7 +99,7 @@ def chain(base, dirs, continued):
             require(not out.exists() and not out.is_symlink(), 'failed checker emitted a state')
             continue  # Deferred checker fails, stage 68 must still consume the stage 66 failure.
         if i == 66:
-            prior['metrics'][DRC] = 355400
+            prior['metrics'][DRC] = 355406
         if i == 68:
             prior['spice'] = str(step/(TOP+'.spice'))
             prior['metrics']['magic__illegal_overlap__count'] = 0
@@ -114,7 +114,7 @@ def check_exit(run, continued):
     code = 0 if continued else 2
     require(sha(checked(run,'route.exit')) == r.digest(f'{code}\n'.encode()), 'wrong exit')
     log = checked(run,'route.log').read_text()
-    deferred = '355400 Magic DRC errors found.'
+    deferred = '355406 Magic DRC errors found.'
     warnings = 'klayout__drc_error__count not reported. KLayout.DRC may have been skipped.\n'
     require(checked(run, RUN+'/error.log').read_text() == ('' if continued else deferred+' - deferred\n'),
             'unexpected LibreLane error')
@@ -134,7 +134,7 @@ def check_exit(run, continued):
         require(token in log, 'missing evidence '+token)
     rpt = checked(run, RUN+'/76-misc-reportmanufacturability/manufacturability.rpt').read_text()
     require(rpt == '* Antenna\nPassed ✅\n\n* LVS\nPassed ✅\n\n* DRC\nFailed 𐄂\nKLayout DRC errors: N/A\n'
-            'Magic DRC errors: 355400\nCheck the report directories of KLayout.DRC and Magic.DRC.\n\n'
+            'Magic DRC errors: 355406\nCheck the report directories of KLayout.DRC and Magic.DRC.\n\n'
             and rpt in log, 'lost DRC failure')
     return code
 
@@ -161,18 +161,18 @@ def lvs(base, dirs, cfg, paths):
     require('set ::env(MAGIC_EXT_USE_GDS) 0\n' in (ext/'_env.tcl').read_text() and
             f"> def read {paths['def']} -noblockage" in (ext/'magic-spiceextraction.log').read_text() and
             f"set ::env(NETGEN_SETUP) {cfg['NETGEN_SETUP']}\n" in (ng/'_env.tcl').read_text(), 'extraction mode')
-    spice = '3d0946ed465adf932dee4891d604bdf3697bdcef45193888775776b27559527d'
+    spice = 'b1eadab050fb38f1ed4c0342fb26cd040b77fcccd9fc4a024c081570fb9e376b'
     for p in (ext,base/RUN/'final/spice'):
         require(sha(checked(p,TOP+'.spice'))==spice, 'stock abstract SPICE')
     report = checked(ng,'reports/lvs.netgen.rpt')
     data = checked(ng,'reports/lvs.netgen.json')
     require(sha(report) == LVS['report_sha256'] and
-            sha(data) == '01ebc6257ca95843f9e71dc505fd307949da0c9d096b578ab3b4497e22fd1d99', 'Netgen reports')
+            sha(data) == '072fe42c2b2df1bf943084e5ca0cfe3416bf3fde3f1f0cbf88db36e70e443e25', 'Netgen reports')
     text,top = report.read_text(),read(data)[-1]
     one,two = top['devices']
     require(text.count('Final result:') == text.count(LVS['result']) == 1 and top['name'] == [TOP,TOP]
-            and top['nets']==[34612,34612] and not top['badnets'] and not top['badelements'] and one==two
-            and sum(dict(one).values())==34510 and dict(one)[TRACE]==1 and dict(one)[BANK]==6, 'LVS scope')
+            and top['nets']==[35168,35168] and not top['badnets'] and not top['badelements'] and one==two
+            and sum(dict(one).values())==35063 and dict(one)[TRACE]==1 and dict(one)[BANK]==6, 'LVS scope')
     return dict(LVS, spice_sha256=spice, json_sha256=sha(data))
 
 
@@ -229,7 +229,7 @@ def raw_def(path, sites):
         require(next(rows)==TOP+'\n' and next(rows)==sep+'\n','Magic header')
         while True:
             rule = next(rows).rstrip()
-            if rule == '[INFO] COUNT: 355400':
+            if rule == '[INFO] COUNT: 355406':
                 require(rows.read()=='[INFO] Should be divided by 3 or 4\n\n','Magic footer')
                 break
             require(rule not in results and next(rows)==sep+'\n','Magic rule')
@@ -278,7 +278,7 @@ def raw_gds(path, boxes, names, rules):
             groups[names[box]] += 1
         require(groups==rules[key]['inside'], 'GDS site/rule mismatch')
         seen.update(groups)
-    require(seen==MARKS['inside'] and sum(seen.values())==355400 and minimum==40, 'GDS counts or inset')
+    require(seen==MARKS['inside'] and sum(seen.values())==355406 and minimum==40, 'GDS counts or inset')
     return dict(inside=seen, minimum_inset_nm=minimum, outside=0, raw_magic=sum(seen.values()))
 
 
@@ -305,7 +305,7 @@ def xml_items(path, rules):
     for rule,n in counts.items():
         require(n==rules[rule]['count'] and digest[rule].hexdigest()==rules[rule]['ordered_sha256'], 'XML polygons')
     missing = {k:v['count'] for k,v in rules.items() if k not in counts}
-    require(missing==MARKS['raw_only'] and sum(counts.values())==355262 and
+    require(missing==MARKS['raw_only'] and sum(counts.values())==355268 and
             labels['Cnt.c'].endswith('(Cnt.c SRAM exception)'), 'unexpected XML omissions')
     return dict(xml_entries=sum(counts.values()), raw_only=missing)
 
@@ -315,7 +315,7 @@ def magic(step, paths, cfg):
     log = checked(step,'magic-drc.log').read_text()
     require(f"set ::env(CURRENT_GDS) {paths['gds']}\n" in (step/'_env.tcl').read_text()
             and 'DRC style is now "drc(full)"' in log and f'[INFO] DRC Checking DONE ({raw})' in log
-            and re.findall(r'^\[INFO\] COUNT: (\d+)$',log,re.M)==['355400'], 'full Magic check')
+            and re.findall(r'^\[INFO\] COUNT: (\d+)$',log,re.M)==['355406'], 'full Magic check')
     require(sha(raw)==PIN['raw'] and sha(xml)==PIN['xml'], 'Magic reports changed')
     sites = def_sites(paths['def'],cfg)
     boxes = gds_sites(paths['gds'])

@@ -1,0 +1,6 @@
+{
+  "name": "two consecutive highs",
+  "reset": 0,
+  "reply": "001",
+  "next": [[0, 1], [0, 2], [0, 2]]
+}

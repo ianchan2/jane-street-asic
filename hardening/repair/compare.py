@@ -8,7 +8,7 @@ from struct import Struct
 import sys
 
 SOURCE = Path(__file__).resolve().parents[2] / 'physical/tt_um_ianchan2_proto.gds'
-PIN = '0c846c6c7e1c615cec48285608973c3c997f51e3b4757b63fed1e2375043c713'
+PIN = '1d14a212a7f72822e3ad2e75a3eba9c9593054b9d0a23da03fa039513d043c45'
 TOP = 'tt_um_ianchan2_proto'
 HEAD = Struct('>HH')
 KINDS = {0x0800:'BOUNDARY', 0x0900:'PATH', 0x0a00:'SREF', 0x0b00:'AREF',

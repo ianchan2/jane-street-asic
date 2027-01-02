@@ -41,7 +41,7 @@ def plan(stage,old,new,pdk):
         prior=state(f'{r.RUN}/65-odb-checkdesignantennaproperties/state_out.json')
         incoming=state(f'{r.RUN}/66-magic-drc/state_in.json')
         r.require(incoming==prior,'stage 66 input drift')
-        prior['metrics']['magic__drc_error__count']=355400
+        prior['metrics']['magic__drc_error__count']=r.bind(r.PACKET)[0]['magic_count']
         r.require(rel==prior,'stage 66 output drift')
         for suffix in ('reports/drc.magic.rpt','reports/drc.magic.lyrdb','magic-drc.log','COMMANDS'):
             files.add(f'{r.RUN}/66-magic-drc/'+suffix)
@@ -69,16 +69,22 @@ def stage_run(stage,old,new,pdk,dates=False):
     r.require(old.is_dir() and pdk.is_dir(),'missing source or PDK root')
     r.require(new.parent==old.parent and not new.is_symlink() and not new.exists(),'need a new sibling')
     r.require(not new.is_relative_to(pdk) and not new.is_relative_to(r.ROOT),'output nested in inputs')
-    _,lock=r.bind(r.PACKET)
+    fp,lock=r.bind(r.PACKET)
     r.verify(old,{'inputs.json':lock['input_id'],**lock['inputs']})
+    if stage=='conditional':
+        r.require(fp.get('magic_count',0) and fp['magic_count']>0,'no recorded marker checkpoint')
     rel,files,writes=plan(stage,old,new,pdk)
+    if stage in ('finish','export'):
+        key,view=('state40','guide') if stage=='finish' else ('state60','after')
+        r.require(r.matches(rel,dict(fp,fresh=True),key),'incoming checkpoint drift')
+        r.check_views(old,fp[view],True)
     files.update(lock['inputs'])
     files.add('inputs.json')
     if stage in ('signoff','conditional'):
-        pin=r.read(r.ROOT.parents[1]/'evidence/flow-exits.json')['common_sha256']
+        pin=fp['export']
         targets={rel[k]:pin[k] for k in ('def','nl','pnl')}
         targets[rel['gds']]=targets[rel['klayout_gds']]=stream_id(old,rel,pin['gds'],dates)
-        targets[rel['lef']]=r.read(r.ROOT.parents[1]/'evidence/layout.json')['files']['physical/'+r.TOP+'.lef']
+        targets[rel['lef']]=pin['lef']
         if stage=='conditional':
             for key,suffix in [('raw','rpt'),('xml','lyrdb')]:
                 targets[f'{r.RUN}/66-magic-drc/reports/drc.magic.'+suffix]=pin[key]

@@ -44,6 +44,7 @@ FIXED = {
 # Base words and positions. Counts are encoded as N-1.
 FIELDS = {
     "CRCP": (0xC608, (0,)),
+    "REACT": (0x0800, (9, 8, 0)),
     "DELAY": (0x6000, (0,)), "BYTE": (0x7000, (0,)),
     "LOOP": (0x8000, (8, 0)), "CALL": (0x9000, (0,)),
     "MODE": (0xD000, (9, 7)), "MASK": (0xE000, (11, 7, 3, 0)),
@@ -70,6 +71,8 @@ def decode(word):
         return (FIXED[word],)
     op, sub, lo = word >> 12, (word >> 8) & 15, word & 255
     pin, flag = sub >> 1, sub & 1
+    if 0x0800 <= word <= 0x0fff:
+        return "REACT", pin & 3, flag, lo+1
     if 1 <= op <= 5 and pin < 7:
         return SCALAR[op-1], pin, flag, lo+1
     if op == 6:
@@ -116,7 +119,7 @@ def encode(op, *args):
         require(values[1] in MODES, "MODE requires Z, OD, PP0 or PP1")
         values[1] = MODES.index(values[1])
     require(all(type(x) is int for x in values), "expected integer operand")
-    if op in SCALAR + ("DELAY", "MASK", "CAP"):
+    if op in SCALAR + ("DELAY", "MASK", "CAP", "REACT"):
         values[-1] -= 1
     if op == "LOOP":
         values[0] -= 1
@@ -254,6 +257,15 @@ def instruction(lane, bank, pc, op, args, armed):
         values = p, flag, ticks
         high = 64*ticks if op == "WAIT" else ticks
         low = 1 if op == "WAIT" else ticks
+    elif op == "REACT":
+        require(lane == "A", "REACT requires lane A")
+        mode = number(args[0], 3)
+        low = high = number(args[2], 256)
+        values = mode, choice(args[1], ("INPUT", "REPLY")), high
+        used_pads.extend(ins[1:] if mode == 2 else ins)
+        if mode == 3:
+            used_pads.append(uio[0])
+        used_pads.extend(outs)
     elif op == "CAP":
         p, src = selector(args[0]), selector(args[2])
         require((p < 3) == (src < 3), "CAP must use a single synchronization group")

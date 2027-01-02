@@ -73,7 +73,7 @@ def probes(raw, other):
         q.configuration(other,d2,True)
     with reject('resolved configuration'), mutate(other/q.RUN/'resolved.json','ERROR_ON_LVS_ERROR',False):
         q.configuration(other,d2,True)
-    with reject('output 66'), mutate(dirs[66]/'state_out.json',q.DRC,355399):
+    with reject('output 66'), mutate(dirs[66]/'state_out.json',q.DRC,355405):
         q.chain(raw,dirs,False)
     with reject('input 68'), mutate(dirs[68]/'state_in.json',q.DRC,0):
         q.chain(raw,dirs,False)

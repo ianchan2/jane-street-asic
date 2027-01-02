@@ -2,6 +2,8 @@
 
 Atlas runs six short programs that control the timing of digital pins. Each lane fetches from 256 private 16-bit words, with a second bank for replacing its program. All six share a clock. A host can load work through the serial interface, or connect the lanes and let input edges or timers trigger work.
 
+Lane A can also use its eight private bytes as a table of sixteen actions. With the REACT instruction the previous outputs and new inputs select the next outputs on the same tick.
+
 UI0, UI1, UI2 and UO0 form the host link. The boot header chooses the assignment of three pairs of bidirectional pins. With map zero, UIO0 through UIO7 belong to A, E, D, F, B, F, C and C respectively. C also supports changing its connector orientation. All bidirectional drivers start disabled.
 
 ## How to test

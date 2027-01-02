@@ -21,18 +21,15 @@ Choose a new directory that does not exist. Omitting the last line verifies the 
 
 The selected run used LibreLane 3.1.0 Classic with `src/config_merged.json`, tag `compare`, and the directory containing the plugin as the run root. Global routing ended at step 40. Our original route continued from the antenna checks through extraction and the voltage-drop estimate at step 60. The repair starts from the detailed route at step 47, using constraints from step 45. The step numbers describe this pinned flow only.
 
-The [repair driver](../hardening/repair/repair.py) checks the incoming database and constraints before the [19 changes](physical.md#a-route-that-missed-timing). It verifies the retained placements and reverses the edits in memory to recover both original netlists. Detailed routing then resumes at step 47 with the edited OpenROAD database, DEF and two netlists.
+The [repair driver](../hardening/repair/repair.py) checks the incoming database and constraints before the [21 changes](physical.md#a-route-that-missed-timing). It verifies the retained placements and reverses the edits in memory to recover both original netlists. Detailed routing then resumes at step 47 with the edited OpenROAD database, DEF and two netlists.
 
 The default comparison requires the recorded state fingerprints. For a new run, `--fresh` ignores 14 elapsed-time fields when comparing states. It also allows a different unused default capacitance index in each of the three generated Liberty files. All 864 lookup tables supply their own indexes. The driver checks every explicit index and value, and the routed database must match byte for byte.
 
 ## What reproduced
 
-A [clean rebuild](../evidence/rebuild.json) took about 53 minutes on one six-CPU Linux arm64 guest. It stopped after export at step 65.
+The [local record](../evidence/rebuild.json) covers one physical build. The original route missed setup by 769 ps and hold by 102 ps. After the edit, the flow retained all 35,028 original placements, rerouted the design and extracted new delays. All [six timing cases](physical.md#at-90-mhz) passed.
 
-- **Timing.** The first route reproduced the −151 ps setup and −39 ps hold misses. After the 19 insertions, all 34,476 existing placements were unchanged and all six [timing reports](../hardening/repair/reports.sha256) matched byte for byte.
-- **Netlists and layout.** The logical and powered netlists, DEF and LEF matched exactly. The GDS writer stamped a new date on the library and 326 structures. The [stream comparison](../hardening/repair/compare.py) matched every other byte, including the order of all 595,617 elements.
-
-The release keeps the original export. [Magic, abstract LVS and the stock precheck](physical.md#checking-the-memories) ran on those files. The local rebuild did not repeat these checks on the newly dated copy.
+The release keeps that export. [Magic, abstract LVS and the stock precheck](physical.md#checking-the-memories) refer to that layout. To check an independent rebuild, compare the six [timing reports](../hardening/repair/reports.sha256), both netlists, DEF, LEF and [GDS records](../hardening/repair/compare.py). The GDS comparison allows a change of date in the library and structure headers.
 
 ## What runs on GitHub
 
@@ -44,17 +41,9 @@ The [saved replay workflow](../.github/workflows/verify.yml) checks a clean chec
 
 ## Hosted rebuild result
 
-For later revisions, open the [rebuild runs on main](https://github.com/ianchan2/atlas/actions/workflows/atlas-rebuild.yml?query=branch%3Amain). Check the commit and all three job results for the revision you are reviewing. The measurements below belong to `f019a125`.
+Open the [rebuilds on main](https://github.com/ianchan2/atlas/actions/workflows/atlas-rebuild.yml?query=branch%3Amain) and select the exact commit under review. Check the ARM64 route, fresh Tiny Tapeout precheck and gate simulation separately. The [packaged GDS run](https://github.com/ianchan2/atlas/actions/workflows/gds.yml?query=branch%3Amain) checks the file in this repository.
 
-All three jobs in [run 53062527473](https://github.com/ianchan2/atlas/actions/runs/53062527473) passed for [commit f019a125](https://github.com/ianchan2/atlas/commit/f019a1251a24068ae9058c37324567c0ce9a3913). The [receipt](../evidence/hosted.json) records that revision’s measurements and SHA-256 digests.
-
-The [ARM64 route](https://github.com/ianchan2/atlas/actions/runs/53062527473/job/164310704553) started from eight RTL files and the pinned Tiny Tapeout inputs. The step 47 repair inserted 19 cells and retained all 34,476 prior placements. The new LEF and gate netlist matched exactly. Replacing just the 24-byte date fields in one GDS library record and 326 structure records reproduced the hosted GDS byte for byte.
-
-All [six 90 MHz reports](physical.md#at-90-mhz) matched their recorded hashes. Minimum setup and hold slack were +0.240179 ns and +0.033536 ns. Both rails connected after stripe extension. With assumed sources, worst nominal drops were 575 µV on VPWR and 396 µV on VGND.
-
-**Magic DRC still failed.** The stock run exited 2. Two independent checks placed all 355,400 raw markers strictly inside seven SRAMs, the exception described in the [SRAM guidance](https://blog.janestreet.com/protocol-emulator-asic-competition/#faq). The conditional continuation exited 0 and retained the failure. Netgen matched DEF/LEF extraction against powered Verilog using SRAM stubs. This comparison does not cover the transistors inside the memories.
-
-The [Tiny Tapeout precheck](https://github.com/ianchan2/atlas/actions/runs/53062527473/job/164367012819) passed all ten tests on the new package. The [zero-delay gate replay](https://github.com/ianchan2/atlas/actions/runs/53062527473/job/164367012796) matched 622,838 pin samples and both decoded results. The [routed turnaround tests](../timed/README.md#bus-turnaround) are separate local experiments.
+The [earlier receipt](../evidence/hosted.json) belongs to [run 53062527473](https://github.com/ianchan2/atlas/actions/runs/53062527473) on the previous design, before REACT. It remains here for comparison. Only a run at the new revision can establish a hosted result for this layout.
 
 ## Audit the separate ARM rebuild
 
@@ -64,8 +53,8 @@ Before routing, the [pinned simulator](../ci/hosted/simulator.sh) runs the first
 
 1. Check the commit and tree against `commit-tree.txt` in `atlas-evidence`. Match `release.sha256` to the checkout's `SHA256SUMS`, then run `python3 -IB ci/verify.py` there. The image digest, PDK and 15 staged input hashes are in `lock.json` and `inputs.json`. Run `sha256sum -c SHA256SUMS` inside the unpacked evidence directory. These are integrity checks. They do not authenticate a separate signer.
 2. In `timing.json`, look for the original failure before the edit and six positive slack pairs afterwards. Compare each raw report digest to [the pinned six](../hardening/repair/reports.sha256). `stream.json` compares the new GDS with the release, allowing only dates to differ.
-3. Read `stock.json` before `conditional.json`. Both retain **355,400 Magic errors**. The [containment and LVS tests](../ci/hosted/QUALIFY.md) require the original failure and check which abstract devices Netgen compared.
-4. Check `readings.json` and `psm.log` after the SRAM stripe extension. Both rails must be connected. At step 60, [the rail check](../ci/rails.py) requires 81,979 ordinary terminals per rail, 14 SRAM power pins and seven SRAM ground pins. Compare `rails.json` with `irdrop.rpt` and `or_metrics_out.json`. The local reconstruction gave worst modeled drops of 575 µV on VPWR and 396 µV on VGND with assumed sources.
+3. Read `stock.json` before `conditional.json`. Both retain **355,406 Magic errors**. The [containment and LVS tests](../ci/hosted/QUALIFY.md) require the original failure and check which abstract devices Netgen compared.
+4. Check `readings.json` and `psm.log` after the SRAM stripe extension. Both rails must be connected. At step 60, [the rail check](../ci/rails.py) requires 82,432 ordinary terminals per rail, 14 SRAM power pins and seven SRAM ground pins. Compare `rails.json` with `irdrop.rpt` and `or_metrics_out.json`. The local build gave worst modeled drops of 674 µV on VPWR and 440 µV on VGND with assumed sources.
 5. Compare `package.json` with the fresh GDS, LEF and Verilog in `tt_submission`. The Tiny Tapeout job requires all ten tests and three empty KLayout databases. A separate gate job verifies the same package and compiles its netlist. Check `atlas-gates/gates.json` for all 360,000 mixed and 262,838 arbitration samples. The two independent decoders and both full pin streams must match the stored functional results.
 
 The package and the two evidence archives have one-day retention. The official precheck manages its own report archive. A failed run can leave partial evidence. Check all three job results before accepting a build.

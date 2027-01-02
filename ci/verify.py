@@ -16,11 +16,11 @@ ROOT = Path(__file__).resolve().parents[1]
 TOP = 'tt_um_ianchan2_proto'
 REPLAYS = ('replay.py', 'check_io.py', 'check_cold.py', 'check_catalogue.py')
 FROZEN = {
-    'guide/gds_render.png': '38e495703922dacba39db77f4a03a0f43ed542550cb1f582c9d882a3116d367c',
-    'evidence/layout.json': '3722833320cb27f7b6186e9a30bf34dbb8457725e7dd376f39ca5655b61a9975',
-    'evidence/checks.json': '40979360c1403645e948f041c9fd247c353e5d0e8228e64b4b74806db1cd075e',
-    'evidence/precheck.json': '46d16e57b34866dee46a5e842b97fa8853ccc9e2129947db285fd25a7b9be8dc',
-    'evidence/design.json': '9faf555c4f645cfc74de72ffeb3eaf58dc43cf769765dda71fdb02451e2ee07a',
+    'guide/gds_render.png': '3aa87403abe2b0fb4c9b62e0b6f536644d4aa348daabef16717f3eb355675c55',
+    'evidence/layout.json': '54d8ed6683aa55b8cb6a5a4a053d9c8dfa99832dbb6f2f40692f60c47f5286d1',
+    'evidence/checks.json': '03c8707444017324f4a895fae10b759543a16649f32cc795a83eb75f8eb96126',
+    'evidence/precheck.json': '14cb091a15ba0924ef415617b3ec63ec8a329ef6f1d279e8caba6bc68b3e60a7',
+    'evidence/design.json': '8a8d40e8bccc4c30ce5ebae35f0f0a5caf016db4f45c68a515ad948ce0ae57a3',
 }
 LOCAL = re.compile(rb'file:/{2}|/(?:Users|home|Volumes|private)/|[A-Za-z]:[\\/]Users[\\/]', re.I)
 
@@ -158,13 +158,14 @@ def main():
             run('check_catalogue.py', '--packets')
             run('ci/pins.py', '--list')
             run('test/test_first_program.py')
+            run('test/test_react.py')
             run('evidence/check_markers.py')
             run('examples/extensions/eeprom/sensitivity.py')
             run('test/switch_raw.py')
             run('test/delta/case.py')
             run('test/max31855/read.py')
             for name in ('pace', 'draw', 'spill', 'recordings', 'interop', 'continuity', 'bridge',
-                         'field', 'learn', 'infer', 'ring', 'round', 'shadow', 'adc'):
+                         'field', 'learn', 'infer', 'ring', 'round', 'shadow', 'adc', 'react', 'observed', 'hidden', 'fresh'):
                 run(f'test/{name}/case.py')
             for test in ('sensitivity','word_model','test_decode_b'):
                 run('examples/extensions/switch/'+test+'.py')
@@ -176,7 +177,9 @@ def main():
             run('collection.py', '--set', '4', 'verify')
             run('test/set4/check.py')
             run('guide/live_figure.py', '--check')
+            run('test/fresh/sensitivity.py')
             run('test/pace/propagation.py')
+            run('test/observed/settle.py')
             run('timed/check.py')
             run('timed/test_edges.py')
             run('timed/pairs.py')

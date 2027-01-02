@@ -1,0 +1,218 @@
+{
+  "model": {
+    "sdf_sha256": "b754117d8cc20d049a02c2cf245fb5ca230be8375c668df8dbb6381cce08d4e8",
+    "instrumented_bench_sha256": "2e72ad2eba4ff46e9966573af60aafa5d11639e2809fc969a754e8c74c7f7b93",
+    "gate_sha256": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+    "profile_sha256": "5f4a46911b9968b7d470660dd05a9221b0a5900acc1a7d977946d2581262c11e",
+    "generator": {
+      "delays.py": "7c659b65c96c7e9fbe5ae22d4b1593aa8db5c0ef0ae10d1d3cbeebb8d2118206",
+      "observe.py": "488d68ce775f97705ca1a1a5267df4746191e688170501007594a773ede895a6",
+      "run.py": "4808263b1f15fcb91de393989b08c701ce807dcaeaa98f4b07e7b4c4547b9932",
+      "edges.py": "1e1dad570a306dd20840ccc390664afb02c8c8b3d60528d07707ffd0e1e62c8f",
+      "check.py": "d23dd96034c03be30c20d0c0f64aba13517f323afa07920ac327d8e613bec570"
+    }
+  },
+  "memory_ps": {
+    "0": [
+      3711,
+      3712,
+      3713,
+      3714
+    ],
+    "1": [
+      3710,
+      3711,
+      3722,
+      3726
+    ],
+    "2": [
+      3713,
+      3718,
+      3727,
+      3737
+    ],
+    "3": [
+      3739,
+      3744,
+      3750,
+      3751
+    ],
+    "4": [
+      3746,
+      3748,
+      3750,
+      3755
+    ],
+    "5": [
+      3710,
+      3718,
+      3721,
+      3728
+    ]
+  },
+  "all_pins": {
+    "mhz": 90,
+    "ticks": 514386,
+    "checked_ticks": 514375,
+    "clear_event": {
+      "tick": 514373,
+      "rise_ps": 7078,
+      "after_fall_ps": 1522
+    },
+    "changed_ticks": 21134,
+    "multi_bit_ticks": 5843,
+    "skewed_ticks": 5843,
+    "max_vector_skew_ps": 1149,
+    "min_hold_ps": 1882,
+    "latest_delta_ps": 3063,
+    "min_before_fall_ps": 2492,
+    "vector_updates": 28456,
+    "duplicate_records": 0,
+    "distinct_instants": 28456,
+    "bit_transitions": 28456,
+    "transitions_by_pin": {
+      "uio_out[0]": 0,
+      "uio_out[1]": 0,
+      "uio_out[2]": 0,
+      "uio_out[3]": 0,
+      "uio_out[4]": 0,
+      "uio_out[5]": 0,
+      "uio_out[6]": 0,
+      "uio_out[7]": 0,
+      "uio_oe[0]": 0,
+      "uio_oe[1]": 0,
+      "uio_oe[2]": 0,
+      "uio_oe[3]": 0,
+      "uio_oe[4]": 0,
+      "uio_oe[5]": 144,
+      "uio_oe[6]": 504,
+      "uio_oe[7]": 0,
+      "uo_out[0]": 5024,
+      "uo_out[1]": 10218,
+      "uo_out[2]": 5924,
+      "uo_out[3]": 4992,
+      "uo_out[4]": 394,
+      "uo_out[5]": 360,
+      "uo_out[6]": 0,
+      "uo_out[7]": 896
+    }
+  },
+  "exams": {
+    "thermal_exposure": {
+      "first_tick": 232813,
+      "ticks": 2048,
+      "changed_ticks": 1595,
+      "bit_changes": 2148,
+      "all_three_change_ticks": 92,
+      "max_skew_ps": 75,
+      "latest_ps": 1989,
+      "latest_tick": 232813,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 232813,
+      "max_input_rise_to_settle_ps": 24212
+    },
+    "fifo_warning": {
+      "first_tick": 272405,
+      "ticks": 2048,
+      "changed_ticks": 1519,
+      "bit_changes": 1953,
+      "all_three_change_ticks": 0,
+      "max_skew_ps": 46,
+      "latest_ps": 1989,
+      "latest_tick": 272405,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 272405,
+      "max_input_rise_to_settle_ps": 24212
+    },
+    "gray_encoder": {
+      "first_tick": 311997,
+      "ticks": 2048,
+      "changed_ticks": 2048,
+      "bit_changes": 2048,
+      "all_three_change_ticks": 0,
+      "max_skew_ps": 0,
+      "latest_ps": 1989,
+      "latest_tick": 312000,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 312006,
+      "max_input_rise_to_settle_ps": 24212
+    },
+    "serial_sync": {
+      "first_tick": 351589,
+      "ticks": 2048,
+      "changed_ticks": 1431,
+      "bit_changes": 2091,
+      "all_three_change_ticks": 112,
+      "max_skew_ps": 50,
+      "latest_ps": 1989,
+      "latest_tick": 351590,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 351595,
+      "max_input_rise_to_settle_ps": 24212
+    },
+    "contact_dwell": {
+      "first_tick": 391181,
+      "ticks": 2048,
+      "changed_ticks": 1845,
+      "bit_changes": 2722,
+      "all_three_change_ticks": 134,
+      "max_skew_ps": 50,
+      "latest_ps": 1989,
+      "latest_tick": 391185,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 391185,
+      "max_input_rise_to_settle_ps": 24212
+    },
+    "frame_parity": {
+      "first_tick": 430773,
+      "ticks": 2048,
+      "changed_ticks": 2048,
+      "bit_changes": 4056,
+      "all_three_change_ticks": 506,
+      "max_skew_ps": 75,
+      "latest_ps": 1989,
+      "latest_tick": 430773,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 430777,
+      "max_input_rise_to_settle_ps": 24212
+    },
+    "inspection_conveyor": {
+      "first_tick": 470365,
+      "ticks": 2048,
+      "changed_ticks": 1758,
+      "bit_changes": 3053,
+      "all_three_change_ticks": 274,
+      "max_skew_ps": 75,
+      "latest_ps": 1989,
+      "latest_tick": 470365,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 470370,
+      "max_input_rise_to_settle_ps": 24212
+    },
+    "rotary_scales": {
+      "first_tick": 509957,
+      "ticks": 2048,
+      "changed_ticks": 1779,
+      "bit_changes": 3052,
+      "all_three_change_ticks": 265,
+      "max_skew_ps": 75,
+      "latest_ps": 1989,
+      "latest_tick": 509958,
+      "min_before_fall_ps": 3566,
+      "tightest_tick": 509958,
+      "max_input_rise_to_settle_ps": 24212
+    }
+  },
+  "stimulus_sha256": "01b7373baaa436ecd2c28d71eb14cf73ac72f0650e84a7c0ef98bba6539655d8",
+  "files": {
+    "out.hex": "b02c7acf05a385ac1ff7b5a3f506995a16177649643ab841c952821b2a334160",
+    "late.hex": "0b7044c8704474997144633151c312716fd4bd1b002d096a21c3042999fc6614",
+    "edges.txt": "bf49493f2823ad82154db4dd5f7d88c533b9960c833c37f9caaba3e9c53c547b",
+    "run.log": "ed8ed218ce1bd83210bad53b811f890e737f2d179d0199973425dd40ec208a3c"
+  },
+  "sources": {
+    "devices.py": "0a92acd6f32c0eeacf5290a593ea9a1e7bee480fd9a022d8e6dce337234acfce",
+    "case.py": "ac8be22cbb17ef4a9bbe0961cfca1f769657555eb185a7629c2b3f69ea7da73d",
+    "settle.py": "f9ec511c51c3a7332fd26f0c62ee82b60c8c623dbbbc69ebf469b9a8db49f83f"
+  }
+}

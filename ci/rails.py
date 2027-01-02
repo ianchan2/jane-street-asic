@@ -8,8 +8,8 @@ import sys
 CORNER = 'nom_typ_1p20V_25C'
 MACROS = {'trace.events'} | {rf'bank\[{i}\].program_store' for i in range(6)}
 # Ordinary pin, macro pins, source voltage and worst drop in volts.
-RAILS = {'VPWR': ('VDD', ('VDD!', 'VDDARRAY!'), 1.2, 0.000574666),
-         'VGND': ('VSS', ('VSS!',), 0.0, 0.000396251)}
+RAILS = {'VPWR': ('VDD', ('VDD!', 'VDDARRAY!'), 1.2, 0.000673861),
+         'VGND': ('VSS', ('VSS!',), 0.0, 0.00043985)}
 
 
 def require(test, what):
@@ -36,7 +36,7 @@ def terminals(rows, rail):
             require(term == pin and name not in ordinary, rail + ' invalid or duplicate cell')
             ordinary.add(name)
         peak = max(peak, abs(voltage - supply))
-    require(not remaining and len(ordinary) == 81979, rail + ' inventory')
+    require(not remaining and len(ordinary) == 82432, rail + ' inventory')
     require(round(peak, 6) == round(worst, 6), rail + ' terminal worst drop')
     return ordinary
 
@@ -62,8 +62,8 @@ def check(report, metrics, tables):
         require(values == {'Net': rail, 'Corner': CORNER, 'Total power': '2.54e-02 W',
                            'Supply voltage': f'{supply:.2e} V',
                            'Worstcase voltage': f'{abs(supply-drop):.2e} V',
-                           'Average voltage': '1.20e+00 V' if supply else '7.86e-05 V',
-                           'Average IR drop': '1.15e-04 V' if supply else '7.86e-05 V',
+                           'Average voltage': '1.20e+00 V' if supply else '7.91e-05 V',
+                           'Average IR drop': '1.14e-04 V' if supply else '7.91e-05 V',
                            'Worstcase IR drop': f'{drop:.2e} V',
                            'Percentage drop': f'{100*drop/1.2:.2f} %'}, rail + ' report values')
         names = terminals(csv.reader(tables[rail], strict=True), rail)

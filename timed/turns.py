@@ -135,7 +135,7 @@ def original(name, root=None, strict=False):
         logs('exclusive',root/name if root and strict else None)
         assert strict_prefix(pins,late,events)==r['strict_prefix']
         timing = can.analyze(stim,pins,events)
-        assert r['ownership']=='FAIL' and timing['same_low_overlap_ps']=={'204464':10274,'212886':10273}
+        assert r['ownership']=='FAIL' and timing['same_low_overlap_ps']=={'204464':10397,'212886':10396}
     else:
         timing = usb.analyze(stim,pins,events)
         assert r['ownership']=='pass' and r['strict_prefix'] is None
@@ -185,7 +185,7 @@ def check(label=None, root=None):
         if label==key:
             assert (root/'test.sv').read_bytes()==bench
     original('usb_ep0',root if label=='usb_ep0' else None)
-    print('USB EP0 PASS · 44 transactions, 25 replies, 454 intermediate SE0 intervals')
+    print('USB EP0 PASS · 44 transactions, 25 replies, 926 intermediate SE0 intervals')
     outputs = original('arbitration',root if label in STOPS else None,label=='exclusive')
     print('CAN exclusive FAIL reproduced · dual drive at 3407733333 ps, two overlaps in diagnostic')
     shared(outputs,root if label=='shared' else None)

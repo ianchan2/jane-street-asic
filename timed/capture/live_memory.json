@@ -3,26 +3,26 @@
   "changed_ticks": 2053,
   "checked_ticks": 293871,
   "clear_event": {
-    "after_fall_ps": 2433,
-    "rise_ps": 10766,
+    "after_fall_ps": 1522,
+    "rise_ps": 9855,
     "tick": 293869
   },
   "distinct_instants": 2056,
   "duplicate_records": 0,
-  "edges_sha256": "16a910b694b4e5460020516b0d0e2d87fb26744dc9c28307a1104e8530cb9e62",
+  "edges_sha256": "6c6221280a88c4c3e9d698ce85ac86747f219ad356d5a344cd6d2248a89843d0",
   "falling_sha256": "371157a0c8741c5cc8f072d73b23be785afb829bbf2eabd9457ad9a5bf38b2ca",
-  "gate_sha256": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
+  "gate_sha256": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
   "generator": {
-    "check.py": "7e3b2ed57e8917557fc25efdd37aafd31a779cb1f994666c0bae08bf92685ed3",
-    "delays.py": "f0cf5b8d5e2e8b0ccd151e54431aba57c225e5b368509035dc2a6d03ff655262",
+    "check.py": "d23dd96034c03be30c20d0c0f64aba13517f323afa07920ac327d8e613bec570",
+    "delays.py": "7c659b65c96c7e9fbe5ae22d4b1593aa8db5c0ef0ae10d1d3cbeebb8d2118206",
     "edges.py": "1e1dad570a306dd20840ccc390664afb02c8c8b3d60528d07707ffd0e1e62c8f",
-    "observe.py": "9bf95767d021dbaaf81a8092512a60cbfe9b54a709a068a55a8b5c81ea041fe7",
+    "observe.py": "488d68ce775f97705ca1a1a5267df4746191e688170501007594a773ede895a6",
     "run.py": "4808263b1f15fcb91de393989b08c701ce807dcaeaa98f4b07e7b4c4547b9932"
   },
-  "instrumented_bench_sha256": "b79567a3714688d635d8c2402b077e01bb0a3f0be357b81c719b72379023fe99",
+  "instrumented_bench_sha256": "2e72ad2eba4ff46e9966573af60aafa5d11639e2809fc969a754e8c74c7f7b93",
   "late_ps": 16550,
   "late_sha256": "fd80f4555274684ee0f59ef60288375123f58c4f78b997efd749b25f6b1b7945",
-  "latest_delta_ps": 3172,
+  "latest_delta_ps": 3063,
   "matched_windows": {
     "bit_transitions_per_window": 142,
     "compared_bits": 23,
@@ -32,51 +32,51 @@
     "swap_start": 250847,
     "window_ticks": 32928
   },
-  "max_vector_skew_ps": 139,
+  "max_vector_skew_ps": 155,
   "memory_probes_ps": {
     "0": [
-      3733,
-      3737,
-      3745,
-      3748
+      3711,
+      3716,
+      3726,
+      3739
     ],
     "1": [
-      3723,
-      3727,
-      3735,
-      3736
+      3710,
+      3711,
+      3726,
+      3728
     ],
     "2": [
-      3701,
-      3702,
+      3713,
       3718,
-      3736
+      3725,
+      3727
     ],
     "3": [
-      3755,
-      3758,
+      3749,
+      3751,
       3763,
       3769
     ],
     "4": [
-      3756,
-      3759,
-      3767,
-      3768
+      3747,
+      3748,
+      3755,
+      3769
     ],
     "5": [
-      3712,
-      3716,
-      3717,
-      3720
+      3710,
+      3711,
+      3718,
+      3728
     ]
   },
   "mhz": 60,
-  "min_before_fall_ps": 5161,
-  "min_hold_ps": 1842,
+  "min_before_fall_ps": 5270,
+  "min_hold_ps": 1903,
   "multi_bit_ticks": 2,
-  "profile_sha256": "c1347fef2b2a35d79dfddc55289ac7d518a4f667750df79ca8cff4afdc9f5f7f",
-  "sdf_sha256": "f11aa94a949769b052926c050058761f3d06d2841011b731724ff705f9a61d54",
+  "profile_sha256": "5f4a46911b9968b7d470660dd05a9221b0a5900acc1a7d977946d2581262c11e",
+  "sdf_sha256": "b754117d8cc20d049a02c2cf245fb5ca230be8375c668df8dbb6381cce08d4e8",
   "skewed_ticks": 2,
   "stimulus_sha256": "9f60f22eaceebd2327610591834c22eeca456693c065f04273234248be1a05ef",
   "ticks": 293882,

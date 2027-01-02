@@ -38,8 +38,8 @@ A common clock does not make the outputs change at the same instant. I replayed 
 
 | A | B | C | D | E | F output enable |
 |---:|---:|---:|---:|---:|---:|
-| 1,878 | 1,746 | 2,857 | 3,039 | 2,362 | 2,646 |
+| 1,943 | 1,882 | 2,946 | 3,018 | 2,547 | 2,536 |
 
-B moved first and D last, **1,293 ps apart**. Over the whole capture the widest spread within any tick was 1,300 ps. The output edges here are at the block boundary. Package, board and pull-up delays are outside the model.
+B moved first and D last, **1,136 ps apart**. Over the whole capture the widest spread within any tick was 1,136 ps. The output edges here are at the block boundary. Package, board and pull-up delays are outside the model.
 
 Run `python3 -IB test/pace/propagation.py` to check the [transition log](edges.gz) and [measurements](timing.json) against the saved pins. With the same IHP models and Icarus on PATH, add `--kit "$KIT" --out "$work/delayed"` to regenerate the delay simulation. The hosted replay uses the saved log.

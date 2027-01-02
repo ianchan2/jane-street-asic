@@ -1,212 +1,251 @@
 {
-  "input_id": "2deca530bf5796c5a4af49fa8b5c8b985f2bac311daa5190cda9d4b6f22d837a",
-  "extraction": "5e5e3647fa1297a98166b8e97509c206b9b6efe525fe18e2d3aaf2d853b1752f",
-  "netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-  "state46": "d4b2deb2cc4a3ff4ceb5431c87340328858d1bab8644010d34285f4514726e88",
-  "state47": "ffcce7627f20d58f99f8633674e0a0e9f40d8059f0ba9c11d17daced21991e7c",
-  "state_resume": "fdc5787fdb72f87e95586beb473d2b1cb33478dd57a6ffb622661c6ee15fa4cf",
-  "state60": "ba2dd881a5115797e7020d626f95fe5dc3960ba3e5613f1ea9c94a12ac90983c",
+  "input_id": "96b39af30247bf48743ec6098a22c1f52c983bc0dcb69ddac5d0d5a2c891f36f",
+  "state46": "1acfe4946d9cd968073613b68be7eb2e9404967aa27e082bb71fb54070063c68",
+  "state47": "233f594a6e99ff7758f04524b01d368bb108fd7bdad1c036c03db3102406bec5",
   "initial": {
     "sdc": "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.sdc"
   },
   "copied": {
-    "src/runs/compare/05-yosys-jsonheader/tt_um_ianchan2_proto.h.json": "7746a133c36f408e5a2613ec32617feea60c3429d61f70e65f20dad3e2b48e0f",
-    "src/runs/compare/12-openroad-staprepnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.sdf": "8b849218b20b2f46eb6f63b142c077bee7d22c69e71f6f93ef62e4fb4932f74e",
-    "src/runs/compare/12-openroad-staprepnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.sdf": "b99d99e28af8ae24d5479f40ec10c6343959d0e625d6a969a890c842a1f79d89",
-    "src/runs/compare/12-openroad-staprepnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.sdf": "b2712d1c57931318032670f751289ec3cf2c16bdf8e28ba814b9e961d25b0c64",
+    "src/runs/compare/05-yosys-jsonheader/tt_um_ianchan2_proto.h.json": "cff4ce0186a3db6d52cd05cb4d4ca5eb04498128afa3a0e4fd0168395a54cea7",
+    "src/runs/compare/12-openroad-staprepnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.sdf": "344e804115ff704b87ed2d25b68bdadfaae797bf7473b957c2dcb5e309abe115",
+    "src/runs/compare/12-openroad-staprepnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.sdf": "11cfa54b59ebfbd6e944b1b9e44ab088f386fda78da03b47b2a7d75a7a15ef36",
+    "src/runs/compare/12-openroad-staprepnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.sdf": "d5e4bf82dffee9e3da479ba06f279329445176f937615c2e5c642138cbb345c6",
     "src/runs/compare/30-odb-writeverilogheader/tt_um_ianchan2_proto.vh": "38e9cbb06eb62fd0e74e9bc5e3c924f061918075ee5bdfc46ad8e5a2146ab674",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.def": "ab52bd396ac95578132705e8c713f80ae55fdcf096a02d5024839ae1ed4d21f0",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.nl.v": "9ceb7fcd6d1f3e778e93784e1150847aa842f438dad17e8bd9585a758ed6b178",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.odb": "130f8d66eb1473ac7b16b60b7f459144e7bde9e18f1689d0acf16805c658ffc8",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.pnl.v": "f3f5fdbcefe58d2c2969cda3762133615652b881f70f6f70bf2a527357c44730",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.def": "69fb5676f57fc622bb3c7d682b43d0196377733da5ec1d96a63cf3cc904b17dd",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.nl.v": "dd33a36a9d1c2783471d502997fc859c9dcb47b2c3d16bc84c47393ee655015e",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.odb": "01ce3a7aa88fc573cd103dc8eb07dd2787bf24e5009504e759d6a397cd3e470e",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.pnl.v": "a7ead415575b1fa5d6596bbedc7609c2f15385df5f7f0a631a89def9be52773b",
     "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.sdc": "cad4e78934783862e1459b5e2098899265acf1847340bd8e5c831c1572dcc6a2"
   },
   "before": {
-    "src/runs/compare/05-yosys-jsonheader/tt_um_ianchan2_proto.h.json": "7746a133c36f408e5a2613ec32617feea60c3429d61f70e65f20dad3e2b48e0f",
-    "src/runs/compare/12-openroad-staprepnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.sdf": "8b849218b20b2f46eb6f63b142c077bee7d22c69e71f6f93ef62e4fb4932f74e",
-    "src/runs/compare/12-openroad-staprepnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.sdf": "b99d99e28af8ae24d5479f40ec10c6343959d0e625d6a969a890c842a1f79d89",
-    "src/runs/compare/12-openroad-staprepnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.sdf": "b2712d1c57931318032670f751289ec3cf2c16bdf8e28ba814b9e961d25b0c64",
+    "src/runs/compare/05-yosys-jsonheader/tt_um_ianchan2_proto.h.json": "cff4ce0186a3db6d52cd05cb4d4ca5eb04498128afa3a0e4fd0168395a54cea7",
+    "src/runs/compare/12-openroad-staprepnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.sdf": "344e804115ff704b87ed2d25b68bdadfaae797bf7473b957c2dcb5e309abe115",
+    "src/runs/compare/12-openroad-staprepnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.sdf": "11cfa54b59ebfbd6e944b1b9e44ab088f386fda78da03b47b2a7d75a7a15ef36",
+    "src/runs/compare/12-openroad-staprepnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.sdf": "d5e4bf82dffee9e3da479ba06f279329445176f937615c2e5c642138cbb345c6",
     "src/runs/compare/30-odb-writeverilogheader/tt_um_ianchan2_proto.vh": "38e9cbb06eb62fd0e74e9bc5e3c924f061918075ee5bdfc46ad8e5a2146ab674",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.def": "ab52bd396ac95578132705e8c713f80ae55fdcf096a02d5024839ae1ed4d21f0",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.nl.v": "9ceb7fcd6d1f3e778e93784e1150847aa842f438dad17e8bd9585a758ed6b178",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.odb": "130f8d66eb1473ac7b16b60b7f459144e7bde9e18f1689d0acf16805c658ffc8",
-    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.pnl.v": "f3f5fdbcefe58d2c2969cda3762133615652b881f70f6f70bf2a527357c44730",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.def": "69fb5676f57fc622bb3c7d682b43d0196377733da5ec1d96a63cf3cc904b17dd",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.nl.v": "dd33a36a9d1c2783471d502997fc859c9dcb47b2c3d16bc84c47393ee655015e",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.odb": "01ce3a7aa88fc573cd103dc8eb07dd2787bf24e5009504e759d6a397cd3e470e",
+    "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.pnl.v": "a7ead415575b1fa5d6596bbedc7609c2f15385df5f7f0a631a89def9be52773b",
     "src/runs/compare/45-openroad-resizertimingpostgrt/tt_um_ianchan2_proto.sdc": "cad4e78934783862e1459b5e2098899265acf1847340bd8e5c831c1572dcc6a2",
-    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.def": "b9ac08a734700fb79c0e3fc4d376a3b2dfb59cb02852e32d7e09ed73bcb0ef09",
-    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.nl.v": "9ceb7fcd6d1f3e778e93784e1150847aa842f438dad17e8bd9585a758ed6b178",
-    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.odb": "3f1ea5bac65712caeb8acaca356e44ecb1af4d4130051cd6f5289a28b2ef54ce",
-    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.pnl.v": "f3f5fdbcefe58d2c2969cda3762133615652b881f70f6f70bf2a527357c44730",
+    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.def": "3bd9d4e18ed27fb97523acc58f9d9f900aaa0a8d5fcdb223dc041eaa5940d333",
+    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.nl.v": "dd33a36a9d1c2783471d502997fc859c9dcb47b2c3d16bc84c47393ee655015e",
+    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.odb": "c56aeeb0e5bd7de703a5e020fc1e96dd84e31f32b66653c59e789edc7b4e7828",
+    "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.pnl.v": "a7ead415575b1fa5d6596bbedc7609c2f15385df5f7f0a631a89def9be52773b",
     "src/runs/compare/47-openroad-detailedrouting/tt_um_ianchan2_proto.sdc": "cad4e78934783862e1459b5e2098899265acf1847340bd8e5c831c1572dcc6a2"
   },
-  "after": {
-    "src/runs/compare/05-yosys-jsonheader/tt_um_ianchan2_proto.h.json": "7746a133c36f408e5a2613ec32617feea60c3429d61f70e65f20dad3e2b48e0f",
-    "src/runs/compare/30-odb-writeverilogheader/tt_um_ianchan2_proto.vh": "38e9cbb06eb62fd0e74e9bc5e3c924f061918075ee5bdfc46ad8e5a2146ab674",
-    "src/runs/compare/56-openroad-fillinsertion/tt_um_ianchan2_proto.nl.v": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
-    "src/runs/compare/56-openroad-fillinsertion/tt_um_ianchan2_proto.pnl.v": "45ebf5349c95158a1ee3ec9899195023f71327eaae53ee9164632e970df053f7",
-    "src/runs/compare/56-openroad-fillinsertion/tt_um_ianchan2_proto.sdc": "cad4e78934783862e1459b5e2098899265acf1847340bd8e5c831c1572dcc6a2",
-    "src/runs/compare/57-odb-cellfrequencytables/tt_um_ianchan2_proto.def": "66970b53a4fef7d4c13dbb3c93ff7770914c84da172c615c5e3fe7ba826f8ae2",
-    "src/runs/compare/57-odb-cellfrequencytables/tt_um_ianchan2_proto.odb": "9dd8ab321a34bec02cd870d29e622c6c234039da91fba001f06a53639e7dc978",
-    "src/runs/compare/58-openroad-rcx/nom/tt_um_ianchan2_proto.nom.spef": "b75402fbf22387b4b79ebc3bace4970ef584b4c663894600c938606b71ca1a62",
-    "src/runs/compare/59-openroad-stapostpnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.lib": "761216ffc1395911042d294dc2659dc821cd72adabe07c158a77b5838cd8b807",
-    "src/runs/compare/59-openroad-stapostpnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.sdf": "cc10728b805860d91e2314227ae7719584e0f12b31ed64b7e8f67afc7e2ec66f",
-    "src/runs/compare/59-openroad-stapostpnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.lib": "9a00848db0603d5ff0deed8f449faf4d92a2a0b35595fb621b5b00a8e36f4cfe",
-    "src/runs/compare/59-openroad-stapostpnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.sdf": "fc82ad84d9c388db9d101076372a26e04bbcde6db177b61bb4b75281914ca1df",
-    "src/runs/compare/59-openroad-stapostpnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.lib": "79f983d4f4105629a0e5e79b2ecf561af2620f49c51d9cf43653ea81f6832731",
-    "src/runs/compare/59-openroad-stapostpnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.sdf": "c467fc500e6d381479d67e2d25361a63cd91696976f2ff0391688b6c4017bcad"
-  },
-  "log": "de6e7073277a4bf978d7fd6a5a63b2f353c5ce213d4893c0bb2d98b8a74238eb",
   "jobs": [
     {
       "name": "fix_uio7",
       "master": "sg13cmos5l_dlygate4sd2_1",
       "parent": "net18",
-      "x": 122880,
-      "y": 699300,
-      "orient": "N"
+      "x": 118080,
+      "y": 703080,
+      "orient": "FS"
     },
     {
-      "name": "fix_ui3",
+      "name": "fix_ui7",
       "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net6",
-      "x": 169440,
+      "parent": "net10",
+      "x": 152160,
       "y": 691740,
       "orient": "N"
-    },
-    {
-      "name": "fix_uio0",
-      "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net11",
-      "x": 141120,
-      "y": 699300,
-      "orient": "N"
-    },
-    {
-      "name": "fix_ui4",
-      "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net7",
-      "x": 158880,
-      "y": 687960,
-      "orient": "FS"
     },
     {
       "name": "fix_uio6",
       "master": "sg13cmos5l_dlygate4sd2_1",
       "parent": "net17",
-      "x": 126720,
-      "y": 691740,
+      "x": 124320,
+      "y": 699300,
       "orient": "N"
+    },
+    {
+      "name": "fix_ui1",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net4",
+      "x": 170880,
+      "y": 695520,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_uio4",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net15",
+      "x": 136800,
+      "y": 695520,
+      "orient": "FS"
     },
     {
       "name": "fix_ui2",
       "master": "sg13cmos5l_dlygate4sd2_1",
       "parent": "net5",
-      "x": 180000,
-      "y": 684180,
-      "orient": "N"
-    },
-    {
-      "name": "fix_uio5",
-      "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net16",
-      "x": 134400,
-      "y": 699300,
+      "x": 168000,
+      "y": 691740,
       "orient": "N"
     },
     {
       "name": "fix_ui5",
       "master": "sg13cmos5l_dlygate4sd2_1",
       "parent": "net8",
-      "x": 152640,
-      "y": 691740,
-      "orient": "N"
-    },
-    {
-      "name": "fix_uio4",
-      "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net15",
-      "x": 131040,
-      "y": 680400,
-      "orient": "FS"
-    },
-    {
-      "name": "fix_ui1",
-      "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net4",
-      "x": 173280,
-      "y": 684180,
-      "orient": "N"
-    },
-    {
-      "name": "fix_uio2",
-      "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net13",
-      "x": 144000,
-      "y": 680400,
-      "orient": "FS"
-    },
-    {
-      "name": "fix_uio3",
-      "master": "sg13cmos5l_dlygate4sd2_1",
-      "parent": "net14",
-      "x": 134880,
-      "y": 657720,
+      "x": 157440,
+      "y": 687960,
       "orient": "FS"
     },
     {
       "name": "fix_ui6",
       "master": "sg13cmos5l_dlygate4sd2_1",
       "parent": "net9",
-      "x": 155040,
+      "x": 153600,
       "y": 687960,
       "orient": "FS"
     },
     {
-      "name": "fix_slew_f3",
+      "name": "fix_ui4",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net7",
+      "x": 161280,
+      "y": 680400,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_uio2",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net13",
+      "x": 140640,
+      "y": 695520,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_uio3",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net14",
+      "x": 163680,
+      "y": 669060,
+      "orient": "N"
+    },
+    {
+      "name": "fix_uio0",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net11",
+      "x": 153600,
+      "y": 680400,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_ui3",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net6",
+      "x": 166560,
+      "y": 635040,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_uio1",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net12",
+      "x": 145440,
+      "y": 687960,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_uio5",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net16",
+      "x": 128640,
+      "y": 691740,
+      "orient": "N"
+    },
+    {
+      "name": "fix_ui0",
+      "master": "sg13cmos5l_dlygate4sd2_1",
+      "parent": "net2098",
+      "x": 465120,
+      "y": 703080,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_span",
       "master": "sg13cmos5l_buf_8",
-      "parent": "bank[5].row[3]",
-      "x": 1328640,
-      "y": 498960,
-      "orient": "FS"
-    },
-    {
-      "name": "fix_slew_f0",
-      "master": "sg13cmos5l_buf_2",
-      "parent": "bank[5].row[0]",
-      "x": 1303680,
-      "y": 483840,
-      "orient": "FS"
-    },
-    {
-      "name": "fix_slew_c5",
-      "master": "sg13cmos5l_buf_2",
-      "parent": "bank[2].row[5]",
-      "x": 778560,
-      "y": 207900,
+      "parent": "_16336_",
+      "x": 822240,
+      "y": 427140,
       "orient": "N"
     },
     {
-      "name": "fix_slew_f5",
-      "master": "sg13cmos5l_buf_2",
-      "parent": "bank[5].row[5]",
-      "x": 1307520,
-      "y": 483840,
+      "name": "fix_split_a",
+      "master": "sg13cmos5l_buf_4",
+      "parent": "_16627_",
+      "x": 491040,
+      "y": 476280,
       "orient": "FS"
     },
     {
-      "name": "fix_slew_cwen",
-      "master": "sg13cmos5l_buf_2",
-      "parent": "bank[2].wr",
-      "x": 795840,
-      "y": 215460,
+      "name": "fix_split_b",
+      "master": "sg13cmos5l_buf_4",
+      "parent": "_16627_",
+      "x": 487200,
+      "y": 464940,
       "orient": "N"
     },
     {
-      "name": "fix_dout",
-      "master": "sg13cmos5l_buf_2",
-      "parent": "_08163_",
-      "x": 603840,
-      "y": 532980,
+      "name": "fix_table",
+      "master": "sg13cmos5l_buf_8",
+      "parent": "_16382_",
+      "x": 552480,
+      "y": 446040,
+      "orient": "FS"
+    },
+    {
+      "name": "fix_margin",
+      "master": "sg13cmos5l_buf_8",
+      "parent": "_06595_",
+      "x": 818880,
+      "y": 313740,
       "orient": "N"
     }
-  ]
+  ],
+  "state_resume": "6af7f41efe974e9e52df27d1be88238115f6a3810fa136b3c868009ee71964da",
+  "state40": "dc446f1b7d02e0558b340ed7091f66fb9a0268758b2560df2198344f8e959346",
+  "guide": {
+    "src/runs/compare/05-yosys-jsonheader/tt_um_ianchan2_proto.h.json": "cff4ce0186a3db6d52cd05cb4d4ca5eb04498128afa3a0e4fd0168395a54cea7",
+    "src/runs/compare/12-openroad-staprepnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.sdf": "344e804115ff704b87ed2d25b68bdadfaae797bf7473b957c2dcb5e309abe115",
+    "src/runs/compare/12-openroad-staprepnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.sdf": "11cfa54b59ebfbd6e944b1b9e44ab088f386fda78da03b47b2a7d75a7a15ef36",
+    "src/runs/compare/12-openroad-staprepnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.sdf": "d5e4bf82dffee9e3da479ba06f279329445176f937615c2e5c642138cbb345c6",
+    "src/runs/compare/30-odb-writeverilogheader/tt_um_ianchan2_proto.vh": "38e9cbb06eb62fd0e74e9bc5e3c924f061918075ee5bdfc46ad8e5a2146ab674",
+    "src/runs/compare/38-openroad-resizertimingpostcts/tt_um_ianchan2_proto.nl.v": "b3a46d7b4b3f5d58d9aca6ded686290ac29c08a5897aae70fce631c376096fec",
+    "src/runs/compare/38-openroad-resizertimingpostcts/tt_um_ianchan2_proto.pnl.v": "a76b3f83a144f538a03a438b4fee3b3cf528351029da40bce24aeb545149147b",
+    "src/runs/compare/38-openroad-resizertimingpostcts/tt_um_ianchan2_proto.sdc": "cad4e78934783862e1459b5e2098899265acf1847340bd8e5c831c1572dcc6a2",
+    "src/runs/compare/40-openroad-globalrouting/tt_um_ianchan2_proto.def": "37ba4849d5fb1b133d771bf7b2ed104d692e3c5043cbdace404dbc45dcef0c8b",
+    "src/runs/compare/40-openroad-globalrouting/tt_um_ianchan2_proto.odb": "08642213e21fb15a81ccaa773d80df389f9d94517276b7d7eb3f1d9f07b2193c"
+  },
+  "log": "8be7e7071a948cf0637d9b831b0c0fdbf7eae6dc5287ede795c8f6d680c78d7c",
+  "state60": "472337df71d1c301051df21b66b21c7096b866d17da17dd122b50492ba659045",
+  "after": {
+    "src/runs/compare/05-yosys-jsonheader/tt_um_ianchan2_proto.h.json": "cff4ce0186a3db6d52cd05cb4d4ca5eb04498128afa3a0e4fd0168395a54cea7",
+    "src/runs/compare/30-odb-writeverilogheader/tt_um_ianchan2_proto.vh": "38e9cbb06eb62fd0e74e9bc5e3c924f061918075ee5bdfc46ad8e5a2146ab674",
+    "src/runs/compare/56-openroad-fillinsertion/tt_um_ianchan2_proto.nl.v": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+    "src/runs/compare/56-openroad-fillinsertion/tt_um_ianchan2_proto.pnl.v": "faec69b911cf122104c178cd2253d72fffb2f769278020940f5ae74259a04005",
+    "src/runs/compare/56-openroad-fillinsertion/tt_um_ianchan2_proto.sdc": "cad4e78934783862e1459b5e2098899265acf1847340bd8e5c831c1572dcc6a2",
+    "src/runs/compare/57-odb-cellfrequencytables/tt_um_ianchan2_proto.def": "cff3b3aff01adc3e1a2f366218bb2c2fffd879a3e62ae448ba4a1ee3246f83af",
+    "src/runs/compare/57-odb-cellfrequencytables/tt_um_ianchan2_proto.odb": "ddf2ada48ba431eba9d2af22ff76ac06a318e7babe9c347893dc535c5d8c8b3f",
+    "src/runs/compare/58-openroad-rcx/nom/tt_um_ianchan2_proto.nom.spef": "cf1870c7ad6d1ec2504a5e847a5da60987fa4affb07763ca5299a1e45e26e8ce",
+    "src/runs/compare/59-openroad-stapostpnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.lib": "0c7e80c8461e0cc71bf2512d37c8cacd91ca3e3117441ad309db2241487241be",
+    "src/runs/compare/59-openroad-stapostpnr/nom_fast_1p32V_m40C/tt_um_ianchan2_proto__nom_fast_1p32V_m40C.sdf": "f271cc4ba9edc4ef927315c0fc24b87b3f417ff95515621ccea120a5f869ba2b",
+    "src/runs/compare/59-openroad-stapostpnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.lib": "63b674cdf50d592f6f5581e5246fa91be5c580fa3c4eb4c1b2b7c4d101750204",
+    "src/runs/compare/59-openroad-stapostpnr/nom_slow_1p08V_125C/tt_um_ianchan2_proto__nom_slow_1p08V_125C.sdf": "50e49a1032e60f0c9cf4c0241c33dcb8437a496dcd249d6dbe1701ad042aa328",
+    "src/runs/compare/59-openroad-stapostpnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.lib": "33b95ad9ea1034d76c73d7eeb601b8d84f7331120f3e21dd85974881199c62da",
+    "src/runs/compare/59-openroad-stapostpnr/nom_typ_1p20V_25C/tt_um_ianchan2_proto__nom_typ_1p20V_25C.sdf": "808122870b2c63082f20d854a170a8a8aaf17c3ed52b3955470799126ffb9a44"
+  },
+  "netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+  "extraction": "c3c6fbdf56395fad51cb86628b7cdd25f19e84e0fa8a6f4052ec06c48cad6d06",
+  "magic_count": 355406,
+  "export": {
+    "def": "cff3b3aff01adc3e1a2f366218bb2c2fffd879a3e62ae448ba4a1ee3246f83af",
+    "nl": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
+    "pnl": "faec69b911cf122104c178cd2253d72fffb2f769278020940f5ae74259a04005",
+    "lef": "dead1d6f35fc3d9689579fd147b3a8be64604342c0c3ec833665e6a2837b13bc",
+    "gds": "1d14a212a7f72822e3ad2e75a3eba9c9593054b9d0a23da03fa039513d043c45",
+    "raw": "62fd6d6edabd71672d8f96bc9610411b7205a0b83e1709005e9f780c465c5a2a",
+    "xml": "678ff467121725aa7a6fa6fee940449346e86848159e7ff688f64f2cdcfd0080"
+  }
 }

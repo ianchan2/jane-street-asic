@@ -5,11 +5,36 @@ import json
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-COMMON = """fanout3944.A max_length3948.A wire13319.A wire13318.A
-wire13317.A wire13316.A wire3947.A fanout3943.A fanout3932.A fanout3929.A
-_35474_.B wire1995.A wire13161.A wire13160.A wire13159.A wire1994.A""".split()
-ROUTES = {'ena': ['input1.A', '_36954_.A'] + COMMON,
-          'rst_n': ['input2.A', '_36954_.B'] + COMMON}
+ROUTES = {
+    "ena": [
+        "input1.A",
+        "_34867_.A",
+        "fanout4032.A",
+        "max_length4041.A",
+        "wire4039.A",
+        "fanout4018.A",
+        "fanout4016.A",
+        "fanout4012.A",
+        "fanout4011.A",
+        "_35210_.B",
+        "wire1896.A",
+        "wire1895.A"
+    ],
+    "rst_n": [
+        "input2.A",
+        "_34867_.B",
+        "fanout4032.A",
+        "max_length4041.A",
+        "wire4039.A",
+        "fanout4018.A",
+        "fanout4016.A",
+        "fanout4012.A",
+        "fanout4011.A",
+        "_35210_.B",
+        "wire1896.A",
+        "wire1895.A"
+    ]
+}
 
 
 def falling(last):
@@ -47,7 +72,7 @@ def measure():
             delay += nets[sink][1] + arc
         assert nets['uo_out[0]'][0] == source
         times[port] = delay + nets['uo_out[0]'][1]
-    assert times == {'ena':2433, 'rst_n':2444}
+    assert times == {'ena': 1522, 'rst_n': 1533}
     return min(times.values())
 
 

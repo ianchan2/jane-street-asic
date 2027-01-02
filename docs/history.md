@@ -18,9 +18,19 @@ A second constraint was the host round trip between jobs. A pin transition can n
 
 A second 256-word bank lets the host write and verify a replacement before selecting it. The other five lanes can continue to run. Rolling back restores the old instructions. It cannot undo a transition that a peripheral has already seen.
 
-The final revision added a deadline, three pin swaps, a readback check and a programmable CRC polynomial. A proposed hardware feature for recovering the sampling phase after each transition fit in a [30-word program](verification.md#a-limit-worth-reproducing). Keeping it in firmware lets a receiver choose its own sampling policy.
+The first version of the 6AD8 profile added a deadline, three pin swaps, a readback check and a programmable CRC polynomial. A proposed hardware feature for recovering the sampling phase after each transition fit in a [30-word program](verification.md#a-limit-worth-reproducing). Keeping it in firmware lets a receiver choose its own sampling policy.
+
+## One operation that needed hardware
+
+The [previous design](https://github.com/ianchan2/atlas/tree/946a542570e711d1edc2cf3977e4ec5d98d8ece3) spent separate ticks waiting, sampling, branching and writing. Even the short path through a [30-word responder](../test/react/baseline.asm) reached the wire a tick too late for a peer sampling at +3. Rewriting the receiver would have hidden what that peer saw.
+
+[REACT](react.md) lets the current output and incoming pins select the next output together. Lane A already had eight bytes, just enough for sixteen four-bit entries. Only A gets this operation. Giving up its scratch storage while the table runs leaves the other five lanes alone. The cost is a small state space and fixed choices of input pins.
+
+The host link and boot profile stayed at 6AD8. **That number alone cannot tell these designs apart.** Match a REACT image to a build whose [engine](../src/engine.v) implements it. The [branch comparison](../test/react/README.md#does-the-old-chip-behave-that-way-too) also runs on the previous gates.
 
 ## After the freeze
+
+The examples below refer to the earlier layout. For a challenge designed after REACT was fixed, see the [eight recorded devices](../test/observed/README.md).
 
 Two of the [first eight experiments](https://github.com/ianchan2/atlas/commit/990922f2c8c55087fa033d1c2566c990dd308257) exposed firmware errors. An extra wait delayed an MDIO edge by one clock. In the I²C target, releasing SDA between an acknowledgement and the next data bit let the pull-up raise the line briefly. Comparing only the final bytes would have missed the second error.
 

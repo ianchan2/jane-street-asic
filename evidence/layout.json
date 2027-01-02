@@ -1,25 +1,25 @@
 {
   "files": {
-    "physical/tt_um_ianchan2_proto.gds": "0c846c6c7e1c615cec48285608973c3c997f51e3b4757b63fed1e2375043c713",
-    "physical/tt_um_ianchan2_proto.lef": "2cb36125936d32b6618c673a2f3fa878ed7ed2cc8aceb956a571395014bf2c6c",
-    "physical/gates.v": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085",
+    "physical/tt_um_ianchan2_proto.gds": "1d14a212a7f72822e3ad2e75a3eba9c9593054b9d0a23da03fa039513d043c45",
+    "physical/tt_um_ianchan2_proto.lef": "dead1d6f35fc3d9689579fd147b3a8be64604342c0c3ec833665e6a2837b13bc",
+    "physical/gates.v": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0",
     "physical/main90.sdc": "bfc0fd575c913cb6dad2aa420233df8c4c33c7a5909a78dc8c6e0c79c9d38e7b",
     "physical/fixed90.sdc": "5e031777194cca5c8451f4c42f4dcdd7d3eccabd92565a02e6642a6ff1fd3d57"
   },
   "extraction": {
-    "connections": 102091,
-    "def_sha256": "66970b53a4fef7d4c13dbb3c93ff7770914c84da172c615c5e3fe7ba826f8ae2",
-    "nets": 34585
+    "def_sha256": "cff3b3aff01adc3e1a2f366218bb2c2fffd879a3e62ae448ba4a1ee3246f83af",
+    "nets": 35143,
+    "connections": 103677
   },
-  "spef": "ade2e6d27587aa29c3ab1bf162605b4a51c425e8be8b252689b4a6bb96bacd34",
+  "spef": "9aa6b255bb8f90bfbcb583159e7dd9062e59c0e0f9b14c4c504c0adc669162e0",
   "endpoints": 3637,
   "memory_endpoints": 193,
   "corner_reports": {
     "flow": "flow-eco1",
-    "checkpoint": "5e5e3647fa1297a98166b8e97509c206b9b6efe525fe18e2d3aaf2d853b1752f",
-    "input_id": "2deca530bf5796c5a4af49fa8b5c8b985f2bac311daa5190cda9d4b6f22d837a",
+    "checkpoint": "c3c6fbdf56395fad51cb86628b7cdd25f19e84e0fa8a6f4052ec06c48cad6d06",
+    "input_id": "96b39af30247bf48743ec6098a22c1f52c983bc0dcb69ddac5d0d5a2c891f36f",
     "status": "complete",
-    "area": 0.66098,
+    "area": 0.663801,
     "physical": {
       "antenna__violating__pins": 0,
       "antenna__violating__nets": 0,
@@ -27,12 +27,12 @@
       "design__disconnected_pin__count": 0
     },
     "nominal_worst_drop_V": {
-      "VPWR": 0.000575,
-      "VGND": 0.000396
+      "VPWR": 0.000674,
+      "VGND": 0.00044
     },
     "screen": {
-      "fixed90": true,
-      "main90": true
+      "main90": true,
+      "fixed90": true
     },
     "cases": {
       "atlas_nom_fast_1p32V_m40C_main90": {
@@ -42,16 +42,16 @@
           "slew": 0
         },
         "setup": [
-          4.596832,
+          4.537111,
           0,
           "rst_n",
-          "uo_out[0]"
+          "uio_out[3]"
         ],
         "hold": [
-          0.033536,
+          0.030529,
           0,
-          "_38644_/Q",
-          "_38631_/D"
+          "_39303_/Q",
+          "trace.events/A_ADDR[3]"
         ]
       },
       "atlas_nom_fast_1p32V_m40C_fixed90": {
@@ -61,16 +61,16 @@
           "slew": 0
         },
         "setup": [
-          3.326993,
+          3.267271,
           0,
           "rst_n",
-          "uo_out[0]"
+          "uio_out[3]"
         ],
         "hold": [
-          0.033536,
+          0.030529,
           0,
-          "_38644_/Q",
-          "_38631_/D"
+          "_39303_/Q",
+          "trace.events/A_ADDR[3]"
         ]
       },
       "atlas_nom_slow_1p08V_125C_main90": {
@@ -80,16 +80,16 @@
           "slew": 0
         },
         "setup": [
-          0.240179,
+          0.143263,
           0,
-          "_38669_/Q",
-          "_38288_/D"
+          "_39478_/Q",
+          "_39382_/D"
         ],
         "hold": [
-          0.203927,
+          0.194858,
           0,
-          "ui_in[7]",
-          "_38171_/D"
+          "uio_in[6]",
+          "_38905_/D"
         ]
       },
       "atlas_nom_slow_1p08V_125C_fixed90": {
@@ -99,15 +99,15 @@
           "slew": 0
         },
         "setup": [
-          0.240179,
+          0.143263,
           0,
-          "_38669_/Q",
-          "_38288_/D"
+          "_39478_/Q",
+          "_39382_/D"
         ],
         "hold": [
-          0.459948,
+          0.363198,
           0,
-          "_38548_/Q",
+          "_39303_/Q",
           "trace.events/A_ADDR[3]"
         ]
       },
@@ -118,15 +118,15 @@
           "slew": 0
         },
         "setup": [
-          3.597038,
+          3.542724,
           0,
           "rst_n",
-          "uo_out[0]"
+          "uio_out[3]"
         ],
         "hold": [
-          0.19932,
+          0.130608,
           0,
-          "_38548_/Q",
+          "_39303_/Q",
           "trace.events/A_ADDR[3]"
         ]
       },
@@ -137,19 +137,19 @@
           "slew": 0
         },
         "setup": [
-          2.327197,
+          2.272883,
           0,
           "rst_n",
-          "uo_out[0]"
+          "uio_out[3]"
         ],
         "hold": [
-          0.19932,
+          0.130608,
           0,
-          "_38548_/Q",
+          "_39303_/Q",
           "trace.events/A_ADDR[3]"
         ]
       }
     },
-    "confirmed": "3c07d80ff28b5fe52dd0b0d97cd2a3d7b5a0dc08c5ec56beec783e0278e8f22a"
+    "confirmed": "45901466922b74660af01719f7841804e76a75b52d73c0fe410cb72720842806"
   }
 }

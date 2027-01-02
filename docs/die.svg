@@ -12,125 +12,125 @@
 <rect width="920" height="445" rx="4" fill="#f9fbfc"/>
 <g class="map">
 <text x="20" y="24" class="tag">ATLAS   /   PROGRAM AND TRACE MEMORIES</text><text x="900" y="24" class="tag" text-anchor="end">1,718 × 703 μm CORE</text>
-<rect x="20.00" y="344.61" width="51.76" height="51.44" fill="#bddde1" stroke="white" stroke-width="1"><title>31.4% of standard cell sites occupied</title></rect>
-<rect x="71.76" y="344.61" width="51.76" height="51.44" fill="#b1d7db" stroke="white" stroke-width="1"><title>35.5% of standard cell sites occupied</title></rect>
-<rect x="123.53" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.0% of standard cell sites occupied</title></rect>
-<rect x="175.29" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.6% of standard cell sites occupied</title></rect>
-<rect x="227.06" y="344.61" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.1% of standard cell sites occupied</title></rect>
-<rect x="278.82" y="344.61" width="51.76" height="51.44" fill="#4aa4a9" stroke="white" stroke-width="1"><title>69.8% of standard cell sites occupied</title></rect>
-<rect x="330.59" y="344.61" width="51.76" height="51.44" fill="#74b9be" stroke="white" stroke-width="1"><title>55.7% of standard cell sites occupied</title></rect>
-<rect x="382.35" y="344.61" width="51.76" height="51.44" fill="#61b0b4" stroke="white" stroke-width="1"><title>62.2% of standard cell sites occupied</title></rect>
-<rect x="434.12" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>6.0% of standard cell sites occupied</title></rect>
-<rect x="485.88" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>6.0% of standard cell sites occupied</title></rect>
-<rect x="537.65" y="344.61" width="51.76" height="51.44" fill="#aed5da" stroke="white" stroke-width="1"><title>36.6% of standard cell sites occupied</title></rect>
-<rect x="589.41" y="344.61" width="51.76" height="51.44" fill="#5fafb4" stroke="white" stroke-width="1"><title>62.7% of standard cell sites occupied</title></rect>
-<rect x="641.18" y="344.61" width="51.76" height="51.44" fill="#50a7ac" stroke="white" stroke-width="1"><title>67.7% of standard cell sites occupied</title></rect>
-<rect x="692.94" y="344.61" width="51.76" height="51.44" fill="#a9d3d7" stroke="white" stroke-width="1"><title>38.1% of standard cell sites occupied</title></rect>
-<rect x="744.71" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>11.9% of standard cell sites occupied</title></rect>
+<rect x="20.00" y="344.61" width="51.76" height="51.44" fill="#c8e2e6" stroke="white" stroke-width="1"><title>28.0% of standard cell sites occupied</title></rect>
+<rect x="71.76" y="344.61" width="51.76" height="51.44" fill="#c9e2e7" stroke="white" stroke-width="1"><title>27.6% of standard cell sites occupied</title></rect>
+<rect x="123.53" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>8.7% of standard cell sites occupied</title></rect>
+<rect x="175.29" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.0% of standard cell sites occupied</title></rect>
+<rect x="227.06" y="344.61" width="51.76" height="51.44" fill="#54a9ae" stroke="white" stroke-width="1"><title>66.4% of standard cell sites occupied</title></rect>
+<rect x="278.82" y="344.61" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.9% of standard cell sites occupied</title></rect>
+<rect x="330.59" y="344.61" width="51.76" height="51.44" fill="#6fb6bb" stroke="white" stroke-width="1"><title>57.5% of standard cell sites occupied</title></rect>
+<rect x="382.35" y="344.61" width="51.76" height="51.44" fill="#5eaeb3" stroke="white" stroke-width="1"><title>63.0% of standard cell sites occupied</title></rect>
+<rect x="434.12" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>3.2% of standard cell sites occupied</title></rect>
+<rect x="485.88" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>11.9% of standard cell sites occupied</title></rect>
+<rect x="537.65" y="344.61" width="51.76" height="51.44" fill="#b9dbdf" stroke="white" stroke-width="1"><title>32.8% of standard cell sites occupied</title></rect>
+<rect x="589.41" y="344.61" width="51.76" height="51.44" fill="#4fa7ac" stroke="white" stroke-width="1"><title>68.0% of standard cell sites occupied</title></rect>
+<rect x="641.18" y="344.61" width="51.76" height="51.44" fill="#54a9ae" stroke="white" stroke-width="1"><title>66.3% of standard cell sites occupied</title></rect>
+<rect x="692.94" y="344.61" width="51.76" height="51.44" fill="#b1d7db" stroke="white" stroke-width="1"><title>35.5% of standard cell sites occupied</title></rect>
+<rect x="744.71" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>12.6% of standard cell sites occupied</title></rect>
 <rect x="796.47" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>4.0% of standard cell sites occupied</title></rect>
-<rect x="848.24" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.9% of standard cell sites occupied</title></rect>
-<rect x="20.00" y="293.18" width="51.76" height="51.44" fill="#62b0b5" stroke="white" stroke-width="1"><title>61.7% of standard cell sites occupied</title></rect>
-<rect x="71.76" y="293.18" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.8% of standard cell sites occupied</title></rect>
-<rect x="123.53" y="293.18" width="51.76" height="51.44" fill="#69b4b8" stroke="white" stroke-width="1"><title>59.4% of standard cell sites occupied</title></rect>
+<rect x="848.24" y="344.61" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.7% of standard cell sites occupied</title></rect>
+<rect x="20.00" y="293.18" width="51.76" height="51.44" fill="#5eaeb3" stroke="white" stroke-width="1"><title>63.1% of standard cell sites occupied</title></rect>
+<rect x="71.76" y="293.18" width="51.76" height="51.44" fill="#70b7bc" stroke="white" stroke-width="1"><title>57.2% of standard cell sites occupied</title></rect>
+<rect x="123.53" y="293.18" width="51.76" height="51.44" fill="#61b0b5" stroke="white" stroke-width="1"><title>62.1% of standard cell sites occupied</title></rect>
 <rect x="175.29" y="293.18" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
-<rect x="227.06" y="293.18" width="51.76" height="51.44" fill="#50a7ac" stroke="white" stroke-width="1"><title>67.7% of standard cell sites occupied</title></rect>
-<rect x="278.82" y="293.18" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>71.2% of standard cell sites occupied</title></rect>
-<rect x="330.59" y="293.18" width="51.76" height="51.44" fill="#76babf" stroke="white" stroke-width="1"><title>55.1% of standard cell sites occupied</title></rect>
-<rect x="382.35" y="293.18" width="51.76" height="51.44" fill="#4fa7ac" stroke="white" stroke-width="1"><title>68.1% of standard cell sites occupied</title></rect>
+<rect x="227.06" y="293.18" width="51.76" height="51.44" fill="#5eaeb3" stroke="white" stroke-width="1"><title>63.1% of standard cell sites occupied</title></rect>
+<rect x="278.82" y="293.18" width="51.76" height="51.44" fill="#4ca6ab" stroke="white" stroke-width="1"><title>69.0% of standard cell sites occupied</title></rect>
+<rect x="330.59" y="293.18" width="51.76" height="51.44" fill="#77bbbf" stroke="white" stroke-width="1"><title>54.6% of standard cell sites occupied</title></rect>
+<rect x="382.35" y="293.18" width="51.76" height="51.44" fill="#49a4a9" stroke="white" stroke-width="1"><title>69.9% of standard cell sites occupied</title></rect>
 <rect x="434.12" y="293.18" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
 <rect x="485.88" y="293.18" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
-<rect x="537.65" y="293.18" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.1% of standard cell sites occupied</title></rect>
-<rect x="589.41" y="293.18" width="51.76" height="51.44" fill="#63b1b6" stroke="white" stroke-width="1"><title>61.3% of standard cell sites occupied</title></rect>
-<rect x="641.18" y="293.18" width="51.76" height="51.44" fill="#77babf" stroke="white" stroke-width="1"><title>54.8% of standard cell sites occupied</title></rect>
-<rect x="692.94" y="293.18" width="51.76" height="51.44" fill="#5badb2" stroke="white" stroke-width="1"><title>64.0% of standard cell sites occupied</title></rect>
+<rect x="537.65" y="293.18" width="51.76" height="51.44" fill="#4ba5aa" stroke="white" stroke-width="1"><title>69.4% of standard cell sites occupied</title></rect>
+<rect x="589.41" y="293.18" width="51.76" height="51.44" fill="#59acb1" stroke="white" stroke-width="1"><title>64.7% of standard cell sites occupied</title></rect>
+<rect x="641.18" y="293.18" width="51.76" height="51.44" fill="#7ebec3" stroke="white" stroke-width="1"><title>52.5% of standard cell sites occupied</title></rect>
+<rect x="692.94" y="293.18" width="51.76" height="51.44" fill="#50a7ac" stroke="white" stroke-width="1"><title>67.8% of standard cell sites occupied</title></rect>
 <rect x="744.71" y="293.18" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
 <rect x="796.47" y="293.18" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
-<rect x="848.24" y="293.18" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>1.8% of standard cell sites occupied</title></rect>
-<rect x="20.00" y="241.74" width="51.76" height="51.44" fill="#71b8bc" stroke="white" stroke-width="1"><title>56.6% of standard cell sites occupied</title></rect>
-<rect x="71.76" y="241.74" width="51.76" height="51.44" fill="#72b8bd" stroke="white" stroke-width="1"><title>56.5% of standard cell sites occupied</title></rect>
-<rect x="123.53" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.8% of standard cell sites occupied</title></rect>
-<rect x="175.29" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.8% of standard cell sites occupied</title></rect>
-<rect x="227.06" y="241.74" width="51.76" height="51.44" fill="#4da6ab" stroke="white" stroke-width="1"><title>68.6% of standard cell sites occupied</title></rect>
-<rect x="278.82" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.1% of standard cell sites occupied</title></rect>
-<rect x="330.59" y="241.74" width="51.76" height="51.44" fill="#4aa4a9" stroke="white" stroke-width="1"><title>69.7% of standard cell sites occupied</title></rect>
-<rect x="382.35" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>73.1% of standard cell sites occupied</title></rect>
-<rect x="434.12" y="241.74" width="51.76" height="51.44" fill="#7cbdc1" stroke="white" stroke-width="1"><title>53.2% of standard cell sites occupied</title></rect>
-<rect x="485.88" y="241.74" width="51.76" height="51.44" fill="#51a8ad" stroke="white" stroke-width="1"><title>67.2% of standard cell sites occupied</title></rect>
-<rect x="537.65" y="241.74" width="51.76" height="51.44" fill="#57abb0" stroke="white" stroke-width="1"><title>65.4% of standard cell sites occupied</title></rect>
-<rect x="589.41" y="241.74" width="51.76" height="51.44" fill="#53a9ae" stroke="white" stroke-width="1"><title>66.8% of standard cell sites occupied</title></rect>
-<rect x="641.18" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.6% of standard cell sites occupied</title></rect>
-<rect x="692.94" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>73.6% of standard cell sites occupied</title></rect>
-<rect x="744.71" y="241.74" width="51.76" height="51.44" fill="#4ea6ab" stroke="white" stroke-width="1"><title>68.4% of standard cell sites occupied</title></rect>
-<rect x="796.47" y="241.74" width="51.76" height="51.44" fill="#e7f1f5" stroke="white" stroke-width="1"><title>17.7% of standard cell sites occupied</title></rect>
+<rect x="848.24" y="293.18" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>2.1% of standard cell sites occupied</title></rect>
+<rect x="20.00" y="241.74" width="51.76" height="51.44" fill="#5cadb2" stroke="white" stroke-width="1"><title>63.8% of standard cell sites occupied</title></rect>
+<rect x="71.76" y="241.74" width="51.76" height="51.44" fill="#7cbdc1" stroke="white" stroke-width="1"><title>53.2% of standard cell sites occupied</title></rect>
+<rect x="123.53" y="241.74" width="51.76" height="51.44" fill="#4da6ab" stroke="white" stroke-width="1"><title>68.6% of standard cell sites occupied</title></rect>
+<rect x="175.29" y="241.74" width="51.76" height="51.44" fill="#4ba5aa" stroke="white" stroke-width="1"><title>69.3% of standard cell sites occupied</title></rect>
+<rect x="227.06" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>74.0% of standard cell sites occupied</title></rect>
+<rect x="278.82" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>71.2% of standard cell sites occupied</title></rect>
+<rect x="330.59" y="241.74" width="51.76" height="51.44" fill="#53a9ae" stroke="white" stroke-width="1"><title>66.7% of standard cell sites occupied</title></rect>
+<rect x="382.35" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>71.7% of standard cell sites occupied</title></rect>
+<rect x="434.12" y="241.74" width="51.76" height="51.44" fill="#66b2b7" stroke="white" stroke-width="1"><title>60.5% of standard cell sites occupied</title></rect>
+<rect x="485.88" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>73.0% of standard cell sites occupied</title></rect>
+<rect x="537.65" y="241.74" width="51.76" height="51.44" fill="#4ea7ac" stroke="white" stroke-width="1"><title>68.2% of standard cell sites occupied</title></rect>
+<rect x="589.41" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.5% of standard cell sites occupied</title></rect>
+<rect x="641.18" y="241.74" width="51.76" height="51.44" fill="#4ca5aa" stroke="white" stroke-width="1"><title>69.2% of standard cell sites occupied</title></rect>
+<rect x="692.94" y="241.74" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>74.8% of standard cell sites occupied</title></rect>
+<rect x="744.71" y="241.74" width="51.76" height="51.44" fill="#6bb4b9" stroke="white" stroke-width="1"><title>58.9% of standard cell sites occupied</title></rect>
+<rect x="796.47" y="241.74" width="51.76" height="51.44" fill="#d3e7ec" stroke="white" stroke-width="1"><title>24.3% of standard cell sites occupied</title></rect>
 <rect x="848.24" y="241.74" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.6% of standard cell sites occupied</title></rect>
-<rect x="20.00" y="190.31" width="51.76" height="51.44" fill="#5eaeb3" stroke="white" stroke-width="1"><title>63.0% of standard cell sites occupied</title></rect>
-<rect x="71.76" y="190.31" width="51.76" height="51.44" fill="#63b1b6" stroke="white" stroke-width="1"><title>61.3% of standard cell sites occupied</title></rect>
-<rect x="123.53" y="190.31" width="51.76" height="51.44" fill="#4da6ab" stroke="white" stroke-width="1"><title>68.5% of standard cell sites occupied</title></rect>
-<rect x="175.29" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>73.0% of standard cell sites occupied</title></rect>
-<rect x="227.06" y="190.31" width="51.76" height="51.44" fill="#4ca5aa" stroke="white" stroke-width="1"><title>69.0% of standard cell sites occupied</title></rect>
-<rect x="278.82" y="190.31" width="51.76" height="51.44" fill="#5aacb1" stroke="white" stroke-width="1"><title>64.5% of standard cell sites occupied</title></rect>
-<rect x="330.59" y="190.31" width="51.76" height="51.44" fill="#83c0c5" stroke="white" stroke-width="1"><title>50.7% of standard cell sites occupied</title></rect>
-<rect x="382.35" y="190.31" width="51.76" height="51.44" fill="#97cace" stroke="white" stroke-width="1"><title>44.3% of standard cell sites occupied</title></rect>
-<rect x="434.12" y="190.31" width="51.76" height="51.44" fill="#79bbc0" stroke="white" stroke-width="1"><title>54.2% of standard cell sites occupied</title></rect>
-<rect x="485.88" y="190.31" width="51.76" height="51.44" fill="#4ea6ab" stroke="white" stroke-width="1"><title>68.5% of standard cell sites occupied</title></rect>
-<rect x="537.65" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.2% of standard cell sites occupied</title></rect>
-<rect x="589.41" y="190.31" width="51.76" height="51.44" fill="#54a9ae" stroke="white" stroke-width="1"><title>66.5% of standard cell sites occupied</title></rect>
-<rect x="641.18" y="190.31" width="51.76" height="51.44" fill="#56aaaf" stroke="white" stroke-width="1"><title>65.7% of standard cell sites occupied</title></rect>
-<rect x="692.94" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>74.6% of standard cell sites occupied</title></rect>
+<rect x="20.00" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.9% of standard cell sites occupied</title></rect>
+<rect x="71.76" y="190.31" width="51.76" height="51.44" fill="#51a8ad" stroke="white" stroke-width="1"><title>67.4% of standard cell sites occupied</title></rect>
+<rect x="123.53" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.7% of standard cell sites occupied</title></rect>
+<rect x="175.29" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.5% of standard cell sites occupied</title></rect>
+<rect x="227.06" y="190.31" width="51.76" height="51.44" fill="#4ba5aa" stroke="white" stroke-width="1"><title>69.3% of standard cell sites occupied</title></rect>
+<rect x="278.82" y="190.31" width="51.76" height="51.44" fill="#62b0b5" stroke="white" stroke-width="1"><title>61.7% of standard cell sites occupied</title></rect>
+<rect x="330.59" y="190.31" width="51.76" height="51.44" fill="#82c0c4" stroke="white" stroke-width="1"><title>51.2% of standard cell sites occupied</title></rect>
+<rect x="382.35" y="190.31" width="51.76" height="51.44" fill="#70b7bc" stroke="white" stroke-width="1"><title>57.0% of standard cell sites occupied</title></rect>
+<rect x="434.12" y="190.31" width="51.76" height="51.44" fill="#87c2c7" stroke="white" stroke-width="1"><title>49.4% of standard cell sites occupied</title></rect>
+<rect x="485.88" y="190.31" width="51.76" height="51.44" fill="#4da6ab" stroke="white" stroke-width="1"><title>68.8% of standard cell sites occupied</title></rect>
+<rect x="537.65" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>71.1% of standard cell sites occupied</title></rect>
+<rect x="589.41" y="190.31" width="51.76" height="51.44" fill="#5fafb4" stroke="white" stroke-width="1"><title>62.7% of standard cell sites occupied</title></rect>
+<rect x="641.18" y="190.31" width="51.76" height="51.44" fill="#78bbc0" stroke="white" stroke-width="1"><title>54.5% of standard cell sites occupied</title></rect>
+<rect x="692.94" y="190.31" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.8% of standard cell sites occupied</title></rect>
 <rect x="744.71" y="190.31" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
 <rect x="796.47" y="190.31" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
-<rect x="848.24" y="190.31" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>1.6% of standard cell sites occupied</title></rect>
-<rect x="20.00" y="138.87" width="51.76" height="51.44" fill="#57abb0" stroke="white" stroke-width="1"><title>65.5% of standard cell sites occupied</title></rect>
-<rect x="71.76" y="138.87" width="51.76" height="51.44" fill="#61b0b5" stroke="white" stroke-width="1"><title>62.1% of standard cell sites occupied</title></rect>
-<rect x="123.53" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>75.8% of standard cell sites occupied</title></rect>
-<rect x="175.29" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>78.6% of standard cell sites occupied</title></rect>
-<rect x="227.06" y="138.87" width="51.76" height="51.44" fill="#4da6ab" stroke="white" stroke-width="1"><title>68.7% of standard cell sites occupied</title></rect>
-<rect x="278.82" y="138.87" width="51.76" height="51.44" fill="#84c1c5" stroke="white" stroke-width="1"><title>50.6% of standard cell sites occupied</title></rect>
-<rect x="330.59" y="138.87" width="51.76" height="51.44" fill="#b1d7db" stroke="white" stroke-width="1"><title>35.5% of standard cell sites occupied</title></rect>
-<rect x="382.35" y="138.87" width="51.76" height="51.44" fill="#aad3d8" stroke="white" stroke-width="1"><title>38.0% of standard cell sites occupied</title></rect>
-<rect x="434.12" y="138.87" width="51.76" height="51.44" fill="#6bb4b9" stroke="white" stroke-width="1"><title>58.9% of standard cell sites occupied</title></rect>
-<rect x="485.88" y="138.87" width="51.76" height="51.44" fill="#5daeb3" stroke="white" stroke-width="1"><title>63.4% of standard cell sites occupied</title></rect>
-<rect x="537.65" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.9% of standard cell sites occupied</title></rect>
-<rect x="589.41" y="138.87" width="51.76" height="51.44" fill="#5eaeb3" stroke="white" stroke-width="1"><title>63.2% of standard cell sites occupied</title></rect>
-<rect x="641.18" y="138.87" width="51.76" height="51.44" fill="#71b7bc" stroke="white" stroke-width="1"><title>56.8% of standard cell sites occupied</title></rect>
-<rect x="692.94" y="138.87" width="51.76" height="51.44" fill="#56aaaf" stroke="white" stroke-width="1"><title>65.7% of standard cell sites occupied</title></rect>
-<rect x="744.71" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>71.8% of standard cell sites occupied</title></rect>
-<rect x="796.47" y="138.87" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>14.9% of standard cell sites occupied</title></rect>
+<rect x="848.24" y="190.31" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>1.2% of standard cell sites occupied</title></rect>
+<rect x="20.00" y="138.87" width="51.76" height="51.44" fill="#68b3b8" stroke="white" stroke-width="1"><title>59.7% of standard cell sites occupied</title></rect>
+<rect x="71.76" y="138.87" width="51.76" height="51.44" fill="#69b4b9" stroke="white" stroke-width="1"><title>59.3% of standard cell sites occupied</title></rect>
+<rect x="123.53" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.9% of standard cell sites occupied</title></rect>
+<rect x="175.29" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>74.7% of standard cell sites occupied</title></rect>
+<rect x="227.06" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.8% of standard cell sites occupied</title></rect>
+<rect x="278.82" y="138.87" width="51.76" height="51.44" fill="#66b2b7" stroke="white" stroke-width="1"><title>60.5% of standard cell sites occupied</title></rect>
+<rect x="330.59" y="138.87" width="51.76" height="51.44" fill="#abd4d8" stroke="white" stroke-width="1"><title>37.4% of standard cell sites occupied</title></rect>
+<rect x="382.35" y="138.87" width="51.76" height="51.44" fill="#afd6da" stroke="white" stroke-width="1"><title>36.3% of standard cell sites occupied</title></rect>
+<rect x="434.12" y="138.87" width="51.76" height="51.44" fill="#6db5ba" stroke="white" stroke-width="1"><title>58.2% of standard cell sites occupied</title></rect>
+<rect x="485.88" y="138.87" width="51.76" height="51.44" fill="#55aaaf" stroke="white" stroke-width="1"><title>66.2% of standard cell sites occupied</title></rect>
+<rect x="537.65" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>77.5% of standard cell sites occupied</title></rect>
+<rect x="589.41" y="138.87" width="51.76" height="51.44" fill="#49a4a9" stroke="white" stroke-width="1"><title>69.8% of standard cell sites occupied</title></rect>
+<rect x="641.18" y="138.87" width="51.76" height="51.44" fill="#4ca5aa" stroke="white" stroke-width="1"><title>69.0% of standard cell sites occupied</title></rect>
+<rect x="692.94" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>74.9% of standard cell sites occupied</title></rect>
+<rect x="744.71" y="138.87" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>79.5% of standard cell sites occupied</title></rect>
+<rect x="796.47" y="138.87" width="51.76" height="51.44" fill="#d0e6ea" stroke="white" stroke-width="1"><title>25.4% of standard cell sites occupied</title></rect>
 <rect x="848.24" y="138.87" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.3% of standard cell sites occupied</title></rect>
-<rect x="20.00" y="87.44" width="51.76" height="51.44" fill="#66b2b7" stroke="white" stroke-width="1"><title>60.5% of standard cell sites occupied</title></rect>
-<rect x="71.76" y="87.44" width="51.76" height="51.44" fill="#5fafb4" stroke="white" stroke-width="1"><title>62.7% of standard cell sites occupied</title></rect>
-<rect x="123.53" y="87.44" width="51.76" height="51.44" fill="#55aaaf" stroke="white" stroke-width="1"><title>65.9% of standard cell sites occupied</title></rect>
+<rect x="20.00" y="87.44" width="51.76" height="51.44" fill="#69b4b8" stroke="white" stroke-width="1"><title>59.4% of standard cell sites occupied</title></rect>
+<rect x="71.76" y="87.44" width="51.76" height="51.44" fill="#4da6ab" stroke="white" stroke-width="1"><title>68.6% of standard cell sites occupied</title></rect>
+<rect x="123.53" y="87.44" width="51.76" height="51.44" fill="#60afb4" stroke="white" stroke-width="1"><title>62.2% of standard cell sites occupied</title></rect>
 <rect x="175.29" y="87.44" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
-<rect x="227.06" y="87.44" width="51.76" height="51.44" fill="#5fafb4" stroke="white" stroke-width="1"><title>62.7% of standard cell sites occupied</title></rect>
-<rect x="278.82" y="87.44" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>75.3% of standard cell sites occupied</title></rect>
-<rect x="330.59" y="87.44" width="51.76" height="51.44" fill="#58acb0" stroke="white" stroke-width="1"><title>64.9% of standard cell sites occupied</title></rect>
-<rect x="382.35" y="87.44" width="51.76" height="51.44" fill="#59acb1" stroke="white" stroke-width="1"><title>64.6% of standard cell sites occupied</title></rect>
-<rect x="434.12" y="87.44" width="51.76" height="51.44" fill="#4ca6ab" stroke="white" stroke-width="1"><title>69.0% of standard cell sites occupied</title></rect>
-<rect x="485.88" y="87.44" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>77.1% of standard cell sites occupied</title></rect>
-<rect x="537.65" y="87.44" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>73.0% of standard cell sites occupied</title></rect>
+<rect x="227.06" y="87.44" width="51.76" height="51.44" fill="#4ca6ab" stroke="white" stroke-width="1"><title>68.9% of standard cell sites occupied</title></rect>
+<rect x="278.82" y="87.44" width="51.76" height="51.44" fill="#4fa7ac" stroke="white" stroke-width="1"><title>68.0% of standard cell sites occupied</title></rect>
+<rect x="330.59" y="87.44" width="51.76" height="51.44" fill="#69b4b8" stroke="white" stroke-width="1"><title>59.5% of standard cell sites occupied</title></rect>
+<rect x="382.35" y="87.44" width="51.76" height="51.44" fill="#55aaaf" stroke="white" stroke-width="1"><title>66.0% of standard cell sites occupied</title></rect>
+<rect x="434.12" y="87.44" width="51.76" height="51.44" fill="#57abb0" stroke="white" stroke-width="1"><title>65.3% of standard cell sites occupied</title></rect>
+<rect x="485.88" y="87.44" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>74.0% of standard cell sites occupied</title></rect>
+<rect x="537.65" y="87.44" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>71.9% of standard cell sites occupied</title></rect>
 <rect x="589.41" y="87.44" width="51.76" height="51.44" fill="#6ab4b9" stroke="white" stroke-width="1"><title>59.1% of standard cell sites occupied</title></rect>
-<rect x="641.18" y="87.44" width="51.76" height="51.44" fill="#65b2b7" stroke="white" stroke-width="1"><title>60.7% of standard cell sites occupied</title></rect>
-<rect x="692.94" y="87.44" width="51.76" height="51.44" fill="#51a8ad" stroke="white" stroke-width="1"><title>67.5% of standard cell sites occupied</title></rect>
+<rect x="641.18" y="87.44" width="51.76" height="51.44" fill="#62b0b5" stroke="white" stroke-width="1"><title>61.6% of standard cell sites occupied</title></rect>
+<rect x="692.94" y="87.44" width="51.76" height="51.44" fill="#4da6ab" stroke="white" stroke-width="1"><title>68.7% of standard cell sites occupied</title></rect>
 <rect x="744.71" y="87.44" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
 <rect x="796.47" y="87.44" width="51.76" height="51.44" fill="#f4f7fa" stroke="white" stroke-width="1"><title>No available rows</title></rect>
-<rect x="848.24" y="87.44" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>1.1% of standard cell sites occupied</title></rect>
-<rect x="20.00" y="36.00" width="51.76" height="51.44" fill="#86c2c6" stroke="white" stroke-width="1"><title>49.8% of standard cell sites occupied</title></rect>
-<rect x="71.76" y="36.00" width="51.76" height="51.44" fill="#75b9be" stroke="white" stroke-width="1"><title>55.4% of standard cell sites occupied</title></rect>
-<rect x="123.53" y="36.00" width="51.76" height="51.44" fill="#b8dadf" stroke="white" stroke-width="1"><title>33.1% of standard cell sites occupied</title></rect>
-<rect x="175.29" y="36.00" width="51.76" height="51.44" fill="#ebf3f7" stroke="white" stroke-width="1"><title>16.4% of standard cell sites occupied</title></rect>
-<rect x="227.06" y="36.00" width="51.76" height="51.44" fill="#6ab4b9" stroke="white" stroke-width="1"><title>59.1% of standard cell sites occupied</title></rect>
-<rect x="278.82" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>73.3% of standard cell sites occupied</title></rect>
-<rect x="330.59" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>76.4% of standard cell sites occupied</title></rect>
-<rect x="382.35" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.4% of standard cell sites occupied</title></rect>
-<rect x="434.12" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>75.9% of standard cell sites occupied</title></rect>
-<rect x="485.88" y="36.00" width="51.76" height="51.44" fill="#53a9ae" stroke="white" stroke-width="1"><title>66.8% of standard cell sites occupied</title></rect>
-<rect x="537.65" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.7% of standard cell sites occupied</title></rect>
-<rect x="589.41" y="36.00" width="51.76" height="51.44" fill="#5fafb4" stroke="white" stroke-width="1"><title>62.8% of standard cell sites occupied</title></rect>
-<rect x="641.18" y="36.00" width="51.76" height="51.44" fill="#50a7ac" stroke="white" stroke-width="1"><title>67.7% of standard cell sites occupied</title></rect>
-<rect x="692.94" y="36.00" width="51.76" height="51.44" fill="#7fbec3" stroke="white" stroke-width="1"><title>52.3% of standard cell sites occupied</title></rect>
-<rect x="744.71" y="36.00" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>5.2% of standard cell sites occupied</title></rect>
-<rect x="796.47" y="36.00" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.8% of standard cell sites occupied</title></rect>
-<rect x="848.24" y="36.00" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.1% of standard cell sites occupied</title></rect>
+<rect x="848.24" y="87.44" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>1.7% of standard cell sites occupied</title></rect>
+<rect x="20.00" y="36.00" width="51.76" height="51.44" fill="#7fbec3" stroke="white" stroke-width="1"><title>52.0% of standard cell sites occupied</title></rect>
+<rect x="71.76" y="36.00" width="51.76" height="51.44" fill="#59acb1" stroke="white" stroke-width="1"><title>64.6% of standard cell sites occupied</title></rect>
+<rect x="123.53" y="36.00" width="51.76" height="51.44" fill="#c4e0e4" stroke="white" stroke-width="1"><title>29.3% of standard cell sites occupied</title></rect>
+<rect x="175.29" y="36.00" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>10.4% of standard cell sites occupied</title></rect>
+<rect x="227.06" y="36.00" width="51.76" height="51.44" fill="#5fafb4" stroke="white" stroke-width="1"><title>62.7% of standard cell sites occupied</title></rect>
+<rect x="278.82" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>73.1% of standard cell sites occupied</title></rect>
+<rect x="330.59" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>74.7% of standard cell sites occupied</title></rect>
+<rect x="382.35" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>71.0% of standard cell sites occupied</title></rect>
+<rect x="434.12" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.9% of standard cell sites occupied</title></rect>
+<rect x="485.88" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>70.2% of standard cell sites occupied</title></rect>
+<rect x="537.65" y="36.00" width="51.76" height="51.44" fill="#e49b5c" stroke="white" stroke-width="1"><title>72.3% of standard cell sites occupied</title></rect>
+<rect x="589.41" y="36.00" width="51.76" height="51.44" fill="#61b0b5" stroke="white" stroke-width="1"><title>62.0% of standard cell sites occupied</title></rect>
+<rect x="641.18" y="36.00" width="51.76" height="51.44" fill="#53a9ae" stroke="white" stroke-width="1"><title>66.6% of standard cell sites occupied</title></rect>
+<rect x="692.94" y="36.00" width="51.76" height="51.44" fill="#77babf" stroke="white" stroke-width="1"><title>54.8% of standard cell sites occupied</title></rect>
+<rect x="744.71" y="36.00" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>9.8% of standard cell sites occupied</title></rect>
+<rect x="796.47" y="36.00" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>1.6% of standard cell sites occupied</title></rect>
+<rect x="848.24" y="36.00" width="51.76" height="51.44" fill="#eff5f9" stroke="white" stroke-width="1"><title>0.3% of standard cell sites occupied</title></rect>
 <rect x="135.37" y="286.45" width="121.27" height="97.99" fill="#19384f" stroke="white" stroke-width="1"><title>Lane A, 512 × 16</title></rect>
 <text class="bank" x="196.00" y="333.44">A</text><text class="label" x="196.00" y="354.44">512 × 16</text>
 <rect x="135.37" y="46.42" width="121.27" height="97.99" fill="#19384f" stroke="white" stroke-width="1"><title>Lane B, 512 × 16</title></rect>
@@ -204,7 +204,7 @@
 <rect x="556.00" y="411.00" width="4.10" height="13.00" fill="#4ca5aa" ><title></title></rect>
 <rect x="586.00" y="411.00" width="22.00" height="13.00" fill="#e49b5c" ><title></title></rect>
 <g class="detail"><text x="330" text-anchor="end" y="423" font-size="14">low</text><text x="615" y="423" font-size="14">70% or more</text>
-<text x="900" text-anchor="end" y="423" font-size="14">Peak 78.6%</text></g>
+<text x="900" text-anchor="end" y="423" font-size="14">Peak 79.5%</text></g>
 <g class="compact">
 <text x="20" y="29">512 × 16 banks</text>
 <text x="495.31" y="29" text-anchor="middle">64 × 16</text>
@@ -213,7 +213,7 @@
 <text x="20" y="430">Occupancy</text>
 <text x="330" y="430" text-anchor="end">low</text>
 <text x="615" y="430">≥70%</text>
-<text x="900" y="430" text-anchor="end">Peak 78.6%</text>
+<text x="900" y="430" text-anchor="end">Peak 79.5%</text>
 </g>
 </g>
 </svg>

@@ -17,7 +17,7 @@ for stage in ['before', 'edit']:
     keys = 'timing__setup__ws timing__hold__ws timing__setup_vio__count timing__hold_vio__count'.split()
     values = [m[k] for k in keys]
     if stage == 'before':
-        assert values == [-0.15087931331371718, -0.03901323818869773, 1, 13], values
+        assert values == [-0.7690115428780911, -0.10203593814236812, 106, 14], values
     else:
         assert min(values[:2]) > 0 and values[2:] == [0, 0], values
         assert all(m[k] == 0 for k in zero)

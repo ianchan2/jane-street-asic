@@ -6,7 +6,7 @@
       "rtl": "346fe6362d8da4ff40a4991c9310c6e8f452685b218b64e816525e6655bf55b3",
       "gate": "346fe6362d8da4ff40a4991c9310c6e8f452685b218b64e816525e6655bf55b3"
     },
-    "netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085"
+    "netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0"
   },
   "spi": {
     "stim": "880fb390ac6d7a61e7974537fd49423b57ae2f92ffba735ec024df523dd0ab51",
@@ -15,7 +15,7 @@
       "rtl": "4240d4b6029748ac8cdebfe822f7ec070cf34c0aa9b4d0f9ebfaab3b2bdb504d",
       "gate": "4240d4b6029748ac8cdebfe822f7ec070cf34c0aa9b4d0f9ebfaab3b2bdb504d"
     },
-    "netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085"
+    "netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0"
   },
   "i2c": {
     "stim": "87026afe622ddd329235ce3b3b84451baf627c86bb73bf75785471f5a0f6c7dc",
@@ -24,7 +24,7 @@
       "rtl": "c13c8e4b825493c56b7b85469bac5aff4adbf249a6dc18a2630c41c100cdad64",
       "gate": "c13c8e4b825493c56b7b85469bac5aff4adbf249a6dc18a2630c41c100cdad64"
     },
-    "netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085"
+    "netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0"
   },
   "spi_modes": {
     "stim": "9be2eddc2dbccc229799b00a3827c8ed2fdbe38b7be8ad7040b3cfa931994d0e",
@@ -33,7 +33,7 @@
       "rtl": "27e1cd3c03fc97db21a0723bec9423e936bcc48a2a8d11a30d6dd9c1c3d814b1",
       "gate": "27e1cd3c03fc97db21a0723bec9423e936bcc48a2a8d11a30d6dd9c1c3d814b1"
     },
-    "netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085"
+    "netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0"
   },
   "i2c_rates": {
     "stim": "07ae4f7109dfa75a266eb57bd7bf5b523b128e7c98cf83a98b3baf987759eeee",
@@ -42,6 +42,6 @@
       "rtl": "97d4b26914e97a3af30af45bf91c0c3e24dc38ada6e43601efab38b0bc96ee4b",
       "gate": "97d4b26914e97a3af30af45bf91c0c3e24dc38ada6e43601efab38b0bc96ee4b"
     },
-    "netlist": "76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085"
+    "netlist": "11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0"
   }
 }

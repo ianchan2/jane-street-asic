@@ -37,16 +37,16 @@ def parse(data):
             arcs[inst][src,dst,condition]=pair(l)
             cond+=1
     passive=set(loads)-set(types)-{""}
-    assert len(passive)==20 and all(k.startswith("ANTENNA_") and len(loads[k])==1 for k in passive)
+    assert len(passive)==17 and all(k.startswith("ANTENNA_") and len(loads[k])==1 for k in passive)
     for k in passive:del loads[k]
-    assert len(types)==30687 and set(types)==set(arcs)==set(loads)-{''},(len(types),len(arcs),len(loads),list(set(types)-set(loads))[:4],list(set(loads)-set(types))[:5])
+    assert len(types)==31243 and set(types)==set(arcs)==set(loads)-{''},(len(types),len(arcs),len(loads),list(set(types)-set(loads))[:4],list(set(loads)-set(types))[:5])
     return types,loads,arcs,cond
 
 def generate(sdf,nl,models,bench,d,kind='typ'):
     data=gzip.decompress(sdf) if sdf.startswith(b'\x1f\x8b') else sdf
-    assert hashlib.sha256(data).hexdigest()=='f11aa94a949769b052926c050058761f3d06d2841011b731724ff705f9a61d54'
+    assert hashlib.sha256(data).hexdigest()=='b754117d8cc20d049a02c2cf245fb5ca230be8375c668df8dbb6381cce08d4e8'
     types,loads,arcs,cond=parse(data.decode())
-    assert hashlib.sha256(nl).hexdigest()=='76e33927fc918f0bc71001d9921bbdc0b2162c6f258505d467584d1a04da6085'
+    assert hashlib.sha256(nl).hexdigest()=='11d47908d8d022ab424ad50bd9fce4dfa0bc351c7fae04cc6dcbe1731c650ed0'
     cells={inst.lstrip('\\'):c for c,inst in re.findall(r'^ (\w+) (\S+) +\(',nl.decode(),re.M)}
     assert all(cells[i]==v for i,v in types.items())
     mem=lambda c:c.startswith('RM_IHPSG13')
